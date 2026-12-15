@@ -1,0 +1,9 @@
+﻿
+ RUN  v5.1.2 C:/Users/usuario/Documents/HackatonKiro26-27-EQUIPO-JAVI-Y-MOHA/src/web
+
+
+ Test Files  1 passed (1)
+      Tests  7 passed (7)
+   Start at  12:03:07
+   Duration  356ms (import 36%, tests 30%, transform 29%, worker 5%)
+

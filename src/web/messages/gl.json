@@ -611,7 +611,16 @@
     "ref": "Ref.",
     "subject": "Asunto",
     "team": "Equipo",
-    "type": "Tipo"
+    "type": "Tipo",
+    "manualTitle": "Rexistrar unha doazón recibida fóra da web",
+    "manualSaved": "Doazón rexistrada e certificado actualizado.",
+    "chooseDonor": "Escolle un doador",
+    "manualHint": "Úsao para transferencias ou achegas en man. A doazón márcase como cobrada e engádese ao certificado anual do doador. Se o doador non existe, créao antes desde o formulario público de doazón.",
+    "manualSubmit": "Rexistrar doazón",
+    "cancelPending": "Cancelar",
+    "refund": "Marcar como devolta",
+    "cancelSub": "Cancelar cota",
+    "confirmPayment": "Confirmar cobro"
   },
   "legal": {
     "draftNotice": "Texto orientativo xerado como borrador. Debe revisalo un profesional xurídico antes de usarse en produción.",

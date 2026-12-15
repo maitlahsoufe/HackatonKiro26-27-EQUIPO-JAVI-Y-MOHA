@@ -109,6 +109,19 @@ export function deductionPercentage(nature: Nature, baseCents: number, recurrent
   return recurrent ? 45 : 40;
 }
 
+/**
+ * Estimated tax deduction in cents (Ley 49/2002, arts. 19 and 20, from 2024).
+ * People: 80 % of the first 250 EUR and 40 % of the rest (45 % if recurrent).
+ * Companies: 40 % (50 % if recurrent). Indicative: limits on the taxable base are not applied.
+ */
+export function estimateDeduction(nature: Nature, baseCents: number, recurrent: boolean): number {
+  if (baseCents <= 0) return 0;
+  if (nature === "J") return Math.round(baseCents * (recurrent ? 0.5 : 0.4));
+  const first = Math.min(baseCents, 25000);
+  const rest = baseCents - first;
+  return Math.round(first * 0.8 + rest * (recurrent ? 0.45 : 0.4));
+}
+
 // ---------- Records ----------
 
 export function formatType1(args: {

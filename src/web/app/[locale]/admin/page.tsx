@@ -1,7 +1,16 @@
 import { redirect } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { adminLogout, confirmTransfer, issueAnnualAction, issueCertificateAction } from "@/app/actions/admin";
+import {
+  adminCancelSubscription,
+  adminLogout,
+  confirmTransfer,
+  failPendingAction,
+  issueAnnualAction,
+  issueCertificateAction,
+  refundAction,
+} from "@/app/actions/admin";
 import EntityForm from "@/components/EntityForm";
+import ManualDonationForm from "@/components/ManualDonationForm";
 import { getDb } from "@/server/db";
 import { formatEuros } from "@/server/donations";
 import { donorYearRows } from "@/server/exports";
@@ -19,6 +28,8 @@ interface DonationListRow {
   amount_cents: number;
   method: string;
   status: string;
+  recurrence: string;
+  subscription_status: string | null;
   full_name: string;
   tax_id: string;
   cert_token: string | null;
@@ -74,8 +85,12 @@ export default async function AdminPage({
 
   const donations = db
     .prepare(
-      `SELECT d.id, d.reference, d.donated_at, d.amount_cents, d.method, d.status, o.full_name, o.tax_id, c.access_token AS cert_token
-       FROM donation d JOIN donor o ON o.id = d.donor_id LEFT JOIN certificate c ON c.donation_id = d.id
+      `SELECT d.id, d.reference, d.donated_at, d.amount_cents, d.method, d.status, d.recurrence, d.subscription_status, o.full_name, o.tax_id,
+              (SELECT c.access_token FROM certificate c
+                WHERE c.donor_id = d.donor_id
+                  AND (c.donation_id = d.id OR (c.kind = 'ANNUAL' AND c.year = CAST(substr(d.donated_at,1,4) AS INTEGER)))
+                ORDER BY (c.kind = 'ANNUAL') DESC LIMIT 1) AS cert_token
+       FROM donation d JOIN donor o ON o.id = d.donor_id
        ORDER BY d.created_at DESC LIMIT 100`,
     )
     .all() as DonationListRow[];
@@ -187,6 +202,10 @@ export default async function AdminPage({
         )}
       </section>
 
+      <section aria-labelledby="manual-h">
+        <h2 id="manual-h">{t("manualTitle")}</h2>
+        <ManualDonationForm donors={donors.map((o) => ({ id: o.id, label: `${o.full_name} (${maskTaxId(o.tax_id)})` }))} />
+      </section>
       <Table
         caption={t("donations")}
         empty={t("empty")}
@@ -201,11 +220,32 @@ export default async function AdminPage({
             <td data-label={t("method")}>{td(`methods.${d.method}` as "methods.BIZUM")}</td>
             <td data-label={t("status")}>{td(`status.${d.status}` as "status.PENDING")}</td>
             <td data-label={t("actions")}>
-              {d.method === "TRANSFER" && d.status === "PENDING" && (
-                <form action={confirmTransfer}>
+              {d.status === "PENDING" && (
+                <>
+                  <form action={confirmTransfer}>
+                    <input type="hidden" name="locale" value={locale} />
+                    <input type="hidden" name="donationId" value={d.id} />
+                    <button className="btn" type="submit">{t("confirm")}</button>
+                  </form>
+                  <form action={failPendingAction}>
+                    <input type="hidden" name="locale" value={locale} />
+                    <input type="hidden" name="donationId" value={d.id} />
+                    <button className="btn danger" type="submit">{t("cancelPending")}</button>
+                  </form>
+                </>
+              )}
+              {d.status === "COMPLETED" && d.recurrence !== "NONE" && d.subscription_status === "ACTIVE" && (
+                <form action={adminCancelSubscription}>
                   <input type="hidden" name="locale" value={locale} />
                   <input type="hidden" name="donationId" value={d.id} />
-                  <button className="btn" type="submit">{t("confirm")}</button>
+                  <button className="btn secondary" type="submit">{t("cancelSub")}</button>
+                </form>
+              )}
+              {d.status === "COMPLETED" && (
+                <form action={refundAction}>
+                  <input type="hidden" name="locale" value={locale} />
+                  <input type="hidden" name="donationId" value={d.id} />
+                  <button className="btn danger" type="submit">{t("refund")}</button>
                 </form>
               )}
               {d.status === "COMPLETED" && !d.cert_token && (

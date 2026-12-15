@@ -611,7 +611,16 @@
     "ref": "Erref.",
     "subject": "Gaia",
     "team": "Taldea",
-    "type": "Mota"
+    "type": "Mota",
+    "manualTitle": "Webgunetik kanpo jasotako dohaintza bat erregistratu",
+    "manualSaved": "Dohaintza erregistratu da eta ziurtagiria eguneratu da.",
+    "chooseDonor": "Aukeratu dohaintza-emaile bat",
+    "manualHint": "Erabili transferentzietarako edo eskuz emandako ekarpenetarako. Dohaintza kobratutzat markatzen da eta dohaintza-emailearen urteko ziurtagirian gehitzen da. Dohaintza-emailea ez badago, sortu lehenago dohaintza-inprimaki publikotik.",
+    "manualSubmit": "Dohaintza erregistratu",
+    "cancelPending": "Utzi",
+    "refund": "Itzulitzat markatu",
+    "cancelSub": "Kuota bertan behera utzi",
+    "confirmPayment": "Kobrantza baieztatu"
   },
   "legal": {
     "draftNotice": "Zirriborro gisa sortutako testu orientagarria. Lege-profesional batek berrikusi behar du ekoizpenean erabili aurretik.",

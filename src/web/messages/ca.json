@@ -611,7 +611,16 @@
     "ref": "Ref.",
     "subject": "Assumpte",
     "team": "Equip",
-    "type": "Tipus"
+    "type": "Tipus",
+    "manualTitle": "Registrar una donació rebuda fora del web",
+    "manualSaved": "Donació registrada i certificat actualitzat.",
+    "chooseDonor": "Tria un donant",
+    "manualHint": "Fes-ho servir per a transferències o aportacions en mà. La donació es marca com a cobrada i s'afegeix al certificat anual del donant. Si el donant no existeix, crea'l abans des del formulari públic de donació.",
+    "manualSubmit": "Registrar donació",
+    "cancelPending": "Cancel·lar",
+    "refund": "Marcar com a retornada",
+    "cancelSub": "Cancel·lar quota",
+    "confirmPayment": "Confirmar cobrament"
   },
   "legal": {
     "draftNotice": "Text orientatiu generat com a esborrany. Ha de revisar-lo un professional jurídic abans d'utilitzar-lo en producció.",

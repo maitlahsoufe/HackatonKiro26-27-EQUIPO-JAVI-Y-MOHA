@@ -21,21 +21,21 @@ export interface CountryRow {
 }
 
 export const COUNTRIES: readonly CountryRow[] = [
-  { code: "ES", continent: "EU", people: 4180, funds: [152000, 198000, 247000, 296000, total(MONTHLY)] },
-  { code: "PT", continent: "EU", people: 520, funds: [21000, 28000, 34000, 41000, 49000] },
-  { code: "FR", continent: "EU", people: 610, funds: [18000, 26000, 33000, 44000, 58000] },
-  { code: "IT", continent: "EU", people: 290, funds: [9000, 13000, 17000, 21000, 26000] },
-  { code: "MA", continent: "AF", people: 1260, funds: [14000, 19000, 25000, 33000, 41000] },
-  { code: "SN", continent: "AF", people: 940, funds: [8000, 12000, 16000, 22000, 29000] },
-  { code: "KE", continent: "AF", people: 1480, funds: [11000, 15000, 22000, 30000, 38000] },
-  { code: "IN", continent: "AS", people: 2350, funds: [16000, 24000, 33000, 46000, 62000] },
-  { code: "PH", continent: "AS", people: 870, funds: [6000, 9000, 13000, 18000, 24000] },
-  { code: "AU", continent: "OC", people: 390, funds: [7000, 10000, 14000, 19000, 25000] },
-  { code: "US", continent: "NA", people: 1120, funds: [19000, 27000, 38000, 52000, 71000] },
-  { code: "MX", continent: "NA", people: 1730, funds: [12000, 17000, 24000, 33000, 45000] },
-  { code: "BR", continent: "SA", people: 3050, funds: [23000, 34000, 47000, 63000, 84000] },
-  { code: "CO", continent: "SA", people: 1190, funds: [8000, 12000, 18000, 25000, 34000] },
-  { code: "AR", continent: "SA", people: 720, funds: [6000, 9000, 13000, 18000, 24000] },
+  { code: "ES", continent: "EU", people: 4183, funds: [151991, 198054, 246653, 295769, total(MONTHLY)] },
+  { code: "PT", continent: "EU", people: 524, funds: [20948, 28005, 33620, 41340, 49080] },
+  { code: "FR", continent: "EU", people: 614, funds: [17919, 25805, 33253, 44141, 57618] },
+  { code: "IT", continent: "EU", people: 293, funds: [8998, 12761, 17154, 20692, 26054] },
+  { code: "MA", continent: "AF", people: 1262, funds: [13988, 18708, 24595, 33395, 41422] },
+  { code: "SN", continent: "AF", people: 941, funds: [7658, 11949, 16410, 21720, 28927] },
+  { code: "KE", continent: "AF", people: 1480, funds: [11045, 15154, 21802, 29703, 38437] },
+  { code: "IN", continent: "AS", people: 2346, funds: [15951, 23759, 33042, 45847, 61688] },
+  { code: "PH", continent: "AS", people: 868, funds: [6245, 8866, 12865, 17621, 24383] },
+  { code: "AU", continent: "OC", people: 389, funds: [6764, 10345, 13973, 18762, 25092] },
+  { code: "US", continent: "NA", people: 1117, funds: [18911, 27233, 38137, 51672, 70751] },
+  { code: "MX", continent: "NA", people: 1729, funds: [11955, 16631, 23592, 32921, 45162] },
+  { code: "BR", continent: "SA", people: 3052, funds: [23132, 34409, 46842, 62944, 83996] },
+  { code: "CO", continent: "SA", people: 1192, funds: [7944, 12304, 17955, 24945, 33787] },
+  { code: "AR", continent: "SA", people: 718, funds: [5763, 9218, 12668, 17793, 24239] },
 ];
 
 export const sum = (values: readonly number[]) => values.reduce((a, b) => a + b, 0);
