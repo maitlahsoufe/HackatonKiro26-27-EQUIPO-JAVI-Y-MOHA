@@ -6,6 +6,7 @@ import type { ZodType } from "zod";
 import { getDb } from "@/server/db";
 import {
   CertificateError,
+  cancelSubscription,
   completeDonation,
   createDonation,
   failDonation,
@@ -16,10 +17,12 @@ import {
 import { getPaymentProvider } from "@/server/payments";
 import { normalizeTaxId } from "@/server/validation/taxId";
 import { allow } from "@/server/rateLimit";
+import { MAX_FILES, UploadError, filesOf, storeUpload, validateUpload } from "@/server/uploads";
 import {
   contactSchema,
   dataRequestSchema,
   donationSchema,
+  scholarshipSchema,
   teamRequestSchema,
   toFormState,
   volunteerSchema,
@@ -54,6 +57,13 @@ async function guard<T>(
 
 const now = () => new Date().toISOString();
 
+/** Text fields to refill the form after an error (never the tax id, never files). */
+function textValues(formData: FormData): Record<string, string> {
+  const values: Record<string, string> = {};
+  for (const [k, v] of formData.entries()) if (typeof v === "string" && k !== "taxId") values[k] = v;
+  return values;
+}
+
 export async function submitDonation(_prev: FormState, formData: FormData): Promise<FormState> {
   const locale = localeOf(formData);
   const g = await guard("donation", donationSchema, formData);
@@ -73,6 +83,7 @@ export async function submitDonation(_prev: FormState, formData: FormData): Prom
         surname1: person ? d.surname1 : undefined,
         surname2: person ? d.surname2 || undefined : undefined,
         provinceCode: d.province,
+        postalCode: d.postalCode,
         shareData: d.shareData === "on",
         taxId: d.taxId,
         email: d.email,
@@ -155,6 +166,18 @@ export async function submitVolunteer(_prev: FormState, formData: FormData): Pro
   const g = await guard("volunteer", volunteerSchema, formData);
   if ("state" in g) return g.state;
   const d = g.data;
+
+  // Certificates are validated by content before anything is stored.
+  const files = filesOf(formData, "documents");
+  if (files.length > MAX_FILES) return { errors: { documents: true } };
+  let checked: Awaited<ReturnType<typeof validateUpload>>[];
+  try {
+    checked = await Promise.all(files.map(validateUpload));
+  } catch (e) {
+    if (e instanceof UploadError) return { errors: { documents: true }, values: textValues(formData) };
+    throw e;
+  }
+
   const db = getDb();
   db.transaction(() => {
     const res = db
@@ -168,9 +191,49 @@ export async function submitVolunteer(_prev: FormState, formData: FormData): Pro
         normalizeTaxId(d.taxId), d.birthDate, d.qualification, d.qualificationDetail, d.shareData === "on" ? 1 : 0, now(),
       );
     const id = Number(res.lastInsertRowid);
+    files.forEach((file, i) => {
+      const stored = storeUpload(file, checked[i]);
+      db.prepare(
+        "INSERT INTO volunteer_document (volunteer_id, original_name, mime, size_bytes, stored_name, created_at) VALUES (?,?,?,?,?,?)",
+      ).run(id, stored.originalName, stored.mime, stored.size, stored.storedName, now());
+    });
     recordConsent(db, "volunteer", id, "volunteering");
+    if (files.length > 0) recordConsent(db, "volunteer", id, "qualification_documents");
     recordConsent(db, "volunteer", id, "adult_and_qualification_declaration");
     if (d.shareData === "on") recordConsent(db, "volunteer", id, "share_with_foundations");
+  })();
+  return { ok: true };
+}
+
+/** The donor cancels a temporary donation from the private status page (the token is the credential). */
+export async function cancelSubscriptionAction(formData: FormData): Promise<void> {
+  const token = String(formData.get("token") ?? "");
+  const locale = localeOf(formData);
+  if (/^[a-f0-9]{32}$/.test(token) && allow(await clientKey("cancel"), 8, 10 * 60 * 1000)) {
+    cancelSubscription(getDb(), token);
+  }
+  redirect(`/${locale}/donate/status/${token}`);
+}
+
+export async function submitScholarship(_prev: FormState, formData: FormData): Promise<FormState> {
+  const g = await guard("scholarship", scholarshipSchema, formData);
+  if ("state" in g) return g.state;
+  const d = g.data;
+  const db = getDb();
+  db.transaction(() => {
+    const res = db
+      .prepare(
+        `INSERT INTO scholarship_request
+           (child_name,child_birth_date,guardian_name,guardian_tax_id,guardian_email,guardian_phone,sport,center,kind,motivation,guardian_authorization,created_at)
+         VALUES (?,?,?,?,?,?,?,?,?,?,1,?)`,
+      )
+      .run(
+        d.childName, d.childBirthDate, d.guardianName, normalizeTaxId(d.guardianTaxId), d.guardianEmail,
+        d.guardianPhone || null, d.sport, d.center || null, d.kind, d.motivation, now(),
+      );
+    const id = Number(res.lastInsertRowid);
+    recordConsent(db, "scholarship_request", id, "scholarship");
+    recordConsent(db, "scholarship_request", id, "legal_guardian_authorization");
   })();
   return { ok: true };
 }

@@ -6,12 +6,14 @@ import NavLink from "./NavLink";
 
 export default function Header() {
   const t = useTranslations("nav");
+  // Workshops and foundations stay one click away in the footer and on the home page.
   const items = [
     ["/", t("home")],
     ["/projects", t("projects")],
-    ["/workshops", t("workshops")],
+    ["/centers", t("centers")],
+    ["/scholarships", t("scholarships")],
+    ["/stories", t("stories")],
     ["/impact", t("impact")],
-    ["/foundations", t("foundations")],
     ["/volunteer", t("volunteer")],
     ["/contact", t("contact")],
   ] as const;

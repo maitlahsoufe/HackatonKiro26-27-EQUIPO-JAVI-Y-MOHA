@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import ImpactCharts from "@/components/ImpactCharts";
 import { Link } from "@/i18n/navigation";
 import { BY_PURPOSE, IMPACT_YEAR, MONTHLY, REGIONS, level, total } from "@/content/impact";
 
@@ -36,8 +37,11 @@ export default async function ImpactPage({ params }: { params: Promise<{ locale:
     <div className="impact-page">
       <h1>{t("title")}</h1>
       <p className="page-lead">{t("lead", { year: IMPACT_YEAR })}</p>
-      <p className="demo-badge">{t("demo")}</p>
 
+      <h2>{t("globalTitle")}</h2>
+      <ImpactCharts />
+
+      <h2>{t("spainTitle", { year: IMPACT_YEAR })}</h2>
       <ul className="kpis">
         <li><span className="kpi-value">{eur(grandTotal)}</span><span className="kpi-label">{t("kpiRaised")}</span></li>
         <li><span className="kpi-value">{teams}</span><span className="kpi-label">{t("kpiTeams")}</span></li>

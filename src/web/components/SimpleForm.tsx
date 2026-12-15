@@ -8,11 +8,16 @@ import type { FormState } from "@/server/validation/schemas";
 export interface FieldDef {
   name: string;
   label: string;
-  type?: "text" | "email" | "tel" | "number" | "textarea" | "select" | "date" | "checkbox";
+  type?: "text" | "email" | "tel" | "number" | "textarea" | "select" | "date" | "checkbox" | "file";
   required?: boolean;
   autoComplete?: string;
   options?: { value: string; label: string }[];
   help?: string;
+  /** Overrides the generic "required" message when the field is invalid. */
+  errorText?: string;
+  /** For type "file". */
+  accept?: string;
+  multiple?: boolean;
 }
 
 type Action = (prev: FormState, formData: FormData) => Promise<FormState>;
@@ -142,11 +147,21 @@ export default function SimpleForm({
                   <option key={o.value} value={o.value}>{o.label}</option>
                 ))}
               </select>
+            ) : f.type === "file" ? (
+              <input
+                id={fid}
+                name={f.name}
+                type="file"
+                accept={f.accept}
+                multiple={f.multiple}
+                aria-invalid={invalid || undefined}
+                aria-describedby={common["aria-describedby"]}
+              />
             ) : (
               <input {...common} type={f.type ?? "text"} {...(f.type === "number" ? { min: 0, step: "0.01" } : {})} />
             )}
             {f.help && <p className="hint" id={`${fid}-help`}>{f.help}</p>}
-            {invalid && <p className="error" id={`${fid}-err`} role="alert">{t("required")}</p>}
+            {invalid && <p className="error" id={`${fid}-err`} role="alert">{f.errorText ?? t("required")}</p>}
           </div>
         );
       })}

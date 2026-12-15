@@ -14,12 +14,13 @@ type Step = { title: string; text: string };
 type Flow = { label: string; value: string };
 type Faq = { q: string; a: string };
 type Explore = { title: string; text: string; cta: string };
-const EXPLORE_LINKS = ["/workshops", "/impact", "/foundations"] as const;
+const EXPLORE_LINKS = ["/workshops", "/impact", "/foundations", "/centers", "/scholarships", "/stories"] as const;
 
 export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("home");
+  const p = await getTranslations("photos");
   const stats = t.raw("stats") as Stat[];
   const how = t.raw("how") as How[];
   const impact = t.raw("impact") as Impact[];
@@ -35,6 +36,14 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   return (
     <div className="home">
       <section className="hero" aria-labelledby="home-title">
+        <Image
+          className="hero-bg"
+          src="/img/hero-banner.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+        />
         <div className="container hero-grid">
           <div className="hero-copy">
             <p className="eyebrow">{t("eyebrow")}</p>
@@ -53,9 +62,6 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                 </li>
               ))}
             </ul>
-          </div>
-          <div className="hero-art">
-            <Image src="/img/hero.svg" alt={t("heroAlt")} width={640} height={560} priority unoptimized />
           </div>
         </div>
       </section>
@@ -84,7 +90,6 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               </li>
             ))}
           </ul>
-          <p className="stats-note" aria-hidden="true">{t("statsTitle")}</p>
         </div>
       </section>
 
@@ -166,6 +171,14 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         <div className="container narrow center">
           <h2 id="inclusion-title">{t("inclusionTitle")}</h2>
           <p>{t("inclusionText")}</p>
+          <Image
+            className="photo-frame photo-wide"
+            src="/img/photo-street-football.jpg"
+            alt={p("streetFootball")}
+            width={657}
+            height={456}
+            sizes="(min-width: 48rem) 40rem, 90vw"
+          />
           <ul className="inclusion-list">
             {inclusion.map((i) => (
               <li key={i}>{i}</li>
@@ -215,13 +228,22 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               </figure>
             ))}
           </div>
-          <p className="small center">{t("storiesNote")}</p>
+          <p className="center">
+            <Link className="btn secondary" href="/stories">{t("storiesMore")}</Link>
+          </p>
         </div>
       </section>
 
       <section className="volunteer optional" aria-labelledby="vol-title">
         <div className="container volunteer-grid">
-          <Image src="/img/volunteer.svg" alt={t("volunteerAlt")} width={640} height={520} unoptimized />
+          <Image
+            className="photo-frame"
+            src="/img/photo-coach.jpg"
+            alt={p("coach")}
+            width={576}
+            height={384}
+            sizes="(min-width: 52rem) 32rem, 90vw"
+          />
           <div>
             <h2 id="vol-title">{t("volunteerTitle")}</h2>
             <p>{t("volunteerText")}</p>

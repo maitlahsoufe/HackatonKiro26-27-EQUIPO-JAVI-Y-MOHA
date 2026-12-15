@@ -1,5 +1,6 @@
 {
   "meta": {
+    "title": "Fair Play Kids",
     "description": "Fair Play Kids-ek diru-laguntzak, laguntzak eta entrenatzaile boluntarioak ematen dizkie baliabide gutxiko haurren kirol taldeei. Eman dohaintza eta kendu zergetan."
   },
   "common": {
@@ -9,6 +10,8 @@
     "send": "Bidali",
     "back": "Atzera",
     "print": "Inprimatu",
+    "yes": "Bai",
+    "no": "Ez",
     "errorSummary": "Berrikusi markatutako eremuak.",
     "errorRate": "Saiakera gehiegi. Saiatu berriro minutu batzuk barru.",
     "errorServer": "Ezin izan dugu eragiketa burutu. Saiatu berriro.",
@@ -27,7 +30,10 @@
     "menu": "Nabigazio nagusia",
     "workshops": "Tailerrak",
     "impact": "Gardentasuna",
-    "foundations": "Fundazioak"
+    "foundations": "Fundazioak",
+    "centers": "Zentroak",
+    "scholarships": "Bekak",
+    "stories": "Istorioak"
   },
   "footer": {
     "legal": "Lege-oharra",
@@ -44,7 +50,7 @@
     "lead": "Fair Play Kids-en diru-laguntzak, laguntza ekonomikoak eta entrenatzaile boluntarioak ematen dizkiegu baliabide gutxiko haurren taldeei. Zure dohaintzarekin, talde oso bat itzultzen da zelaira.",
     "ctaDonate": "Dohaintza egin",
     "ctaVolunteer": "Boluntario izan nahi dut",
-    "statsTitle": "Gure eragina (demo datuak)",
+    "statsTitle": "Gure eragina",
     "stats": [
       {
         "value": "128",
@@ -134,7 +140,7 @@
         "role": "Dohaintza-egilea"
       }
     ],
-    "storiesNote": "Demostraziorako lekukotasun fikziozkoak.",
+    "storiesMore": "Irakurri istorio gehiago",
     "stepsTitle": "Dohaintza egitea erraza da",
     "steps": [
       {
@@ -213,20 +219,40 @@
     "explore": [
       {
         "title": "Tailerrak",
-        "text": "Haurrentzako kirol jarduera inklusiboak.",
+        "text": "Haur guztientzako kirol-jarduera inklusiboak.",
         "cta": "Ikusi tailerrak"
       },
       {
         "title": "Gardentasuna",
-        "text": "Grafikoak eta dohaintza bakoitza nora doan erakusten duen mapa.",
+        "text": "Grafikoak eta mapa bat, dohaintza bakoitza nora doan jakiteko.",
         "cta": "Ikusi eragina"
       },
       {
         "title": "Fundazioak",
-        "text": "Laguntzen ditugun erakundeak.",
+        "text": "Babesten ditugun erakundeak eta haiekin harremanetan jartzeko modua.",
         "cta": "Ikusi kontaktuak"
+      },
+      {
+        "title": "Errendimendu handiko zentroak",
+        "text": "Sei kontinentetan sei zentro, kirolari handien izenekin.",
+        "cta": "Ikusi zentroak"
+      },
+      {
+        "title": "Bekak",
+        "text": "Ostatua, kirol-materiala edo diru-laguntza, ezerk geldiarazi ez ditzan.",
+        "cta": "Eskatu beka bat"
+      },
+      {
+        "title": "Istorioak",
+        "text": "Auzoko talde batean hasi eta gaur goi-mailan lehiatzen diren haurrak.",
+        "cta": "Irakurri istorioak"
       }
     ]
+  },
+  "photos": {
+    "kidFootball": "Hanka batean protesia duen mutil bat, belar artifizialeko zelai batean baloi beltz bat gidatzen",
+    "streetFootball": "Haurrak lurrezko zelai batean futbolean jolasten, hesiz inguratuta, atzetik jendea begira dagoela",
+    "coach": "COACH idatzitako elastiko urdina daraman entrenatzailea bizkarrez, futbol-zelai batean ekipo gorri eta urdinak daramatzaten haur-talde bat behatzen"
   },
   "projects": {
     "title": "Proiektuak eta laguntzak",
@@ -272,7 +298,26 @@
     "sections": {
       "you": "Zure datuak",
       "amount": "Zenbatekoa",
-      "method": "Ordainketa-modua"
+      "method": "Ordainketa-modua",
+      "donation": "Zure dohaintza",
+      "contact": "Harremana",
+      "fiscal": "Ziurtagiri fiskala eta kenkaria nahi ditut (182 eredua)",
+      "fiscalBadge": "Derrigorrezko datuak"
+    },
+    "fiscal": {
+      "law": "Zure ziurtagiria igortzeko eta zure dohaintza Ogasunari aitortzeko, 49/2002 Legeak (24. artikulua) eta 182 ereduak dohaintza egiten duen pertsonaren NIF eskatzen dute. Datu hori gabe ezin dugu dohaintza erregistratu.",
+      "person": "Pertsona fisikoak: NAN edo NIE, letrarekin.",
+      "company": "Enpresak eta erakundeak: IFK.",
+      "foreign": "Espainiatik kanpo bizi bazara eta NIF edo NIErik ez baduzu, eskatu NIE bat AEATen edo Poliziaren egoitzan dohaintza egin aurretik, kenkaria nahi baduzu."
+    },
+    "subscription": {
+      "title": "Zure harpidetza",
+      "ACTIVE": "Aktiboa",
+      "CANCELLED": "Bertan behera utzia",
+      "next": "Hurrengo kargua: {date}.",
+      "cancelledOn": "{date}(e)an bertan behera utzia. Aurreko kargu guztiak kengarri izaten jarraitzen dute.",
+      "cancel": "Bertan behera utzi harpidetza",
+      "cancelHelp": "Nahi duzunean utz dezakezu bertan behera. Ez da kargu gehiagorik egingo."
     },
     "fields": {
       "kind": "Dohaintza-egile mota",
@@ -289,7 +334,28 @@
       "recurrence": "Maiztasuna",
       "once": "Behin bakarrik",
       "monthly": "Hilero",
-      "yearly": "Urtero"
+      "quarterly": "Hiruhilekoa",
+      "yearly": "Urtero",
+      "mode": "Dohaintza mota",
+      "modeOnce": "Dohaintza bakarra",
+      "modeOnceHelp": "Kargu bakarra, orain.",
+      "modeTemporary": "Aldi baterako dohaintza",
+      "modeTemporaryHelp": "Aldizkako kargu automatiko bat. Nahi duzunean uzten duzu bertan behera.",
+      "frequency": "Karguaren maiztasuna",
+      "frequencyHelp": "Lehen kargua gaur egiten da eta hurrengoak aukeratutako maiztasunarekin.",
+      "quickAmount": "Aukeratu zenbateko bat",
+      "postalCode": "Posta-kodea",
+      "givenName": "Izena",
+      "surname1": "Lehen abizena",
+      "surname2": "Bigarren abizena",
+      "taxIdPerson": "NAN edo NIE",
+      "taxIdPersonHelp": "Adibidez, 12345678Z. Ziurtagirian eta 182 ereduan agertzen da.",
+      "taxIdCompany": "IFK",
+      "taxIdCompanyHelp": "Adibidez, B12345674. Ziurtagirian eta 182 ereduan agertzen da.",
+      "province": "Probintzia",
+      "provincePlaceholder": "Aukeratu probintzia bat",
+      "provinceHelp": "Zure egoitza fiskaleko probintzia. Ogasunak 182 ereduan eskatzen du.",
+      "purpose": "Zertarako erabili nahi duzu zure dohaintza?"
     },
     "methods": {
       "TRANSFER": "Banku-transferentzia",
@@ -303,7 +369,9 @@
       "email": "Sartu baliozko posta elektroniko bat.",
       "required": "Eremu hau derrigorrezkoa da.",
       "amount": "Sartu 1 eta 100.000 euro arteko zenbatekoa.",
-      "consent": "Pribatutasun-politika onartu behar duzu."
+      "consent": "Pribatutasun-politika onartu behar duzu.",
+      "province": "Aukeratu probintzia bat.",
+      "postalCode": "Sartu probintziari dagokion 5 zifrako posta-kode bat."
     },
     "pay": {
       "title": "Dohaintzaren ordainketa",
@@ -329,8 +397,42 @@
       "beneficiary": "Onuraduna",
       "concept": "Kontzeptua",
       "certificate": "Ikusi dohaintza-ziurtagiria",
+      "certificatePdf": "Deskargatu ziurtagiria PDF formatuan",
       "certificateLater": "Ziurtagiria ordainketa baieztatzen denean egongo da eskuragarri. Gorde orri hau.",
-      "retry": "Saiatu berriro"
+      "retry": "Saiatu berriro",
+      "purpose": "Helburua"
+    },
+    "purposes": {
+      "GENERAL": "Gehien behar den tokian",
+      "PROSTHETICS": "Kirol-protesiak eta material egokitua",
+      "WORKSHOPS": "Tailer inklusiboak",
+      "EQUIPMENT": "Kirol-materiala",
+      "TRAVEL": "Joan-etorriak",
+      "FEES": "Kuotak eta aseguruak"
+    },
+    "model182": {
+      "title": "Zure dohaintzaren 182 eredua",
+      "intro": "Eman dizkiguzun datuekin, {year} ekitaldiko 182 ereduaren (dohaintzen informazio-aitorpena) zure erregistroa prestatu dugu.",
+      "year": "Ekitaldia",
+      "taxId": "NIF",
+      "name": "Abizenak eta izena",
+      "province": "Probintzia",
+      "key": "Gakoa",
+      "percentage": "Kenkari-%",
+      "amount": "Urteko zenbatekoa",
+      "nature": "Izaera",
+      "recurrence": "Errepikakortasuna",
+      "natures": {
+        "F": "Pertsona fisikoa",
+        "J": "Pertsona juridikoa"
+      },
+      "recurrences": {
+        "1": "Dohaintza-egile errepikakorra",
+        "2": "Errepikakorra ez dena"
+      },
+      "download": "Deskargatu 182 eredua (.txt)",
+      "note": "AEATen formatua duen fitxategi orientagarria (250 karaktereko erregistroak). Erakundeak hurrengo urteko urtarrilean aurkezten du 182 eredua, eta AEATen laguntza-programarekin berrikusi behar du. Erakustaldirako datuak.",
+      "incomplete": "Aurreko dohaintza bateko datu batzuk falta dira (abizenak edo probintzia). Idatzi iezaguzu osatzeko."
     }
   },
   "volunteer": {
@@ -343,9 +445,37 @@
       "sport": "Entrena dezakezun kirola",
       "city": "Herria",
       "availability": "Eskuragarritasuna (egunak eta orduak)",
-      "experience": "Esperientzia (aukerakoa)"
+      "experience": "Esperientzia (aukerakoa)",
+      "taxId": "NAN edo NIE",
+      "taxIdHelp": "Zure nortasuna eta titulazioa egiaztatzeko erabiltzen dugu.",
+      "birthDate": "Jaiotza-data",
+      "birthDateHelp": "Adin nagusikoak soilik izan daitezke boluntario.",
+      "qualification": "Titulazio mota",
+      "qualificationDetail": "Zure titulazioaren izena",
+      "qualificationDetailHelp": "Adibidez: Saskibaloiko kirol-teknikaria, 1. maila.",
+      "confirmAdult": "Adierazten dut 18 urte baino gehiago ditudala.",
+      "confirmDegree": "Adierazten dut adierazitako titulazioa dudala eta hura egiaztatzen duen dokumentua aurkeztuko dudala.",
+      "confirmClearance": "Konpromisoa hartzen dut Sexu Delitugileen Erregistro Zentraleko ziurtagiri negatiboa aurkezteko.",
+      "documents": "Zure ziurtagirien argazkiak edo PDFak",
+      "documentsHelp": "Aukerakoa, gehienez 3 fitxategi, bakoitza 5 MB-koa. JPG, PNG edo PDF formatuak. Egokia zarela frogatzeko balio dute.",
+      "documentsError": "Berrikusi fitxategiak: gehienez 3, bakoitza 5 MB-koa eta JPG, PNG edo PDF formatuan."
     },
-    "success": "Eskerrik asko. Zure eskaera jaso dugu eta zurekin harremanetan jarriko gara."
+    "success": "Eskerrik asko. Zure eskaera jaso dugu eta zurekin harremanetan jarriko gara.",
+    "requirementsTitle": "Baldintzak",
+    "requirements": [
+      "18 urte beteta izatea.",
+      "Kirolarekin, hezkuntzarekin edo osasunarekin lotutako titulazioa izatea.",
+      "Hasi aurretik Sexu Delitugileen Erregistro Zentraleko ziurtagiri negatiboa aurkeztea, legeak adingabeekin lan egiteko eskatzen duen bezala.",
+      "Gutxienez denboraldi batez konpromisoa hartzea. Lehen laguntzen oinarrizko prestakuntza ematen dizugu."
+    ],
+    "qualifications": {
+      "COACH": "Kirol-teknikaria (titulu ofiziala)",
+      "PHYSICAL_EDUCATION": "Jarduera Fisikoaren eta Kirolaren Zientziak edo Hezkuntza Fisikoko Irakasletza",
+      "PHYSIO": "Fisioterapia",
+      "PSYCHOLOGY": "Psikologia",
+      "EDUCATION": "Gizarte Hezkuntza, Irakasletza edo beste hezkuntza-titulu bat",
+      "OTHER": "Lotutako beste titulazio bat"
+    }
   },
   "contact": {
     "title": "Kontaktua",
@@ -382,6 +512,13 @@
   "certificate": {
     "title": "Dohaintza-ziurtagiria",
     "annualTitle": "Dohaintzen urteko ziurtagiria",
+    "downloadPdf": "Deskargatu PDFa",
+    "historyTitle": "Dohaintzen historia",
+    "reference": "Erreferentzia",
+    "type": "Mota",
+    "typeOnce": "Bakarra",
+    "typeTemporary": "Aldi baterakoa",
+    "accumulated": "Pilatutako zenbateko osoa",
     "number": "Zenbakia",
     "issuedOn": "Igorpen-data",
     "entity": "Erakunde onuraduna",
@@ -392,10 +529,13 @@
     "date": "Dohaintzaren data",
     "amount": "Zenbatekoa",
     "method": "Ordainketa-modua",
+    "text1": "Ziurtagiria igortzen duen erakundea mezenasgoaren onuradun diren erakundeen artean dago, irabazi-asmorik gabeko erakundeen zerga-araubideari eta mezenasgorako zerga-pizgarriei buruzko 49/2002 Legearen (abenduaren 23koa) III. tituluan araututa.",
+    "text2": "Dohaintza ezeztaezina da, 49/2002 Legearen 24. artikuluarekin bat etorriz.",
     "annualIntro": "{entity}, {entityTaxId} IFZ duena, ziurtatzen du dohaintza-egilearen honako dohaintzak jaso dituela {year} ekitaldian:",
     "total": "Ekitaldiaren guztizkoa",
     "verifyWith": "Egiaztapen-kodea",
-    "verifyAt": "Benetakotasuna hemen egiaztatu dezakezu:"
+    "verifyAt": "Benetakotasuna hemen egiaztatu dezakezu:",
+    "demo": "Erakustaldirako dokumentua, datu fikziozkoekin. Ez du baliorik zerga-arloan."
   },
   "verify": {
     "title": "Ziurtagiria egiaztatu",
@@ -403,7 +543,426 @@
     "code": "Egiaztapen-kodea",
     "check": "Egiaztatu",
     "valid": "Baliozko ziurtagiria.",
-    "invalid": "Ez dago kode horrekin ziurtagiririk."
+    "invalid": "Ez dago kode horrekin ziurtagiririk.",
+    "data": "{number} zenbakia, {date}(e)an igorria. Dohaintza-egilearen NIF: {taxId}. Zenbatekoa: {amount}."
+  },
+  "admin": {
+    "title": "Administrazio-panela",
+    "login": "Panelerako sarbidea",
+    "email": "Helbide elektronikoa",
+    "password": "Pasahitza",
+    "enter": "Sartu",
+    "logout": "Itxi saioa",
+    "badCredentials": "Posta elektronikoa edo pasahitza okerra da.",
+    "entity": "Erakundearen fitxa",
+    "entityIncomplete": "Osatu erakundearen fitxa ziurtagiriak igortzeko.",
+    "name": "Izendapena",
+    "taxId": "NIF",
+    "address": "Helbidea",
+    "iban": "IBAN",
+    "bizum": "Bizum telefonoa",
+    "contactEmail": "Harremanetarako posta elektronikoa",
+    "law49": "49/2002 Legearen zerga-araubidera atxikitako erakundea",
+    "save": "Gorde",
+    "saved": "Gordeta.",
+    "donations": "Dohaintzak",
+    "donors": "Dohaintza-egileak",
+    "volunteers": "Boluntarioak",
+    "messages": "Harremanetarako mezuak",
+    "teamRequests": "Taldeen eskaerak",
+    "dataRequests": "Eskubideen eskaerak",
+    "date": "Data",
+    "donor": "Dohaintza-egilea",
+    "amount": "Zenbatekoa",
+    "method": "Ordainketa-modua",
+    "status": "Egoera",
+    "actions": "Ekintzak",
+    "confirm": "Berretsi kobrantza",
+    "issue": "Igorri ziurtagiria",
+    "viewCertificate": "Ikusi ziurtagiria",
+    "annual": "Urteko ziurtagiria",
+    "year": "Ekitaldia",
+    "name2": "Izena",
+    "email2": "Posta elektronikoa",
+    "sport": "Kirola",
+    "city": "Herria",
+    "empty": "Ez dago erregistrorik.",
+    "exportM182": "Deskargatu 182 eredua (.txt)",
+    "exportCsv": "Deskargatu CSV Excelerako",
+    "filter": "Iragazi",
+    "groupedNote": "{count} dohaintza-egile, ekitaldi honetan osatutako dohaintzekin, guztira {total}. NIF bakoitza behin bakarrik agertzen da, bere kuota guztiak batuta.",
+    "postalCode": "Posta-kodea",
+    "donationKinds": "Dohaintzak",
+    "onceShort": "bakarrak",
+    "temporaryShort": "aldi baterakoak",
+    "fiscalRecurrence": "Errepikakorra",
+    "yes": "Bai",
+    "no": "Ez",
+    "documents": "Ziurtagiriak",
+    "scholarships": "Beka-eskaerak",
+    "childName": "Adingabea",
+    "scholarshipKind": "Beka mota",
+    "dataNote": "Datu pertsonalak partzialki ezkutatuta daude.",
+    "model182Title": "182 eredua",
+    "model182Text": "Deskargatu ekitaldiko fitxategia dohaintza-egile guztiekin (250 karaktereko erregistroak, AEATen formatua). Aurkeztu aurretik, berrikusi AEATen laguntza-programarekin.",
+    "model182Hint": "Harremanetarako pertsona eta haren telefonoa 182 ereduan sartzen dira.",
+    "contactPerson": "Harremanetarako pertsona (abizenak eta izena)",
+    "contactPhone": "Harremanetarako telefonoa",
+    "ref": "Erref.",
+    "subject": "Gaia",
+    "team": "Taldea",
+    "type": "Mota"
+  },
+  "legal": {
+    "draftNotice": "Zirriborro gisa sortutako testu orientagarria. Lege-profesional batek berrikusi behar du ekoizpenean erabili aurretik.",
+    "updated": "Dokumentuaren bertsioa",
+    "notice": {
+      "title": "Lege-oharra",
+      "sections": [
+        {
+          "h": "Webgunearen titularra",
+          "p": "Webgune hau Fair Play Kids erakundearena da (erakustaldirako erakunde fikziozkoa), G12345674 NIFarekin eta Calle Demo 1, 28000 Madrilen helbidea duena. Harremana: info@fairplaykids.example."
+        },
+        {
+          "h": "Xedea",
+          "p": "Erakundearen jarduerari buruzko informazioa ematea, dohaintzak jasotzea eta boluntariotza-eskaerak eta kirol-taldeen laguntza-eskaerak kudeatzea."
+        },
+        {
+          "h": "Jabetza intelektuala",
+          "p": "Webguneko edukiak erakundearenak dira edo lizentziarekin erabiltzen dira. Ez da onartzen baimenik gabe erreproduzitzea, erabilera pertsonalerako izan ezik."
+        },
+        {
+          "h": "Erantzukizuna",
+          "p": "Erakundeak informazioa zuzena eta eguneratua izatea saiatzen da, baina ez du bermatzen akatsik ez dagoenik edo zerbitzua etengabe erabilgarri egongo denik."
+        },
+        {
+          "h": "Aplikatu beharreko legeria",
+          "p": "Webgune hau Espainiako legeak arautzen du, bereziki 34/2002 Legea (LSSI-CE). Edozein gatazkatarako, erakundearen helbideko epaitegiak izango dira eskudunak, legeak beste foru bat ezartzen duenean izan ezik."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Pribatutasun-politika",
+      "sections": [
+        {
+          "h": "Tratamenduaren arduraduna",
+          "p": "Fair Play Kids, G12345674 NIFa, Calle Demo 1, 28000 Madril. Harremana: privacidad@fairplaykids.example."
+        },
+        {
+          "h": "Zer datu tratatzen ditugun eta zertarako",
+          "p": "Dohaintzak: izena edo izen soziala, NIFa, egoitza fiskala, posta elektronikoa, zenbatekoa, ordainketa-modua eta data. Dohaintza erregistratzeko eta zerga-ziurtagiria igortzeko erabiltzen ditugu. Boluntariotza: izena, posta elektronikoa, telefonoa, kirola, herria, erabilgarritasuna eta esperientzia, zure hautagaitza kudeatzeko. Harremana eta taldeen eskaerak: bidaltzen dizkiguzun datuak, erantzun ahal izateko."
+        },
+        {
+          "h": "Oinarri juridikoa",
+          "p": "Zure baimena (DBEO 6.1.a art.) boluntariotzarako, harremanerako eta eskaeretarako. Dohaintzaren gauzatzea eta zerga-arloko lege-betebeharren betetzea (DBEO 6.1.b eta 6.1.c art., 49/2002 Legea eta 182 ereduaren araudia) dohaintzetarako."
+        },
+        {
+          "h": "Gordetzea",
+          "p": "Dohaintzen datuak zerga- eta merkataritza-araudiak eskatzen duen epean gordetzen dira. Gainerakoak, zure eskaera erantzuteko beharrezkoa den bitartean eta, ondoren, preskripzio-epeetan blokeatuta."
+        },
+        {
+          "h": "Hartzaileak",
+          "p": "Ez dizkiegu datuak hirugarrenei lagatzen, legeak eskatzen duenean Zerga Administrazioari izan ezik. Ordainketa-hornitzaileek ordainketaren datuen eragile edo arduradun independente gisa jarduten dute. Ez ditugu txartelen datuak gure zerbitzarietan tratatzen. Aukerako laukia markatzen baduzu, zure izena eta posta elektronikoa fundazioen orriko fundazio laguntzaileekin partekatuko ditugu, beren jardueren berri emateko soilik. Baimen hori nahi duzunean ken dezakezu."
+        },
+        {
+          "h": "Zure eskubideak",
+          "p": "Sarbide, zuzenketa, ezabaketa, aurkakotasun, mugaketa eta eramangarritasun eskubideak erabil ditzakezu eskubideen orritik edo adierazitako harremanera idatziz. Ados ez bazaude, erreklamazioa aurkez dezakezu Datuak Babesteko Espainiako Agentziaren aurrean (aepd.es)."
+        },
+        {
+          "h": "Adingabeak",
+          "p": "Formularioak 14 urte baino gehiago dituzten pertsonei zuzenduta daude."
+        },
+        {
+          "h": "Segurtasuna",
+          "p": "Neurri tekniko eta antolaketa-neurri zentzuzkoak aplikatzen ditugu: konexio zifratua, sarbide murriztua eta hash bidez gordetako pasahitzak."
+        },
+        {
+          "h": "182 eredua eta zerga-betebeharrak",
+          "p": "Zure dohaintzaren datuekin (NIFa, abizenak eta izena, probintzia, zenbatekoa eta data) 182 ereduaren zure erregistroa prestatzen dugu, eta erakundeak Zerga Agentziari aurkezten dio. Oinarri juridikoa: lege-betebeharra (49/2002 Legea eta 182 ereduaren araudia). Zure erregistroa deskarga dezakezu zure dohaintzaren egoera-orritik."
+        },
+        {
+          "h": "Boluntariotza eta tailerrak",
+          "p": "Boluntario izateko NAN edo NIE, jaiotza-data (18 urte baino gehiagoko pertsonak soilik) eta zure titulazioa eskatzen ditugu, eta Sexu Delitugileen Erregistro Zentraleko ziurtagiri negatiboa eskatuko dizugu. Zure hautagaitza baloratzeko soilik erabiltzen ditugu. Tailerretan izena helduek ematen dute, arduradun gisa, eta haurraren adina soilik eskatzen dugu."
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Cookie-politika",
+      "sections": [
+        {
+          "h": "Zer dira",
+          "p": "Cookieak webgune bat bisitatzean zure gailuan gordetzen diren fitxategi txikiak dira."
+        },
+        {
+          "h": "Erabiltzen ditugun cookieak",
+          "p": "NEXT_LOCALE (teknikoa, urtebete): zure hizkuntza gogoratzen du. cookie_consent (teknikoa, 6 hilabete): cookieei buruzko zure aukera gordetzen du. admin_session (teknikoa, langile baimenduentzat soilik, 8 ordu): panelaren saioa mantentzen du. Gainera, zure erabilgarritasun-lehentasunak nabigatzailearen biltegiratze lokalean gordetzen dira (fpk-a11y gakoa) eta ez dira zerbitzarira bidaltzen."
+        },
+        {
+          "h": "Analisi- eta publizitate-cookieak",
+          "p": "Webgune honek ez du analisi- edo publizitate-cookierik erabiltzen. Erabiliko balira, zure baimenaren ondoren soilik aktibatuko lirateke."
+        },
+        {
+          "h": "Nola aldatu zure aukera",
+          "p": "Zure aukera edonoiz alda dezakezu orriaren oineko «Konfiguratu cookieak» estekatik, edo cookieak ezabatu zure nabigatzailean."
+        }
+      ]
+    }
+  },
+  "charts": {
+    "title": "Eragin-panela",
+    "kpiLabel": "Funtsezko zifrak",
+    "kpiFunds": "bildu dira {from} eta {to} artean",
+    "kpiPeople": "lagundutako haurrak",
+    "kpiCountries": "herrialde",
+    "kpiContinents": "kontinente",
+    "tabs": {
+      "funds": "Bildutako dirua",
+      "people": "Lagundutako pertsonak",
+      "countries": "Herrialdeak"
+    },
+    "continents": {
+      "EU": "Europa",
+      "AF": "Afrika",
+      "AS": "Asia",
+      "OC": "Ozeania",
+      "NA": "Ipar Amerika",
+      "SA": "Hego Amerika"
+    },
+    "fundsTitle": "Urteko bildutako dirua",
+    "filterContinent": "Kontinentea",
+    "allContinents": "Kontinente guztiak",
+    "vsPrevious": "aurreko urtearekin alderatuta",
+    "ofPeriod": "aldiaren guztizkoarena",
+    "showTable": "Ikusi datuak taula batean",
+    "year": "Urtea",
+    "funds": "Bildutakoa",
+    "total": "Guztira",
+    "peopleTitle": "Kontinenteko lagundutako haurrak",
+    "peopleDetail": "{people} pertsona (guztizkoaren {share}) {countries} herrialdetan. 2022tik bildutakoa: {funds}.",
+    "countriesTitle": "Herrialdeen sailkapena",
+    "metric": "Ordenatu honen arabera",
+    "metric_people": "Lagundutako pertsonak",
+    "metric_funds": "{year}an bildutakoa",
+    "countriesNote": "{year} ekitaldiko bilketa. Lagundutako pertsonak lehen programatik pilatutako guztizkoa dira."
+  },
+  "centers": {
+    "title": "Errendimendu handiko zentroak",
+    "lead": "Sei kontinentetan sei zentro, non haurrek teknikari titulatuekin, material egokituarekin eta laguntza psikologikoarekin entrenatzen duten. Zentro bakoitzak zailtasun bat ibilbide apartekoa bihurtu zuen kirolari baten izena darama.",
+    "sports": "Praktikatzen diren kirolak",
+    "contact": "Harremana",
+    "address": "Helbidea",
+    "phone": "Telefonoa",
+    "email": "Posta elektronikoa",
+    "inHonour": "Omenaldi gisa:",
+    "scholarshipCta": "Eskatu beka bat zentro honetan",
+    "items": [
+      {
+        "id": "perales",
+        "continent": "Europa",
+        "name": "Teresa Perales Errendimendu Handiko Zentroa",
+        "city": "Zaragoza, Espainia",
+        "woman": "Teresa Perales",
+        "story": "Espainiako igerilari paralinpikoa. 19 urterekin hanketako mugikortasuna galdu zuen eta igeriketa Joko Paralinpikoen historiako domina gehien dituzten kirolarien artean kokatzen duen ibilbide bihurtu zuen.",
+        "address": "Avenida de la Ciudad Deportiva, 12, 50018 Zaragoza",
+        "phone": "+34 976 55 01 20",
+        "email": "zaragoza@fairplaykids.org",
+        "sports": [
+          "Igeriketa egokitua",
+          "Gurpil-aulkiko saskibaloia",
+          "Atletismoa",
+          "Futbol inklusiboa",
+          "Boccia"
+        ]
+      },
+      {
+        "id": "elmoutawakel",
+        "continent": "Afrika",
+        "name": "Nawal El Moutawakel Errendimendu Handiko Zentroa",
+        "city": "Casablanca, Maroko",
+        "woman": "Nawal El Moutawakel",
+        "story": "Marokoar atleta. 1984ko Los Angeleseko Jokoetan 400 metro hesidunak irabazi zituen, eta herrialde musulman bateko lehen emakumea eta Marokoko lehen txapeldun olinpikoa izan zen. Milaka neskatorentzat bidea ireki zuen.",
+        "address": "Boulevard Al Massira, 45, Casablanca",
+        "phone": "+212 522 55 01 36",
+        "email": "casablanca@fairplaykids.org",
+        "sports": [
+          "Atletismoa",
+          "Futbola",
+          "Saskibaloia",
+          "Judoa",
+          "Boleibola"
+        ]
+      },
+      {
+        "id": "kom",
+        "continent": "Asia",
+        "name": "Mary Kom Errendimendu Handiko Zentroa",
+        "city": "Imphal, India",
+        "woman": "Mary Kom",
+        "story": "Manipurreko nekazari-familia bateko boxeolari indiarra. Sei aldiz izan zen munduko txapeldun eta Londres 2012an brontzezko domina olinpikoa irabazi zuen, ama zela jada.",
+        "address": "Khuman Lampak Sports Complex Road, Imphal, Manipur 795001",
+        "phone": "+91 385 255 0142",
+        "email": "imphal@fairplaykids.org",
+        "sports": [
+          "Boxeoa",
+          "Halterofilia",
+          "Atletismoa",
+          "Badmintona",
+          "Futbola"
+        ]
+      },
+      {
+        "id": "freeman",
+        "continent": "Ozeania",
+        "name": "Cathy Freeman Errendimendu Handiko Zentroa",
+        "city": "Brisbane, Australia",
+        "woman": "Cathy Freeman",
+        "story": "Australiako abiadura-korrikalari aborigenea. Sydney 2000ko Jokoetan 400 metroak irabazi zituen bere herrialdearen aurrean, eta adiskidetzearen eta komunitate indigenen harrotasunaren ikur bihurtu zen.",
+        "address": "42 Athletic Parade, Brisbane QLD 4000",
+        "phone": "+61 7 5550 0173",
+        "email": "brisbane@fairplaykids.org",
+        "sports": [
+          "Atletismoa",
+          "Igeriketa",
+          "Rugby egokitua",
+          "Saskibaloia",
+          "Gimnasia"
+        ]
+      },
+      {
+        "id": "rudolph",
+        "continent": "Ipar Amerika",
+        "name": "Wilma Rudolph Errendimendu Handiko Zentroa",
+        "city": "Nashville, Ameriketako Estatu Batuak",
+        "woman": "Wilma Rudolph",
+        "story": "Estatu Batuetako abiadura-korrikalaria. Txikitan poliomielitisa gainditu zuen eta hanka batean aparatu ortopedikoa eraman behar izan zuen. Erroma 1960an hiru urrezko domina olinpiko irabazi zituen eta munduko emakumerik azkarrena izan zen.",
+        "address": "1200 Rudolph Way, Nashville, TN 37208",
+        "phone": "+1 615 555 0148",
+        "email": "nashville@fairplaykids.org",
+        "sports": [
+          "Atletismoa",
+          "Saskibaloia",
+          "Gurpil-aulkiko saskibaloia",
+          "Igeriketa",
+          "Futbola"
+        ]
+      },
+      {
+        "id": "marta",
+        "continent": "Hego Amerika",
+        "name": "Marta Vieira da Silva Errendimendu Handiko Zentroa",
+        "city": "Maceió, Brasil",
+        "woman": "Marta Vieira da Silva",
+        "story": "Alagoasko familia xume batean jaiotako futbolari brasildarra. Kalean mutilekin jolasten hasi zen eta FIFAk sei aldiz aukeratu zuen munduko jokalaririk onena.",
+        "address": "Avenida da Paz, 880, Maceió, Alagoas",
+        "phone": "+55 82 5550 0194",
+        "email": "maceio@fairplaykids.org",
+        "sports": [
+          "Futbola",
+          "Futsala",
+          "Boleibola",
+          "Capoeira",
+          "Atletismoa",
+          "Igeriketa"
+        ]
+      }
+    ]
+  },
+  "stories": {
+    "title": "Auzoko talde batean hasi ziren istorioak",
+    "lead": "Haur hauek beka batekin, baloi batekin eta haiengan sinesten zuen norbaitekin hasi ziren. Gaur goi-mailan lehiatzen dira.",
+    "from": "Beka hemendik:",
+    "now": "Gaur",
+    "cta": "Lagun iezaguzu hurrengo istorioa idazten",
+    "items": [
+      {
+        "name": "Karim",
+        "age": 26,
+        "now": "Base profesionala NBAn",
+        "from": "2012",
+        "text": "11 urterekin ez zuen entrenatzeko zapatilarik. Material-bekak lehenengoak eman zizkion, eta boluntario zen entrenatzaile batek base gisa jokatzen irakatsi zion. 19 urterekin unibertsitatean sartu zen kirol-beka batekin."
+      },
+      {
+        "name": "Daniela",
+        "age": 23,
+        "now": "Atezaina Ligue 1 femeninoan",
+        "from": "2015",
+        "text": "Casablancako zentrora iritsi zenean, hanka-protesia txiki geratu zitzaion. Diru-laguntzari esker urtero alda zezakeen, eta atezain gisa hazteari ez dio utzi."
+      },
+      {
+        "name": "Mateo",
+        "age": 28,
+        "now": "Boxeolari profesionala, Espainiako txapelduna",
+        "from": "2010",
+        "text": "Kalean borrokatzen zuen, boluntario batek arauekin boxeoa probatzea proposatu zion arte. Kirolak diziplina eman zion eta ostatu-bekari esker aldi berean ikasi eta entrenatu ahal izan zuen."
+      },
+      {
+        "name": "Amara",
+        "age": 25,
+        "now": "Igeriketako dominadun olinpikoa",
+        "from": "2013",
+        "text": "12 urterekin ikasi zuen igeri egiten, tailer-programak bere auzoan ireki zuen igerilekuan. Hamar urte geroago, podium olinpikora igo zen."
+      },
+      {
+        "name": "Youssef",
+        "age": 22,
+        "now": "Erdilaria Ligue 1ean",
+        "from": "2016",
+        "text": "Oinutsik jokatzen zuen lurrezko zelai batean. Bilatzaile batek fundazioaren txapelketa batean ikusi zuen eta gaur bere familia osoa mantentzen du."
+      },
+      {
+        "name": "Lucía",
+        "age": 24,
+        "now": "Judoko dominadun olinpikoa",
+        "from": "2014",
+        "text": "Jaiotzatik gorra, judoan tatamiak dena esaten duen kirol bat aurkitu zuen. Fundazioak bere klubaren kuotak eta lehiaketetako zeinu-hizkuntzako interpreteak ordaindu zituen."
+      }
+    ]
+  },
+  "scholarships": {
+    "title": "Fair Play Kids bekak",
+    "lead": "Urrutira iristeko gogoa duen haur bati ezerk geldiarazi ez diezaion. Hiru beka mota daude, eta gehien laguntzen dizuna eska dezakezu.",
+    "typesTitle": "Beka motak",
+    "types": {
+      "LODGING": {
+        "name": "Ostatua errendimendu handiko zentro batean",
+        "text": "Gela, otorduak, eskola-laguntza eta eguneroko entrenamendua gure sei zentroetako batean."
+      },
+      "MATERIAL": {
+        "name": "Dohaintzan emandako kirol-materiala",
+        "text": "Zapatilak, ekipamendua, baloiak eta material egokitua, kirol-aulkiak eta protesiak barne."
+      },
+      "FINANCIAL": {
+        "name": "Diru-laguntza",
+        "text": "Klub-kuotak, aseguruak, lehiaketetarako bidaiak eta fisioterapia."
+      }
+    },
+    "requirementsTitle": "Nola ematen da",
+    "requirements": [
+      "Eskaera beti heldu batek egiten du, adingabearen aita, ama edo legezko tutorea izanik.",
+      "Berariaz baimendu behar du adingabearen datuak tratatzea.",
+      "Kontatu zergatik aukeratu behar duten: bere istorioa, bere ahalegina eta zer lortu nahi duen.",
+      "Batzorde batek eskaerak berrikusten ditu eta posta elektronikoz erantzungo dizugu."
+    ],
+    "formTitle": "Eskatu beka bat",
+    "fields": {
+      "childName": "Haurraren izena",
+      "childBirthDate": "Jaiotza-data",
+      "childBirthDateHelp": "5 eta 17 urte artekoa.",
+      "sport": "Praktikatzen duen kirola",
+      "center": "Errendimendu handiko zentroa (aukerakoa)",
+      "centerNone": "Lehentasunik ez",
+      "kind": "Eskatzen duzun beka mota",
+      "motivation": "Zergatik aukeratu behar dute?",
+      "motivationHelp": "Gutxienez 50 karaktere. Kontatu zure istorioa eta zure ametsa.",
+      "guardianName": "Aitaren, amaren edo legezko tutorearen izena eta abizenak",
+      "guardianTaxId": "Legezko tutorearen NAN edo NIE",
+      "guardianTaxIdHelp": "Baimena ematen duena zu zarela egiaztatzeko erabiltzen dugu.",
+      "guardianEmail": "Legezko tutorearen posta elektronikoa",
+      "guardianPhone": "Telefonoa (aukerakoa)",
+      "guardianAuthorization": "Adingabearen aita, ama edo legezko tutorea naiz, eta eskaera hau eta haren datuen tratamendua baloratzeko baimentzen ditut."
+    },
+    "submit": "Bidali eskaera",
+    "success": "Eskaera jaso dugu. Batzorde batek berrikusiko du eta adierazitako posta elektronikora idatziko dizugu."
   },
   "a11y": {
     "button": "Irisgarritasuna",
@@ -419,7 +978,7 @@
         "help": "Distrakzio gutxiago: apaingarriak kendu eta edukia zutabe bakarrean."
       },
       "easy": {
-        "name": "Irakurketa erraza (Down sindromea)",
+        "name": "Irakurketa erraza",
         "help": "Letra handia, esaldi laburrak eta botoi handiak."
       },
       "contrast": {
@@ -435,5 +994,165 @@
     "stopReading": "Irakurketa gelditu",
     "reset": "Berrezarri",
     "close": "Itxi"
+  },
+  "workshops": {
+    "title": "Tailer inklusiboak",
+    "lead": "Haur bakoitzak bere erara parte hartzeko pentsatutako kirol-jarduerak. Guztiek monitore prestatuak eta material egokitua dituzte.",
+    "audience": "Hauentzat",
+    "when": "Noiz",
+    "where": "Non",
+    "seats": "Plazak",
+    "signupTitle": "Eman izena tailer batean",
+    "signupLead": "Izen-ematea heldu arduradun batek egiten du. Haurraren adina soilik eskatzen dugu.",
+    "fields": {
+      "workshop": "Tailerra",
+      "guardianName": "Heldu arduradunaren izena",
+      "email": "Posta elektronikoa",
+      "phone": "Telefonoa (aukerakoa)",
+      "childAge": "Haurraren adina",
+      "childAgeHelp": "3 eta 18 urte artekoa."
+    },
+    "success": "Izen-ematea jaso dugu. Idatziko dizugu plaza berresteko.",
+    "items": [
+      {
+        "id": "wheelchair-basket",
+        "title": "Gurpil-aulkiko saskibaloia",
+        "text": "Saskibaloi egokituarekin lehen kontaktua. Kirol-aulkiak guk jartzen ditugu.",
+        "audience": "8 eta 14 urte artekoak, desgaitasun fisikoarekin edo gabe",
+        "when": "Larunbatak, 10:00etatik 12:00etara",
+        "where": "Demo Kiroldegia, Madril",
+        "seats": "12 plaza"
+      },
+      {
+        "id": "inclusive-football",
+        "title": "Futbol inklusiboa",
+        "text": "Talde mistoak, non guztiek jokatzen duten, arau egokituekin eta entrenatzaile prestatuekin.",
+        "audience": "7 eta 12 urte artekoak",
+        "when": "Igandeak, 11:00etatik 13:00etara",
+        "where": "Demo Udal Zelaia, Valentzia",
+        "seats": "20 plaza"
+      },
+      {
+        "id": "calm-sports",
+        "title": "Kirola lasaitasunez (ADHD)",
+        "text": "Errutina bisualak, pausa aktiboak eta estimulu gutxi dituzten saioak, arreta eta autorregulazioa laguntzeko.",
+        "audience": "6 eta 12 urte artekoak, ADHDarekin edo gabe",
+        "when": "Asteartetan eta ostegunetan, 17:30etik 18:30era",
+        "where": "Demo Gimnasioa, Bartzelona",
+        "seats": "10 plaza"
+      },
+      {
+        "id": "easy-athletics",
+        "title": "Atletismoa irakurketa errazean (Down sindromea)",
+        "text": "Piktogramadun zirkuituak eta urratsez urratseko azalpenak, haur bakoitza bere erritmoan.",
+        "audience": "8 eta 16 urte artekoak, Down sindromearekin edo gabe",
+        "when": "Asteazkenak, 17:00etatik 18:30era",
+        "where": "Demo Pista, Sevilla",
+        "seats": "12 plaza"
+      },
+      {
+        "id": "prosthetics-run",
+        "title": "Protesiekin korrika",
+        "text": "Teknikari ortopedikoekin egiten den tailerra: lasterketa-xafla probatzea eta korrika egiteko teknika.",
+        "audience": "10 eta 18 urte artekoak, protesiarekin edo gabe",
+        "when": "Hilean larunbat bat, 10:00etatik 13:00etara",
+        "where": "Demo Pista, Bilbo",
+        "seats": "8 plaza"
+      },
+      {
+        "id": "epilepsy-safe",
+        "title": "Kirol segurua epilepsiarekin",
+        "text": "Argi estroboskopikorik gabeko jarduerak, eta lehen laguntzetan prestatutako langileekin.",
+        "audience": "7 eta 14 urte artekoak, epilepsiarekin edo gabe",
+        "when": "Ostiralak, 17:00etatik 18:30era",
+        "where": "Demo Pabilioia, A Coruña",
+        "seats": "10 plaza"
+      }
+    ]
+  },
+  "foundations": {
+    "title": "Babesten ditugun fundazioak",
+    "lead": "Desgaitasuna duten haurrei laguntzen dieten erakundeekin lan egiten dugu. Haiekin zuzenean jar zaitezke harremanetan.",
+    "demo": "Erakustaldirako erakunde eta kontaktu fikziozkoak",
+    "shareNote": "Zure datuak fundazio hauekin partekatzen ditugu soilik formularioetako aukerako laukia onartzen baduzu.",
+    "privacyLink": "Pribatutasun-politika",
+    "items": [
+      {
+        "name": "Fundación Paso a Paso",
+        "focus": "Protesiak eta kirol-ortopedia",
+        "text": "Adingabeentzako lasterketa-protesiak eta kirol-aulkiak egokitzen ditu.",
+        "city": "Madril",
+        "email": "contacto@pasoapaso.example",
+        "phone": "+34 900 000 101",
+        "web": "www.pasoapaso.example"
+      },
+      {
+        "name": "Asociación Sin Límites 21",
+        "focus": "Down sindromea",
+        "text": "Irakurketa errazeko kirol-programak eta familientzako laguntza.",
+        "city": "Valentzia",
+        "email": "hola@sinlimites21.example",
+        "phone": "+34 900 000 102",
+        "web": "www.sinlimites21.example"
+      },
+      {
+        "name": "Fundación Foco TDAH",
+        "focus": "ADHD",
+        "text": "Familientzako orientazioa eta entrenatzaileentzako prestakuntza arretari eta autorregulazioari buruz.",
+        "city": "Bartzelona",
+        "email": "info@focotdah.example",
+        "phone": "+34 900 000 103",
+        "web": "www.focotdah.example"
+      },
+      {
+        "name": "Fundación Luz Segura",
+        "focus": "Epilepsia",
+        "text": "Lehen laguntzetako prestakuntza eta kirol seguruaren protokoloak.",
+        "city": "Sevilla",
+        "email": "contacto@luzsegura.example",
+        "phone": "+34 900 000 104",
+        "web": "www.luzsegura.example"
+      },
+      {
+        "name": "Asociación Ruedas Libres",
+        "focus": "Gurpil-aulkiko kirola",
+        "text": "Haurrentzako saskibaloi- eta atletismo-klub egokituak.",
+        "city": "Bilbo",
+        "email": "club@ruedaslibres.example",
+        "phone": "+34 900 000 105",
+        "web": "www.ruedaslibres.example"
+      },
+      {
+        "name": "Fundación Mirada Inclusiva",
+        "focus": "Autismoa eta inklusioa",
+        "text": "Euskarri bisualak eta leku lasaiak dituzten kirol-jarduerak.",
+        "city": "A Coruña",
+        "email": "info@miradainclusiva.example",
+        "phone": "+34 900 000 106",
+        "web": "www.miradainclusiva.example"
+      }
+    ]
+  },
+  "impact": {
+    "title": "Gardentasuna: nondik datorren eta nora doan",
+    "lead": "{year} ekitaldiko zifrak: zenbat jaso dugun, zertan erabili dugun eta zein erkidegotan.",
+    "globalTitle": "Munduan dugun eragina",
+    "spainTitle": "Espainiako xehetasunak, {year} ekitaldia",
+    "kpiRaised": "bildu dira",
+    "kpiTeams": "lagundutako talde",
+    "kpiRegions": "lurralde",
+    "kpiDirect": "zuzenean doa proiektuetara",
+    "monthlyTitle": "Hilabeteko dohaintzak, {year}",
+    "purposeTitle": "Dohaintzen helmuga",
+    "mapTitle": "Helmugaren mapa erkidegoka",
+    "mapLead": "Karratu bakoitza erkidego autonomo bat da. Iluna den neurrian, fondo gehiago jaso ditu.",
+    "legendLow": "Gutxiago",
+    "legendHigh": "Gehiago",
+    "showTable": "Ikusi datuak taula batean",
+    "region": "Erkidegoa",
+    "funds": "Jasotako funtsak",
+    "teams": "Taldeak",
+    "teamsCount": "{count, plural, one {# talde} other {# talde}}",
+    "cta": "Dohaintza egin nahi dut"
   }
 }

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { submitWorkshop } from "@/app/actions/public";
 import SimpleForm, { type FieldDef } from "@/components/SimpleForm";
@@ -16,6 +17,7 @@ export default async function WorkshopsPage({ params }: { params: Promise<{ loca
   setRequestLocale(locale);
   const t = await getTranslations("workshops");
   const c = await getTranslations("common");
+  const tp = await getTranslations("photos");
   const items = t.raw("items") as Workshop[];
 
   const fields: FieldDef[] = [
@@ -34,8 +36,21 @@ export default async function WorkshopsPage({ params }: { params: Promise<{ loca
 
   return (
     <>
-      <h1>{t("title")}</h1>
-      <p className="page-lead">{t("lead")}</p>
+      <div className="page-hero">
+        <div>
+          <h1>{t("title")}</h1>
+          <p className="page-lead">{t("lead")}</p>
+        </div>
+        <Image
+          className="photo-frame"
+          src="/img/photo-street-football.jpg"
+          alt={tp("streetFootball")}
+          width={657}
+          height={456}
+          sizes="(min-width: 52rem) 28rem, 90vw"
+          priority
+        />
+      </div>
       <div className="workshops">
         {items.map((w) => (
           <article className="workshop" key={w.id} id={w.id}>

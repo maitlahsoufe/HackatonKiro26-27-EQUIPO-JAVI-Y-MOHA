@@ -95,6 +95,21 @@ describe("certificates", () => {
     expect(a.number).toBe("CERT-2026-000001");
     expect(a.verify_code).toHaveLength(12);
   });
+  it("reuses one annual certificate for every donation of the same year", () => {
+    seedEntity();
+    const first = completed(5000, new Date("2026-03-01"));
+    const ids = [first.donation.id];
+    for (const month of ["2026-05-01", "2026-08-01", "2026-11-01"]) {
+      const when = new Date(month);
+      const d = createDonation(db, { donorId: first.donorId, amountCents: 1000, method: "TRANSFER", recurrence: "NONE" }, when);
+      completeDonation(db, d.reference, null, when);
+      ids.push(d.id);
+    }
+    const certs = ids.map((id) => issueCertificate(db, id));
+    expect(new Set(certs.map((c) => c.id)).size).toBe(1);
+    expect(certs[0].kind).toBe("ANNUAL");
+    expect(certs[0].year).toBe(2026);
+  });
   it("issues an annual certificate only when there are donations that year", () => {
     seedEntity();
     const { donorId } = completed(5000, new Date("2026-03-01"));

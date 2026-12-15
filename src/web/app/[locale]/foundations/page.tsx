@@ -19,7 +19,6 @@ export default async function FoundationsPage({ params }: { params: Promise<{ lo
     <>
       <h1>{t("title")}</h1>
       <p className="page-lead">{t("lead")}</p>
-      <p className="demo-badge">{t("demo")}</p>
       <ul className="foundations">
         {items.map((f) => (
           <li key={f.name} className="foundation">

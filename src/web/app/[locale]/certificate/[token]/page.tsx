@@ -1,7 +1,8 @@
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import PrintButton from "@/components/PrintButton";
-import { formatEuros } from "@/server/donations";
+import { getDb } from "@/server/db";
+import { donorHistory, formatEuros } from "@/server/donations";
 import { getCertificateByToken, getCertificateDonations, getDonor, getEntity } from "@/server/queries";
 
 export const metadata = { robots: { index: false } };
@@ -16,6 +17,7 @@ export default async function CertificatePage({ params }: { params: Promise<{ lo
   if (!donor || !entity) notFound();
   const donations = getCertificateDonations(cert);
   const total = donations.reduce((s, d) => s + d.amount_cents, 0);
+  const history = donorHistory(getDb(), donor.id);
   const t = await getTranslations("certificate");
   const td = await getTranslations("donate");
   const tc = await getTranslations("common");
@@ -24,7 +26,10 @@ export default async function CertificatePage({ params }: { params: Promise<{ lo
 
   return (
     <>
-      <p className="no-print"><PrintButton label={tc("print")} /></p>
+      <p className="no-print actions">
+        <PrintButton label={tc("print")} />
+        <a className="btn cta" href={`/api/certificate/${token}/pdf`} download>{t("downloadPdf")}</a>
+      </p>
       <article className="cert" aria-labelledby="cert-title">
         <h1 id="cert-title">{cert.kind === "ANNUAL" ? t("annualTitle") : t("title")}</h1>
         <dl>
@@ -72,6 +77,42 @@ export default async function CertificatePage({ params }: { params: Promise<{ lo
                 </tr>
               </tfoot>
             )}
+          </table>
+        </div>
+
+        <h2>{t("historyTitle")}</h2>
+        <div className="table-wrap">
+          <table className="stack">
+            <thead>
+              <tr>
+                <th scope="col">{t("date")}</th>
+                <th scope="col">{t("reference")}</th>
+                <th scope="col">{t("type")}</th>
+                <th scope="col">{t("amount")}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {history.rows.map((h) => (
+                <tr key={h.reference}>
+                  <td data-label={t("date")}>{fmtDate(h.donated_at)}</td>
+                  <td data-label={t("reference")}>{h.reference}</td>
+                  <td data-label={t("type")}>
+                    {h.recurrence === "NONE" ? (
+                      t("typeOnce")
+                    ) : (
+                      <span className="badge badge-teal">{t("typeTemporary")} ({td(`fields.${h.recurrence === "MONTHLY" ? "monthly" : h.recurrence === "QUARTERLY" ? "quarterly" : "yearly"}`)})</span>
+                    )}
+                  </td>
+                  <td data-label={t("amount")}>{formatEuros(h.amount_cents, locale)}</td>
+                </tr>
+              ))}
+            </tbody>
+            <tfoot>
+              <tr>
+                <th scope="row" colSpan={3}>{t("accumulated")}</th>
+                <td><strong>{formatEuros(history.totalCents, locale)}</strong></td>
+              </tr>
+            </tfoot>
           </table>
         </div>
 

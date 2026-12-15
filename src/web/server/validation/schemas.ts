@@ -28,11 +28,12 @@ export const donationSchema = z
     surname2: optionalText(60),
     taxId: z.string().trim().refine(isValidTaxId, "taxId"),
     province: z.string().refine(isProvinceCode, "province"),
+    postalCode: z.string().trim().regex(/^\d{5}$/, "postalCode"),
     email,
     address: text(250),
     amount: z.coerce.number().min(1).max(100000),
     method: z.enum(["TRANSFER", "BIZUM", "GOOGLE_PAY", "APPLE_PAY"]),
-    recurrence: z.enum(["NONE", "MONTHLY", "YEARLY"]).default("NONE"),
+    recurrence: z.enum(["NONE", "MONTHLY", "QUARTERLY", "YEARLY"]).default("NONE"),
     purpose: z.enum(DONATION_PURPOSES).default("GENERAL"),
     consent: checkbox,
     shareData: checkbox.optional(),
@@ -40,6 +41,10 @@ export const donationSchema = z
   })
   .superRefine((d, ctx) => {
     const kind = taxIdKind(d.taxId);
+    // The first two digits of a Spanish postal code are the province code.
+    if (/^\d{5}$/.test(d.postalCode) && isProvinceCode(d.province) && d.postalCode.slice(0, 2) !== d.province) {
+      ctx.addIssue({ code: "custom", path: ["postalCode"], message: "postalCode" });
+    }
     if (d.kind === "PERSON") {
       if (!d.givenName) ctx.addIssue({ code: "custom", path: ["givenName"], message: "required" });
       if (!d.surname1) ctx.addIssue({ code: "custom", path: ["surname1"], message: "required" });
@@ -75,6 +80,37 @@ export const volunteerSchema = z.object({
   confirmClearance: checkbox,
   consent: checkbox,
   shareData: checkbox.optional(),
+  website: z.string().max(0).optional(),
+});
+
+export const SCHOLARSHIP_KINDS = ["LODGING", "MATERIAL", "FINANCIAL"] as const;
+
+/** Scholarship application. A parent or legal guardian (adult) applies on behalf of the child. */
+export const scholarshipSchema = z.object({
+  childName: text(100),
+  childBirthDate: z.string().refine((v) => {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(v)) return false;
+    const born = new Date(`${v}T00:00:00Z`);
+    const now = new Date();
+    const age = (now.getTime() - born.getTime()) / (365.25 * 24 * 3600 * 1000);
+    return !Number.isNaN(age) && age >= 5 && age < 18;
+  }, "childBirthDate"),
+  guardianName: text(150),
+  guardianTaxId: z
+    .string()
+    .trim()
+    .refine((v) => {
+      const k = taxIdKind(v);
+      return k === "DNI" || k === "NIE";
+    }, "taxId"),
+  guardianEmail: email,
+  guardianPhone: optionalText(30),
+  sport: text(80),
+  center: optionalText(80),
+  kind: z.enum(SCHOLARSHIP_KINDS),
+  motivation: z.string().trim().min(50).max(2000),
+  guardianAuthorization: checkbox,
+  consent: checkbox,
   website: z.string().max(0).optional(),
 });
 

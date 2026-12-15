@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { submitTeamRequest } from "@/app/actions/public";
 import SimpleForm, { type FieldDef } from "@/components/SimpleForm";
@@ -7,6 +8,7 @@ export default async function ProjectsPage({ params }: { params: Promise<{ local
   setRequestLocale(locale);
   const t = await getTranslations("projects");
   const c = await getTranslations("common");
+  const tp = await getTranslations("photos");
   const items = t.raw("items") as { title: string; text: string }[];
 
   const fields: FieldDef[] = [
@@ -21,8 +23,21 @@ export default async function ProjectsPage({ params }: { params: Promise<{ local
 
   return (
     <>
-      <h1>{t("title")}</h1>
-      <p>{t("lead")}</p>
+      <div className="page-hero">
+        <div>
+          <h1>{t("title")}</h1>
+          <p className="page-lead">{t("lead")}</p>
+        </div>
+        <Image
+          className="photo-frame"
+          src="/img/photo-kid-football.jpg"
+          alt={tp("kidFootball")}
+          width={495}
+          height={620}
+          sizes="(min-width: 52rem) 22rem, 70vw"
+          priority
+        />
+      </div>
       <div className="grid cols-2">
         {items.map((i) => (
           <article className="card" key={i.title}>

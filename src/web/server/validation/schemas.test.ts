@@ -22,6 +22,7 @@ const baseDonation = {
   surname2: "Prueba",
   taxId: "12345678Z",
   province: "28",
+  postalCode: "28013",
   email: "lucia@example.org",
   address: "Calle Ficticia 1",
   amount: "25",
@@ -49,6 +50,14 @@ describe("donationSchema", () => {
     expect(
       donationSchema.safeParse({ ...baseDonation, kind: "COMPANY", fullName: "Demo S.L.", taxId: "B12345674" }).success,
     ).toBe(true);
+  });
+  it("requires a postal code of five digits that matches the province", () => {
+    expect(donationSchema.safeParse({ ...baseDonation, postalCode: "0801" }).success).toBe(false);
+    expect(donationSchema.safeParse({ ...baseDonation, postalCode: "08001" }).success).toBe(false); // Barcelona, not Madrid
+  });
+  it("accepts the quarterly frequency of temporary donations", () => {
+    const r = donationSchema.safeParse({ ...baseDonation, recurrence: "QUARTERLY" });
+    expect(r.success && r.data.recurrence).toBe("QUARTERLY");
   });
   it("keeps the data sharing consent optional", () => {
     const r = donationSchema.safeParse({ ...baseDonation, shareData: "on" });

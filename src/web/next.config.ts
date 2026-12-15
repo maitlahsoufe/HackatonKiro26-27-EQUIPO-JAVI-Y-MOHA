@@ -6,6 +6,8 @@ const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 const nextConfig: NextConfig = {
   serverExternalPackages: ["better-sqlite3"],
   poweredByHeader: false,
+  // Volunteers can attach up to 3 certificates of 5 MB each.
+  experimental: { serverActions: { bodySizeLimit: "17mb" } },
   async headers() {
     return [
       {

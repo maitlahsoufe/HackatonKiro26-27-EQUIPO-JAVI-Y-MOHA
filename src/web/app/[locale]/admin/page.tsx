@@ -4,6 +4,7 @@ import { adminLogout, confirmTransfer, issueAnnualAction, issueCertificateAction
 import EntityForm from "@/components/EntityForm";
 import { getDb } from "@/server/db";
 import { formatEuros } from "@/server/donations";
+import { donorYearRows } from "@/server/exports";
 import { getEntity } from "@/server/queries";
 import { getAdmin } from "@/server/session";
 import { maskEmail, maskTaxId } from "@/server/validation/taxId";
@@ -52,13 +53,21 @@ function Table({ caption, head, children, empty }: { caption: string; head: stri
   );
 }
 
-export default async function AdminPage({ params }: { params: Promise<{ locale: string }> }) {
+export default async function AdminPage({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ locale: string }>;
+  searchParams: Promise<{ year?: string }>;
+}) {
   const { locale } = await params;
+  const query = await searchParams;
   setRequestLocale(locale);
   if (!(await getAdmin())) redirect(`/${locale}/admin/login`);
 
   const t = await getTranslations("admin");
   const td = await getTranslations("donate");
+  const ts = await getTranslations("scholarships");
   const db = getDb();
   const entity = getEntity();
   const fmtDate = (iso: string) => new Intl.DateTimeFormat(locale, { dateStyle: "short", timeZone: "Europe/Madrid" }).format(new Date(iso));
@@ -93,7 +102,15 @@ export default async function AdminPage({ params }: { params: Promise<{ locale: 
       ...(db.prepare("SELECT DISTINCT substr(donated_at,1,4) AS y FROM donation WHERE status='COMPLETED'").all() as { y: string }[]).map((r) => Number(r.y)),
     ]),
   ].sort((a, b) => b - a);
+  const requestedYear = Number(query.year);
+  const fiscalYear = model182Years.includes(requestedYear) ? requestedYear : model182Years[0];
+  const fiscalRows = donorYearRows(db, fiscalYear);
+  const fiscalTotal = fiscalRows.reduce((sum, r) => sum + r.totalCents, 0);
   const volunteers = db.prepare("SELECT * FROM volunteer_application ORDER BY id DESC LIMIT 50").all() as Record<string, string>[];
+  const volunteerDocs = db
+    .prepare("SELECT id, volunteer_id, original_name FROM volunteer_document ORDER BY id")
+    .all() as { id: number; volunteer_id: number; original_name: string }[];
+  const scholarships = db.prepare("SELECT * FROM scholarship_request ORDER BY id DESC LIMIT 50").all() as Record<string, string>[];
   const messages = db.prepare("SELECT * FROM contact_message ORDER BY id DESC LIMIT 50").all() as Record<string, string>[];
   const teams = db.prepare("SELECT * FROM team_request ORDER BY id DESC LIMIT 50").all() as Record<string, string>[];
   const requests = db.prepare("SELECT * FROM data_request ORDER BY id DESC LIMIT 50").all() as Record<string, string>[];
@@ -117,28 +134,68 @@ export default async function AdminPage({ params }: { params: Promise<{ locale: 
       <section aria-labelledby="m182-h">
         <h2 id="m182-h">{t("model182Title")}</h2>
         <p>{t("model182Text")}</p>
-        <form action="/api/admin/model182" method="get">
+        <form method="get" className="year-filter" aria-label={t("year")}>
           <div className="field">
             <label htmlFor="m182-year">{t("year")}</label>
-            <select id="m182-year" name="year" defaultValue={String(model182Years[0])}>
+            <select id="m182-year" name="year" defaultValue={String(fiscalYear)}>
               {model182Years.map((y) => (
                 <option key={y} value={y}>{y}</option>
               ))}
             </select>
           </div>
-          <button className="btn" type="submit">{t("exportM182")}</button>
+          <button className="btn secondary" type="submit">{t("filter")}</button>
         </form>
+        <p className="actions">
+          <a className="btn" href={`/api/admin/model182?year=${fiscalYear}`}>{t("exportM182")}</a>
+          <a className="btn cta" href={`/api/admin/donors-csv?year=${fiscalYear}`}>{t("exportCsv")}</a>
+        </p>
+        <p className="small">{t("groupedNote", { count: fiscalRows.length, total: formatEuros(fiscalTotal, locale) })}</p>
+        {fiscalRows.length === 0 ? (
+          <p>{t("empty")}</p>
+        ) : (
+          <div className="table-wrap">
+            <table className="stack">
+              <caption className="visually-hidden">{t("model182Title")} {fiscalYear}</caption>
+              <thead>
+                <tr>
+                  <th scope="col">NIF</th>
+                  <th scope="col">{t("name2")}</th>
+                  <th scope="col">{t("postalCode")}</th>
+                  <th scope="col">{t("amount")}</th>
+                  <th scope="col">{t("donationKinds")}</th>
+                  <th scope="col">{t("fiscalRecurrence")}</th>
+                  <th scope="col">%</th>
+                </tr>
+              </thead>
+              <tbody>
+                {fiscalRows.map((r) => (
+                  <tr key={r.taxId}>
+                    <td data-label="NIF">{maskTaxId(r.taxId)}</td>
+                    <td data-label={t("name2")}>{r.name}</td>
+                    <td data-label={t("postalCode")}>{r.postalCode || "-"}</td>
+                    <td data-label={t("amount")}>{formatEuros(r.totalCents, locale)}</td>
+                    <td data-label={t("donationKinds")}>{r.once} {t("onceShort")} · {r.temporary} {t("temporaryShort")}</td>
+                    <td data-label={t("fiscalRecurrence")}>
+                      <span className={`badge ${r.recurrent ? "badge-teal" : "badge-amber"}`}>{r.recurrent ? t("yes") : t("no")}</span>
+                    </td>
+                    <td data-label="%">{r.percentage} %</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
       </section>
 
       <Table
         caption={t("donations")}
         empty={t("empty")}
-        head={[t("date"), "Ref.", t("donor"), t("amount"), t("method"), t("status"), t("actions")]}
+        head={[t("date"), t("ref"), t("donor"), t("amount"), t("method"), t("status"), t("actions")]}
       >
         {donations.map((d) => (
           <tr key={d.id}>
             <td data-label={t("date")}>{fmtDate(d.donated_at)}</td>
-            <td data-label="Ref.">{d.reference}</td>
+            <td data-label={t("ref")}>{d.reference}</td>
             <td data-label={t("donor")}>{d.full_name}<br /><span className="small">{maskTaxId(d.tax_id)}</span></td>
             <td data-label={t("amount")}>{formatEuros(d.amount_cents, locale)}</td>
             <td data-label={t("method")}>{td(`methods.${d.method}` as "methods.BIZUM")}</td>
@@ -192,7 +249,7 @@ export default async function AdminPage({ params }: { params: Promise<{ locale: 
         ))}
       </Table>
 
-      <Table caption={t("volunteers")} empty={t("empty")} head={[t("name2"), t("email2"), t("sport"), t("city"), t("date")]}>
+      <Table caption={t("volunteers")} empty={t("empty")} head={[t("name2"), t("email2"), t("sport"), t("city"), t("date"), t("documents")]}>
         {volunteers.map((v) => (
           <tr key={v.id}>
             <td data-label={t("name2")}>{v.full_name}</td>
@@ -200,25 +257,42 @@ export default async function AdminPage({ params }: { params: Promise<{ locale: 
             <td data-label={t("sport")}>{v.sport}</td>
             <td data-label={t("city")}>{v.city}</td>
             <td data-label={t("date")}>{fmtDate(v.created_at)}</td>
+            <td data-label={t("documents")}>
+              {volunteerDocs.filter((d) => String(d.volunteer_id) === String(v.id)).map((d) => (
+                <div key={d.id}><a href={`/api/admin/volunteer-document/${d.id}`}>{d.original_name}</a></div>
+              ))}
+            </td>
           </tr>
         ))}
       </Table>
 
-      <Table caption={t("messages")} empty={t("empty")} head={[t("name2"), t("email2"), "Asunto", t("date")]}>
+      <Table caption={t("scholarships")} empty={t("empty")} head={[t("childName"), t("scholarshipKind"), t("sport"), t("email2"), t("date")]}>
+        {scholarships.map((s) => (
+          <tr key={s.id}>
+            <td data-label={t("childName")}>{s.child_name}</td>
+            <td data-label={t("scholarshipKind")}>{ts(`types.${s.kind}.name` as "types.LODGING.name")}</td>
+            <td data-label={t("sport")}>{s.sport}</td>
+            <td data-label={t("email2")}>{maskEmail(s.guardian_email)}</td>
+            <td data-label={t("date")}>{fmtDate(s.created_at)}</td>
+          </tr>
+        ))}
+      </Table>
+
+      <Table caption={t("messages")} empty={t("empty")} head={[t("name2"), t("email2"), t("subject"), t("date")]}>
         {messages.map((m) => (
           <tr key={m.id}>
             <td data-label={t("name2")}>{m.full_name}</td>
             <td data-label={t("email2")}>{maskEmail(m.email)}</td>
-            <td data-label="Asunto">{m.subject}</td>
+            <td data-label={t("subject")}>{m.subject}</td>
             <td data-label={t("date")}>{fmtDate(m.created_at)}</td>
           </tr>
         ))}
       </Table>
 
-      <Table caption={t("teamRequests")} empty={t("empty")} head={["Equipo", t("sport"), t("city"), t("email2"), t("date")]}>
+      <Table caption={t("teamRequests")} empty={t("empty")} head={[t("team"), t("sport"), t("city"), t("email2"), t("date")]}>
         {teams.map((m) => (
           <tr key={m.id}>
-            <td data-label="Equipo">{m.team_name}</td>
+            <td data-label={t("team")}>{m.team_name}</td>
             <td data-label={t("sport")}>{m.sport}</td>
             <td data-label={t("city")}>{m.city}</td>
             <td data-label={t("email2")}>{maskEmail(m.email)}</td>
@@ -227,11 +301,11 @@ export default async function AdminPage({ params }: { params: Promise<{ locale: 
         ))}
       </Table>
 
-      <Table caption={t("dataRequests")} empty={t("empty")} head={[t("email2"), "Tipo", t("status"), t("date")]}>
+      <Table caption={t("dataRequests")} empty={t("empty")} head={[t("email2"), t("type"), t("status"), t("date")]}>
         {requests.map((m) => (
           <tr key={m.id}>
             <td data-label={t("email2")}>{maskEmail(m.email)}</td>
-            <td data-label="Tipo">{m.type}</td>
+            <td data-label={t("type")}>{m.type}</td>
             <td data-label={t("status")}>{m.status}</td>
             <td data-label={t("date")}>{fmtDate(m.created_at)}</td>
           </tr>

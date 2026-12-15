@@ -1,5 +1,6 @@
 {
   "meta": {
+    "title": "Fair Play Kids",
     "description": "Fair Play Kids dona subvencions, ajuts i entrenadors voluntaris a equips esportius infantils amb pocs recursos. Dona i desgrava."
   },
   "common": {
@@ -9,6 +10,8 @@
     "send": "Envia",
     "back": "Tornar",
     "print": "Imprimeix",
+    "yes": "Sí",
+    "no": "No",
     "errorSummary": "Revisa els camps marcats.",
     "errorRate": "Massa intents. Torna-ho a provar d'aquí a uns minuts.",
     "errorServer": "No hem pogut completar l'operació. Torna-ho a provar.",
@@ -27,7 +30,10 @@
     "menu": "Navegació principal",
     "workshops": "Tallers",
     "impact": "Transparència",
-    "foundations": "Fundacions"
+    "foundations": "Fundacions",
+    "centers": "Centres",
+    "scholarships": "Beques",
+    "stories": "Històries"
   },
   "footer": {
     "legal": "Avís legal",
@@ -44,7 +50,7 @@
     "lead": "A Fair Play Kids donem subvencions, ajuts econòmics i entrenadors voluntaris a equips de nens i nenes amb pocs recursos. Amb la teva donació, un equip sencer torna al camp.",
     "ctaDonate": "Fer una donació",
     "ctaVolunteer": "Vull ser voluntari",
-    "statsTitle": "El nostre impacte (dades de demostració)",
+    "statsTitle": "El nostre impacte",
     "stats": [
       {
         "value": "128",
@@ -134,7 +140,7 @@
         "role": "Donant"
       }
     ],
-    "storiesNote": "Testimonis fictícis de demostració.",
+    "storiesMore": "Llegeix més històries",
     "stepsTitle": "Donar és fàcil",
     "steps": [
       {
@@ -213,20 +219,40 @@
     "explore": [
       {
         "title": "Tallers",
-        "text": "Activitats esportives inclusives per a infants.",
-        "cta": "Veure tallers"
+        "text": "Activitats esportives inclusives per a nens i nenes.",
+        "cta": "Veure els tallers"
       },
       {
         "title": "Transparència",
-        "text": "Gràfiques i un mapa d'on va cada donació.",
+        "text": "Gràfics i un mapa de on va cada donació.",
         "cta": "Veure l'impacte"
       },
       {
         "title": "Fundacions",
-        "text": "Les entitats a les quals donem suport.",
-        "cta": "Veure contactes"
+        "text": "Les entitats a les quals donem suport i com contactar-hi.",
+        "cta": "Veure els contactes"
+      },
+      {
+        "title": "Centres d'alt rendiment",
+        "text": "Sis centres en sis continents amb els noms de grans esportistes.",
+        "cta": "Veure els centres"
+      },
+      {
+        "title": "Beques",
+        "text": "Allotjament, material esportiu o ajuda econòmica perquè res els aturi.",
+        "cta": "Sol·licitar una beca"
+      },
+      {
+        "title": "Històries",
+        "text": "Nens i nenes que van començar en un equip de barri i avui competeixen al màxim nivell.",
+        "cta": "Llegir històries"
       }
     ]
+  },
+  "photos": {
+    "kidFootball": "Nen amb una pròtesi a la cama conduint una pilota negra en un camp de gespa artificial",
+    "streetFootball": "Nens i nenes jugant a futbol en una pista de terra voltada de tanques, amb persones mirant des del darrere",
+    "coach": "Entrenador d'esquena amb samarreta blava de COACH observant un grup de nens amb equipacions vermelles i blaves en un camp de futbol"
   },
   "projects": {
     "title": "Projectes i ajuts",
@@ -272,7 +298,26 @@
     "sections": {
       "you": "Les teves dades",
       "amount": "Import",
-      "method": "Forma de pagament"
+      "method": "Forma de pagament",
+      "donation": "La teva donació",
+      "contact": "Contacte",
+      "fiscal": "Vull certificat fiscal i desgravació (model 182)",
+      "fiscalBadge": "Dades obligatòries"
+    },
+    "fiscal": {
+      "law": "Per poder emetre el teu certificat i declarar la teva donació a Hisenda, la Llei 49/2002 (article 24) i el model 182 exigeixen el NIF de la persona que fa la donació. Sense aquesta dada no podem registrar la donació.",
+      "person": "Persones físiques: DNI o NIE, amb la seva lletra.",
+      "company": "Empreses i entitats: CIF.",
+      "foreign": "Si resideixes fora d'Espanya i no tens NIF ni NIE, sol·licita un NIE a l'AEAT o a la Policia Nacional abans de fer la donació si vols desgravar-la."
+    },
+    "subscription": {
+      "title": "La teva subscripció",
+      "ACTIVE": "Activa",
+      "CANCELLED": "Cancel·lada",
+      "next": "Proper càrrec: {date}.",
+      "cancelledOn": "Cancel·lada el {date}. Els càrrecs anteriors continuen sent deduïbles.",
+      "cancel": "Cancel·lar la subscripció",
+      "cancelHelp": "Pots cancel·lar quan vulguis. No es farà cap càrrec més."
     },
     "fields": {
       "kind": "Tipus de donant",
@@ -289,7 +334,28 @@
       "recurrence": "Freqüència",
       "once": "Una sola vegada",
       "monthly": "Cada mes",
-      "yearly": "Cada any"
+      "quarterly": "Trimestral",
+      "yearly": "Cada any",
+      "mode": "Tipus de donació",
+      "modeOnce": "Donació única",
+      "modeOnceHelp": "Un sol càrrec ara.",
+      "modeTemporary": "Donació temporal",
+      "modeTemporaryHelp": "Un càrrec automàtic periòdic. Cancel·les quan vulguis.",
+      "frequency": "Freqüència del càrrec",
+      "frequencyHelp": "El primer càrrec és avui i els següents es fan amb la freqüència triada.",
+      "quickAmount": "Tria un import",
+      "postalCode": "Codi postal",
+      "givenName": "Nom",
+      "surname1": "Primer cognom",
+      "surname2": "Segon cognom",
+      "taxIdPerson": "DNI o NIE",
+      "taxIdPersonHelp": "Per exemple 12345678Z. Apareix al certificat i al model 182.",
+      "taxIdCompany": "CIF",
+      "taxIdCompanyHelp": "Per exemple B12345674. Apareix al certificat i al model 182.",
+      "province": "Província",
+      "provincePlaceholder": "Tria una província",
+      "provinceHelp": "Província del teu domicili fiscal. Hisenda la demana al model 182.",
+      "purpose": "A què vols destinar la teva donació?"
     },
     "methods": {
       "TRANSFER": "Transferència bancària",
@@ -303,7 +369,9 @@
       "email": "Introdueix un correu vàlid.",
       "required": "Aquest camp és obligatori.",
       "amount": "Introdueix un import entre 1 i 100.000 euros.",
-      "consent": "Has d'acceptar la política de privacitat."
+      "consent": "Has d'acceptar la política de privacitat.",
+      "province": "Tria una província.",
+      "postalCode": "Introdueix un codi postal de 5 xifres que correspongui a la província."
     },
     "pay": {
       "title": "Pagament de la donació",
@@ -329,8 +397,42 @@
       "beneficiary": "Beneficiari",
       "concept": "Concepte",
       "certificate": "Veure el certificat de donació",
+      "certificatePdf": "Descarregar certificat en PDF",
       "certificateLater": "El certificat estarà disponible quan es confirmi el pagament. Guarda aquesta pàgina.",
-      "retry": "Torna-ho a provar"
+      "retry": "Torna-ho a provar",
+      "purpose": "Destinació"
+    },
+    "purposes": {
+      "GENERAL": "Allà on més es necessiti",
+      "PROSTHETICS": "Pròtesis esportives i material adaptat",
+      "WORKSHOPS": "Tallers inclusius",
+      "EQUIPMENT": "Material esportiu",
+      "TRAVEL": "Desplaçaments",
+      "FEES": "Quotes i assegurances"
+    },
+    "model182": {
+      "title": "Model 182 de la teva donació",
+      "intro": "Amb les dades que ens has donat hem preparat el teu registre del model 182 (declaració informativa de donatius) de l'exercici {year}.",
+      "year": "Exercici",
+      "taxId": "NIF",
+      "name": "Cognoms i nom",
+      "province": "Província",
+      "key": "Clau",
+      "percentage": "% deducció",
+      "amount": "Import de l'any",
+      "nature": "Naturalesa",
+      "recurrence": "Recurrència",
+      "natures": {
+        "F": "Persona física",
+        "J": "Persona jurídica"
+      },
+      "recurrences": {
+        "1": "Donant recurrent",
+        "2": "No recurrent"
+      },
+      "download": "Descarregar model 182 (.txt)",
+      "note": "Fitxer orientatiu amb el format de l'AEAT (registres de 250 caràcters). L'entitat presenta el model 182 al gener de l'any següent i l'ha de revisar amb el programa d'ajuda de l'AEAT. Dades de demostració.",
+      "incomplete": "Falten algunes dades (cognoms o província) d'una donació anterior. Escriu-nos per completar-les."
     }
   },
   "volunteer": {
@@ -343,9 +445,37 @@
       "sport": "Esport que pots entrenar",
       "city": "Localitat",
       "availability": "Disponibilitat (dies i hores)",
-      "experience": "Experiència (opcional)"
+      "experience": "Experiència (opcional)",
+      "taxId": "DNI o NIE",
+      "taxIdHelp": "L'utilitzem per comprovar la teva identitat i la teva titulació.",
+      "birthDate": "Data de naixement",
+      "birthDateHelp": "Només poden ser voluntàries les persones majors d'edat.",
+      "qualification": "Tipus de titulació",
+      "qualificationDetail": "Nom de la teva titulació",
+      "qualificationDetailHelp": "Per exemple: Tècnic esportiu de bàsquet, nivell 1.",
+      "confirmAdult": "Declaro que tinc més de 18 anys.",
+      "confirmDegree": "Declaro que tinc la titulació indicada i que aportaré el document que l'acrediti.",
+      "confirmClearance": "Em comprometo a aportar el certificat negatiu del Registre Central de Delinqüents Sexuals.",
+      "documents": "Fotos o PDF de les teves certificacions",
+      "documentsHelp": "Opcional, fins a 3 arxius de 5 MB. Formats JPG, PNG o PDF. Serveixen per demostrar que ets apte o apta.",
+      "documentsError": "Revisa els arxius: màxim 3, de 5 MB cadascun i en format JPG, PNG o PDF."
     },
-    "success": "Gràcies. Hem rebut la teva sol·licitud i ens posarem en contacte amb tu."
+    "success": "Gràcies. Hem rebut la teva sol·licitud i ens posarem en contacte amb tu.",
+    "requirementsTitle": "Requisits",
+    "requirements": [
+      "Tenir 18 anys complerts.",
+      "Comptar amb una titulació relacionada amb l'esport, l'educació o la salut.",
+      "Aportar el certificat negatiu del Registre Central de Delinqüents Sexuals abans de començar, tal com exigeix la llei per treballar amb menors.",
+      "Comprometre't almenys una temporada. T'oferim formació bàsica de primers auxilis."
+    ],
+    "qualifications": {
+      "COACH": "Tècnic/a esportiu (títol oficial)",
+      "PHYSICAL_EDUCATION": "Ciències de l'Activitat Física i de l'Esport o Magisteri en Educació Física",
+      "PHYSIO": "Fisioteràpia",
+      "PSYCHOLOGY": "Psicologia",
+      "EDUCATION": "Educació social, Magisteri o un altre títol educatiu",
+      "OTHER": "Una altra titulació relacionada"
+    }
   },
   "contact": {
     "title": "Contacte",
@@ -382,6 +512,13 @@
   "certificate": {
     "title": "Certificat de donació",
     "annualTitle": "Certificat anual de donacions",
+    "downloadPdf": "Descarregar PDF",
+    "historyTitle": "Històric de donacions",
+    "reference": "Referència",
+    "type": "Tipus",
+    "typeOnce": "Única",
+    "typeTemporary": "Temporal",
+    "accumulated": "Import total acumulat",
     "number": "Número",
     "issuedOn": "Emès el",
     "entity": "Entitat beneficiària",
@@ -392,10 +529,13 @@
     "date": "Data de la donació",
     "amount": "Import",
     "method": "Forma de pagament",
+    "text1": "L'entitat certificant està inclosa entre les entitats beneficiàries del mecenatge regulades en el títol III de la Llei 49/2002, de 23 de desembre, de règim fiscal de les entitats sense finalitats lucratives i dels incentius fiscals al mecenatge.",
+    "text2": "La donació és de caràcter irrevocable, d'acord amb l'article 24 de la Llei 49/2002.",
     "annualIntro": "{entity}, amb NIF {entityTaxId}, certifica que ha rebut de la persona donant les donacions següents durant l'exercici {year}:",
     "total": "Total de l'exercici",
     "verifyWith": "Codi de verificació",
-    "verifyAt": "Pots comprovar l'autenticitat a"
+    "verifyAt": "Pots comprovar l'autenticitat a",
+    "demo": "Document de demostració amb dades fictícies. Sense validesa fiscal."
   },
   "verify": {
     "title": "Verificar certificat",
@@ -403,7 +543,426 @@
     "code": "Codi de verificació",
     "check": "Comprova",
     "valid": "Certificat vàlid.",
-    "invalid": "No existeix cap certificat amb aquest codi."
+    "invalid": "No existeix cap certificat amb aquest codi.",
+    "data": "Número {number}, emès el {date}. NIF del donant: {taxId}. Import: {amount}."
+  },
+  "admin": {
+    "title": "Tauler d'administració",
+    "login": "Accés al tauler",
+    "email": "Correu electrònic",
+    "password": "Contrasenya",
+    "enter": "Entrar",
+    "logout": "Tancar la sessió",
+    "badCredentials": "Correu o contrasenya incorrectes.",
+    "entity": "Fitxa de l'entitat",
+    "entityIncomplete": "Completa la fitxa de l'entitat per poder emetre certificats.",
+    "name": "Denominació",
+    "taxId": "NIF",
+    "address": "Domicili",
+    "iban": "IBAN",
+    "bizum": "Telèfon Bizum",
+    "contactEmail": "Correu de contacte",
+    "law49": "Entitat acollida al règim fiscal de la Llei 49/2002",
+    "save": "Desar",
+    "saved": "Desat.",
+    "donations": "Donacions",
+    "donors": "Donants",
+    "volunteers": "Voluntaris",
+    "messages": "Missatges de contacte",
+    "teamRequests": "Sol·licituds d'equips",
+    "dataRequests": "Sol·licituds de drets",
+    "date": "Data",
+    "donor": "Donant",
+    "amount": "Import",
+    "method": "Forma de pagament",
+    "status": "Estat",
+    "actions": "Accions",
+    "confirm": "Confirmar cobrament",
+    "issue": "Emetre certificat",
+    "viewCertificate": "Veure certificat",
+    "annual": "Certificat anual",
+    "year": "Exercici",
+    "name2": "Nom",
+    "email2": "Correu",
+    "sport": "Esport",
+    "city": "Localitat",
+    "empty": "No hi ha registres.",
+    "exportM182": "Descarregar model 182 (.txt)",
+    "exportCsv": "Descarregar CSV per a Excel",
+    "filter": "Filtrar",
+    "groupedNote": "{count} donants amb donacions completades en aquest exercici, {total} en total. Cada NIF apareix una sola vegada amb totes les seves quotes sumades.",
+    "postalCode": "C. postal",
+    "donationKinds": "Donacions",
+    "onceShort": "úniques",
+    "temporaryShort": "temporals",
+    "fiscalRecurrence": "Recurrent",
+    "yes": "Sí",
+    "no": "No",
+    "documents": "Certificacions",
+    "scholarships": "Sol·licituds de beca",
+    "childName": "Menor",
+    "scholarshipKind": "Tipus de beca",
+    "dataNote": "Les dades personals es mostren parcialment ocultes.",
+    "model182Title": "Model 182",
+    "model182Text": "Descarrega el fitxer de l'exercici amb tots els donants (registres de 250 caràcters, format AEAT). Revisa'l amb el programa d'ajuda de l'AEAT abans de presentar-lo.",
+    "model182Hint": "La persona de contacte i el seu telèfon s'inclouen al model 182.",
+    "contactPerson": "Persona de contacte (cognoms i nom)",
+    "contactPhone": "Telèfon de contacte",
+    "ref": "Ref.",
+    "subject": "Assumpte",
+    "team": "Equip",
+    "type": "Tipus"
+  },
+  "legal": {
+    "draftNotice": "Text orientatiu generat com a esborrany. Ha de revisar-lo un professional jurídic abans d'utilitzar-lo en producció.",
+    "updated": "Versió del document",
+    "notice": {
+      "title": "Avís legal",
+      "sections": [
+        {
+          "h": "Titular del lloc",
+          "p": "Aquest lloc web pertany a Fair Play Kids (entitat fictícia de demostració), amb NIF G12345674 i domicili al carrer Demo 1, 28000 Madrid. Contacte: info@fairplaykids.example."
+        },
+        {
+          "h": "Objecte",
+          "p": "Informar sobre l'activitat de l'entitat, rebre donacions, gestionar sol·licituds de voluntariat i d'ajuda d'equips esportius."
+        },
+        {
+          "h": "Propietat intel·lectual",
+          "p": "Els continguts del lloc són de l'entitat o s'utilitzen amb llicència. No se'n permet la reproducció sense autorització, tret d'ús personal."
+        },
+        {
+          "h": "Responsabilitat",
+          "p": "L'entitat procura que la informació sigui correcta i actual, però no garanteix l'absència d'errors ni la disponibilitat contínua del servei."
+        },
+        {
+          "h": "Legislació aplicable",
+          "p": "Aquest web es regeix per la llei espanyola, especialment la Llei 34/2002 (LSSI-CE). Per a qualsevol conflicte seran competents els jutjats del domicili de l'entitat, tret que la llei estableixi un altre fur."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Política de privacitat",
+      "sections": [
+        {
+          "h": "Responsable del tractament",
+          "p": "Fair Play Kids, NIF G12345674, carrer Demo 1, 28000 Madrid. Contacte: privacidad@fairplaykids.example."
+        },
+        {
+          "h": "Quines dades tractem i per a què",
+          "p": "Donacions: nom o raó social, NIF, domicili fiscal, correu, import, forma de pagament i data. Les utilitzem per registrar la donació i emetre el certificat fiscal. Voluntariat: nom, correu, telèfon, esport, localitat, disponibilitat i experiència, per gestionar la teva candidatura. Contacte i sol·licituds d'equips: les dades que ens envies, per respondre't."
+        },
+        {
+          "h": "Base jurídica",
+          "p": "El teu consentiment (art. 6.1.a RGPD) per a voluntariat, contacte i sol·licituds. L'execució de la donació i el compliment d'obligacions legals fiscals (art. 6.1.b i 6.1.c RGPD, Llei 49/2002 i normativa del model 182) per a les donacions."
+        },
+        {
+          "h": "Conservació",
+          "p": "Les dades de donacions es conserven durant el termini exigit per la normativa fiscal i mercantil. La resta, mentre sigui necessari per atendre la teva sol·licitud i, després, bloquejades durant els terminis de prescripció."
+        },
+        {
+          "h": "Destinataris",
+          "p": "No cedim dades a tercers, excepte a l'Administració tributària quan la llei ho exigeixi. Els proveïdors de pagament actuen com a encarregats o responsables independents de les dades del pagament. No tractem dades de targeta als nostres servidors. Si marques la casella opcional, compartirem el teu nom i correu amb les fundacions col·laboradores de la pàgina de fundacions, només perquè t'informin de les seves activitats. Pots retirar aquest consentiment quan vulguis."
+        },
+        {
+          "h": "Els teus drets",
+          "p": "Pots exercir els drets d'accés, rectificació, supressió, oposició, limitació i portabilitat des de la pàgina de drets o escrivint al contacte indicat. Si no hi estàs conforme, pots reclamar davant l'Agència Espanyola de Protecció de Dades (aepd.es)."
+        },
+        {
+          "h": "Menors",
+          "p": "Els formularis estan adreçats a persones majors de 14 anys."
+        },
+        {
+          "h": "Seguretat",
+          "p": "Apliquem mesures tècniques i organitzatives raonables: connexió xifrada, accés restringit i contrasenyes emmagatzemades amb hash."
+        },
+        {
+          "h": "Model 182 i obligacions fiscals",
+          "p": "Amb les dades de la teva donació (NIF, cognoms i nom, província, import i data) preparem el teu registre del model 182, que l'entitat presenta a l'Agència Tributària. Base jurídica: obligació legal (Llei 49/2002 i normativa del model 182). Pots descarregar el teu registre des de la pàgina d'estat de la teva donació."
+        },
+        {
+          "h": "Voluntariat i tallers",
+          "p": "Per ser voluntari demanem DNI o NIE, data de naixement (només persones majors de 18 anys) i la teva titulació, i et demanarem el certificat negatiu del Registre Central de Delinqüents Sexuals. Els utilitzem només per valorar la teva candidatura. Els tallers els inscriu una persona adulta responsable i només demanem l'edat del nen o de la nena."
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Política de cookies",
+      "sections": [
+        {
+          "h": "Què són",
+          "p": "Les cookies són petits arxius que es desen al teu dispositiu quan visites un web."
+        },
+        {
+          "h": "Cookies que utilitzem",
+          "p": "NEXT_LOCALE (tècnica, 1 any): recorda el teu idioma. cookie_consent (tècnica, 6 mesos): desa la teva elecció sobre les cookies. admin_session (tècnica, només personal autoritzat, 8 hores): manté la sessió del tauler. A més, les teves preferències d'accessibilitat es desen a l'emmagatzematge local del navegador (clau fpk-a11y) i no s'envien al servidor."
+        },
+        {
+          "h": "Cookies d'anàlisi i publicitat",
+          "p": "Aquest web no utilitza cookies d'anàlisi ni de publicitat. Si les incorporés, només s'activarien després del teu consentiment."
+        },
+        {
+          "h": "Com canviar la teva elecció",
+          "p": "Pots canviar la teva elecció en qualsevol moment des de l'enllaç «Configurar les cookies» del peu de pàgina, o esborrar les cookies al teu navegador."
+        }
+      ]
+    }
+  },
+  "charts": {
+    "title": "Tauler d'impacte",
+    "kpiLabel": "Xifres clau",
+    "kpiFunds": "recaptats entre {from} i {to}",
+    "kpiPeople": "nens i nenes ajudats",
+    "kpiCountries": "països",
+    "kpiContinents": "continents",
+    "tabs": {
+      "funds": "Diners recaptats",
+      "people": "Persones ajudades",
+      "countries": "Països"
+    },
+    "continents": {
+      "EU": "Europa",
+      "AF": "Àfrica",
+      "AS": "Àsia",
+      "OC": "Oceania",
+      "NA": "Amèrica del Nord",
+      "SA": "Amèrica del Sud"
+    },
+    "fundsTitle": "Diners recaptats per any",
+    "filterContinent": "Continent",
+    "allContinents": "Tots els continents",
+    "vsPrevious": "respecte a l'any anterior",
+    "ofPeriod": "del total del període",
+    "showTable": "Veure les dades en una taula",
+    "year": "Any",
+    "funds": "Recaptat",
+    "total": "Total",
+    "peopleTitle": "Nens i nenes ajudats per continent",
+    "peopleDetail": "{people} persones ({share} del total) en {countries} països. Recaptat des del 2022: {funds}.",
+    "countriesTitle": "Rànquing de països",
+    "metric": "Ordenar per",
+    "metric_people": "Persones ajudades",
+    "metric_funds": "Recaptat el {year}",
+    "countriesNote": "Recaptació de l'exercici {year}. Les persones ajudades són el total acumulat des del primer programa."
+  },
+  "centers": {
+    "title": "Centres d'alt rendiment",
+    "lead": "Sis centres en sis continents on nens i nenes entrenen amb tècnics titulats, material adaptat i suport psicològic. Cada centre porta el nom d'una esportista que va convertir una dificultat en una carrera extraordinària.",
+    "sports": "Esports que es practiquen",
+    "contact": "Contacte",
+    "address": "Adreça",
+    "phone": "Telèfon",
+    "email": "Correu",
+    "inHonour": "En homenatge a",
+    "scholarshipCta": "Sol·licitar una beca en aquest centre",
+    "items": [
+      {
+        "id": "perales",
+        "continent": "Europa",
+        "name": "Centre d'Alt Rendiment Teresa Perales",
+        "city": "Saragossa, Espanya",
+        "woman": "Teresa Perales",
+        "story": "Nedadora paralímpica espanyola. Va perdre la mobilitat de les cames als 19 anys i va convertir la natació en una carrera que la situa entre les esportistes amb més medalles de la història dels Jocs Paralímpics.",
+        "address": "Avenida de la Ciudad Deportiva, 12, 50018 Zaragoza",
+        "phone": "+34 976 55 01 20",
+        "email": "zaragoza@fairplaykids.org",
+        "sports": [
+          "Natació adaptada",
+          "Bàsquet en cadira de rodes",
+          "Atletisme",
+          "Futbol inclusiu",
+          "Boccia"
+        ]
+      },
+      {
+        "id": "elmoutawakel",
+        "continent": "Àfrica",
+        "name": "Centre d'Alt Rendiment Nawal El Moutawakel",
+        "city": "Casablanca, el Marroc",
+        "woman": "Nawal El Moutawakel",
+        "story": "Atleta marroquina. Als Jocs de Los Angeles 1984 va guanyar els 400 metres tanques i va ser la primera dona d'un país musulmà i la primera marroquina campiona olímpica. Va obrir el camí a milers de nenes.",
+        "address": "Boulevard Al Massira, 45, Casablanca",
+        "phone": "+212 522 55 01 36",
+        "email": "casablanca@fairplaykids.org",
+        "sports": [
+          "Atletisme",
+          "Futbol",
+          "Bàsquet",
+          "Judo",
+          "Voleibol"
+        ]
+      },
+      {
+        "id": "kom",
+        "continent": "Àsia",
+        "name": "Centre d'Alt Rendiment Mary Kom",
+        "city": "Imphal, Índia",
+        "woman": "Mary Kom",
+        "story": "Boxejadora índia d'una família d'agricultors de Manipur. Va ser sis vegades campiona del món i va guanyar el bronze olímpic a Londres 2012, quan ja era mare.",
+        "address": "Khuman Lampak Sports Complex Road, Imphal, Manipur 795001",
+        "phone": "+91 385 255 0142",
+        "email": "imphal@fairplaykids.org",
+        "sports": [
+          "Boxa",
+          "Halterofília",
+          "Atletisme",
+          "Bàdminton",
+          "Futbol"
+        ]
+      },
+      {
+        "id": "freeman",
+        "continent": "Oceania",
+        "name": "Centre d'Alt Rendiment Cathy Freeman",
+        "city": "Brisbane, Austràlia",
+        "woman": "Cathy Freeman",
+        "story": "Velocista aborigen australiana. Va guanyar els 400 metres als Jocs de Sydney 2000 davant del seu país i es va convertir en símbol de reconciliació i d'orgull per a les comunitats indígenes.",
+        "address": "42 Athletic Parade, Brisbane QLD 4000",
+        "phone": "+61 7 5550 0173",
+        "email": "brisbane@fairplaykids.org",
+        "sports": [
+          "Atletisme",
+          "Natació",
+          "Rugbi adaptat",
+          "Bàsquet",
+          "Gimnàstica"
+        ]
+      },
+      {
+        "id": "rudolph",
+        "continent": "Amèrica del Nord",
+        "name": "Centre d'Alt Rendiment Wilma Rudolph",
+        "city": "Nashville, Estats Units",
+        "woman": "Wilma Rudolph",
+        "story": "Velocista estatunidenca. De petita va superar la polio i va haver de portar un aparell ortopèdic a la cama. A Roma 1960 va guanyar tres ors olímpics i va ser la dona més ràpida del món.",
+        "address": "1200 Rudolph Way, Nashville, TN 37208",
+        "phone": "+1 615 555 0148",
+        "email": "nashville@fairplaykids.org",
+        "sports": [
+          "Atletisme",
+          "Bàsquet",
+          "Bàsquet en cadira de rodes",
+          "Natació",
+          "Futbol"
+        ]
+      },
+      {
+        "id": "marta",
+        "continent": "Amèrica del Sud",
+        "name": "Centre d'Alt Rendiment Marta Vieira da Silva",
+        "city": "Maceió, Brasil",
+        "woman": "Marta Vieira da Silva",
+        "story": "Futbolista brasilera nascuda en una família humil d'Alagoas. Va començar jugant amb nois al carrer i va ser triada sis vegades millor jugadora del món per la FIFA.",
+        "address": "Avenida da Paz, 880, Maceió, Alagoas",
+        "phone": "+55 82 5550 0194",
+        "email": "maceio@fairplaykids.org",
+        "sports": [
+          "Futbol",
+          "Futsal",
+          "Voleibol",
+          "Capoeira",
+          "Atletisme",
+          "Natació"
+        ]
+      }
+    ]
+  },
+  "stories": {
+    "title": "Històries que van començar en un equip de barri",
+    "lead": "Aquests nens i nenes van començar amb una beca, una pilota i algú que va creure en ells. Avui competeixen al màxim nivell.",
+    "from": "Beca des de",
+    "now": "Avui",
+    "cta": "Ajuda'ns a escriure la propera història",
+    "items": [
+      {
+        "name": "Karim",
+        "age": 26,
+        "now": "Base professional a la NBA",
+        "from": "2012",
+        "text": "Amb 11 anys no tenia sabatilles per entrenar. La beca de material li va donar les primeres i un entrenador voluntari li va ensenyar a jugar de base. Als 19 va entrar a la universitat amb una beca esportiva."
+      },
+      {
+        "name": "Daniela",
+        "age": 23,
+        "now": "Portera a la Ligue 1 femenina",
+        "from": "2015",
+        "text": "Va arribar al centre de Casablanca amb una pròtesi de cama que se li havia quedat petita. Amb l'ajuda econòmica la va poder canviar cada any i no ha deixat de créixer com a portera."
+      },
+      {
+        "name": "Mateo",
+        "age": 28,
+        "now": "Boxejador professional, campió nacional",
+        "from": "2010",
+        "text": "Es barallava al carrer fins que un voluntari li va proposar provar la boxa amb regles. L'esport li va donar disciplina i la beca d'allotjament li va permetre estudiar i entrenar alhora."
+      },
+      {
+        "name": "Amara",
+        "age": 25,
+        "now": "Medallista olímpica de natació",
+        "from": "2013",
+        "text": "Va aprendre a nedar als 12 anys en una piscina que el programa de tallers va obrir al seu barri. Deu anys després va pujar al podi olímpic."
+      },
+      {
+        "name": "Youssef",
+        "age": 22,
+        "now": "Migcampista a la Ligue 1",
+        "from": "2016",
+        "text": "Jugava descalç en un camp de terra. Un caçatalents el va veure en un torneig de la fundació i avui manté econòmicament tota la seva família."
+      },
+      {
+        "name": "Lucía",
+        "age": 24,
+        "now": "Medallista olímpica de judo",
+        "from": "2014",
+        "text": "Sorda de naixement, va trobar en el judo un esport en què el tatami ho diu tot. La fundació va pagar les quotes del seu club i els intèrprets de signes a les competicions."
+      }
+    ]
+  },
+  "scholarships": {
+    "title": "Beques Fair Play Kids",
+    "lead": "Perquè res aturi un nen o una nena amb ganes d'arribar lluny. Hi ha tres tipus de beca i pots demanar la que més t'ajudi.",
+    "typesTitle": "Tipus de beca",
+    "types": {
+      "LODGING": {
+        "name": "Allotjament en un centre d'alt rendiment",
+        "text": "Habitació, àpats, suport escolar i entrenament diari en un dels nostres sis centres."
+      },
+      "MATERIAL": {
+        "name": "Material esportiu donat",
+        "text": "Sabatilles, equipació, pilotes i material adaptat, incloses cadires esportives i pròtesis."
+      },
+      "FINANCIAL": {
+        "name": "Ajuda econòmica",
+        "text": "Quotes de club, assegurances, viatges a competicions i fisioteràpia."
+      }
+    },
+    "requirementsTitle": "Com es concedeix",
+    "requirements": [
+      "La sol·licitud la fa sempre una persona adulta que sigui el pare, la mare o el tutor legal.",
+      "Ha d'autoritzar de manera expressa que tractem les dades del menor.",
+      "Explica'ns per què hauria de ser seleccionat: la seva història, el seu esforç i què somia aconseguir.",
+      "Un comitè revisa les sol·licituds i et respondrem per correu."
+    ],
+    "formTitle": "Sol·licitar una beca",
+    "fields": {
+      "childName": "Nom del nen o de la nena",
+      "childBirthDate": "Data de naixement",
+      "childBirthDateHelp": "Entre 5 i 17 anys.",
+      "sport": "Esport que practica",
+      "center": "Centre d'alt rendiment (opcional)",
+      "centerNone": "Sense preferència",
+      "kind": "Tipus de beca que sol·licites",
+      "motivation": "Per què hauria de ser seleccionat?",
+      "motivationHelp": "Mínim 50 caràcters. Explica'ns la seva història i el seu somni.",
+      "guardianName": "Nom i cognoms del pare, la mare o el tutor legal",
+      "guardianTaxId": "DNI o NIE del tutor legal",
+      "guardianTaxIdHelp": "L'utilitzem per comprovar que ets qui autoritza.",
+      "guardianEmail": "Correu electrònic del tutor legal",
+      "guardianPhone": "Telèfon (opcional)",
+      "guardianAuthorization": "Soc el pare, la mare o el tutor legal del menor i autoritzo aquesta sol·licitud i el tractament de les seves dades per valorar-la."
+    },
+    "submit": "Enviar la sol·licitud",
+    "success": "Hem rebut la sol·licitud. Un comitè la revisarà i t'escriurem al correu indicat."
   },
   "a11y": {
     "button": "Accessibilitat",
@@ -419,7 +978,7 @@
         "help": "Menys distraccions: treu decoració i deixa el contingut en una columna."
       },
       "easy": {
-        "name": "Lectura fàcil (síndrome de Down)",
+        "name": "Lectura fàcil",
         "help": "Lletra gran, frases curtes i botons grans."
       },
       "contrast": {
@@ -435,5 +994,165 @@
     "stopReading": "Para la lectura",
     "reset": "Restableix",
     "close": "Tanca"
+  },
+  "workshops": {
+    "title": "Tallers inclusius",
+    "lead": "Activitats esportives pensades perquè cada nen i cada nena hi participi a la seva manera. Totes tenen monitors formats i material adaptat.",
+    "audience": "Per a",
+    "when": "Quan",
+    "where": "On",
+    "seats": "Places",
+    "signupTitle": "Apunta't a un taller",
+    "signupLead": "La inscripció la fa una persona adulta responsable. Només demanem l'edat del nen o de la nena.",
+    "fields": {
+      "workshop": "Taller",
+      "guardianName": "Nom de la persona adulta responsable",
+      "email": "Correu electrònic",
+      "phone": "Telèfon (opcional)",
+      "childAge": "Edat del nen o de la nena",
+      "childAgeHelp": "Entre 3 i 18 anys."
+    },
+    "success": "Hem rebut la inscripció. T'escriurem per confirmar la plaça.",
+    "items": [
+      {
+        "id": "wheelchair-basket",
+        "title": "Bàsquet en cadira de rodes",
+        "text": "Primer contacte amb el bàsquet adaptat. Posem les cadires esportives.",
+        "audience": "8 a 14 anys, amb o sense discapacitat física",
+        "when": "Dissabtes, de 10:00 a 12:00",
+        "where": "Poliesportiu Demo, Madrid",
+        "seats": "12 places"
+      },
+      {
+        "id": "inclusive-football",
+        "title": "Futbol inclusiu",
+        "text": "Equips mixtos en què tothom juga, amb regles adaptades i entrenadors formats.",
+        "audience": "7 a 12 anys",
+        "when": "Diumenges, d'11:00 a 13:00",
+        "where": "Camp Municipal Demo, València",
+        "seats": "20 places"
+      },
+      {
+        "id": "calm-sports",
+        "title": "Esport amb calma (TDAH)",
+        "text": "Sessions amb rutines visuals, pauses actives i pocs estímuls per ajudar l'atenció i l'autoregulació.",
+        "audience": "6 a 12 anys, amb o sense TDAH",
+        "when": "Dimarts i dijous, de 17:30 a 18:30",
+        "where": "Gimnàs Demo, Barcelona",
+        "seats": "10 places"
+      },
+      {
+        "id": "easy-athletics",
+        "title": "Atletisme en lectura fàcil (síndrome de Down)",
+        "text": "Circuits amb pictogrames i explicacions pas a pas, cada nen al seu ritme.",
+        "audience": "8 a 16 anys, amb o sense síndrome de Down",
+        "when": "Dimecres, de 17:00 a 18:30",
+        "where": "Pista Demo, Sevilla",
+        "seats": "12 places"
+      },
+      {
+        "id": "prosthetics-run",
+        "title": "Córrer amb pròtesi",
+        "text": "Taller amb tècnics ortopèdics: prova de fulles de cursa i tècnica de cursa.",
+        "audience": "10 a 18 anys, amb pròtesi o sense",
+        "when": "Un dissabte al mes, de 10:00 a 13:00",
+        "where": "Pista Demo, Bilbao",
+        "seats": "8 places"
+      },
+      {
+        "id": "epilepsy-safe",
+        "title": "Esport segur amb epilèpsia",
+        "text": "Activitats sense llums estroboscòpiques i amb personal format en primers auxilis.",
+        "audience": "7 a 14 anys, amb o sense epilèpsia",
+        "when": "Divendres, de 17:00 a 18:30",
+        "where": "Pavelló Demo, la Corunya",
+        "seats": "10 places"
+      }
+    ]
+  },
+  "foundations": {
+    "title": "Fundacions a les quals donem suport",
+    "lead": "Treballem amb entitats que acompanyen nens i nenes amb discapacitat. Pots contactar-hi directament.",
+    "demo": "Entitats i contactes ficticis de demostració",
+    "shareNote": "Només compartim les teves dades amb aquestes fundacions si ho acceptes amb la casella opcional dels formularis.",
+    "privacyLink": "Política de privacitat",
+    "items": [
+      {
+        "name": "Fundación Paso a Paso",
+        "focus": "Pròtesis i ortopèdia esportiva",
+        "text": "Adapta pròtesis de cursa i cadires d'esport per a menors.",
+        "city": "Madrid",
+        "email": "contacto@pasoapaso.example",
+        "phone": "+34 900 000 101",
+        "web": "www.pasoapaso.example"
+      },
+      {
+        "name": "Asociación Sin Límites 21",
+        "focus": "Síndrome de Down",
+        "text": "Programes d'esport amb lectura fàcil i suport a les famílies.",
+        "city": "València",
+        "email": "hola@sinlimites21.example",
+        "phone": "+34 900 000 102",
+        "web": "www.sinlimites21.example"
+      },
+      {
+        "name": "Fundación Foco TDAH",
+        "focus": "TDAH",
+        "text": "Orientació a famílies i formació a entrenadors sobre atenció i autoregulació.",
+        "city": "Barcelona",
+        "email": "info@focotdah.example",
+        "phone": "+34 900 000 103",
+        "web": "www.focotdah.example"
+      },
+      {
+        "name": "Fundación Luz Segura",
+        "focus": "Epilèpsia",
+        "text": "Formació en primers auxilis i protocols d'esport segur.",
+        "city": "Sevilla",
+        "email": "contacto@luzsegura.example",
+        "phone": "+34 900 000 104",
+        "web": "www.luzsegura.example"
+      },
+      {
+        "name": "Asociación Ruedas Libres",
+        "focus": "Esport en cadira de rodes",
+        "text": "Clubs de bàsquet i atletisme adaptats per a la infància.",
+        "city": "Bilbao",
+        "email": "club@ruedaslibres.example",
+        "phone": "+34 900 000 105",
+        "web": "www.ruedaslibres.example"
+      },
+      {
+        "name": "Fundación Mirada Inclusiva",
+        "focus": "Autisme i inclusió",
+        "text": "Activitats esportives amb suports visuals i espais tranquils.",
+        "city": "la Corunya",
+        "email": "info@miradainclusiva.example",
+        "phone": "+34 900 000 106",
+        "web": "www.miradainclusiva.example"
+      }
+    ]
+  },
+  "impact": {
+    "title": "Transparència: d'on ve i on va",
+    "lead": "Xifres de l'exercici {year}: quant hem rebut, en què ho hem fet servir i en quines comunitats.",
+    "globalTitle": "El nostre impacte al món",
+    "spainTitle": "Detall a Espanya, exercici {year}",
+    "kpiRaised": "recaptats",
+    "kpiTeams": "equips recolzats",
+    "kpiRegions": "territoris",
+    "kpiDirect": "va directe a projectes",
+    "monthlyTitle": "Donacions per mes, {year}",
+    "purposeTitle": "Destinació de les donacions",
+    "mapTitle": "Mapa de destinació per comunitat",
+    "mapLead": "Cada quadrat és una comunitat autònoma. Com més fosc, més fons ha rebut.",
+    "legendLow": "Menys",
+    "legendHigh": "Més",
+    "showTable": "Veure les dades en una taula",
+    "region": "Comunitat",
+    "funds": "Fons rebuts",
+    "teams": "Equips",
+    "teamsCount": "{count, plural, one {# equip} other {# equips}}",
+    "cta": "Vull donar"
   }
 }

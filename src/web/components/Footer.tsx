@@ -23,6 +23,9 @@ export default function Footer() {
             <li><Link href="/">{n("home")}</Link></li>
             <li><Link href="/projects">{n("projects")}</Link></li>
             <li><Link href="/workshops">{n("workshops")}</Link></li>
+            <li><Link href="/centers">{n("centers")}</Link></li>
+            <li><Link href="/scholarships">{n("scholarships")}</Link></li>
+            <li><Link href="/stories">{n("stories")}</Link></li>
             <li><Link href="/impact">{n("impact")}</Link></li>
             <li><Link href="/foundations">{n("foundations")}</Link></li>
             <li><Link href="/donate">{n("donate")}</Link></li>

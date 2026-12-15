@@ -1,4 +1,11 @@
-export const MIGRATIONS: { id: number; sql: string }[] = [
+export interface Migration {
+  id: number;
+  sql: string;
+  /** Rebuilds a table other tables point to: runs with foreign key enforcement off (SQLite procedure). */
+  rebuildsTable?: boolean;
+}
+
+export const MIGRATIONS: Migration[] = [
   {
     id: 1,
     sql: `
@@ -147,6 +154,70 @@ CREATE TABLE workshop_signup (
   status TEXT NOT NULL DEFAULT 'NEW',
   created_at TEXT NOT NULL
 );
+`,
+  },
+  {
+    id: 3,
+    // Quarterly subscriptions and their lifecycle, donor postal code, scholarship applications and
+    // documents attached to volunteer applications. SQLite cannot alter a CHECK, so donation is rebuilt.
+    rebuildsTable: true,
+    sql: `
+CREATE TABLE donation_new (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  donor_id INTEGER NOT NULL REFERENCES donor(id),
+  amount_cents INTEGER NOT NULL CHECK (amount_cents > 0),
+  currency TEXT NOT NULL DEFAULT 'EUR',
+  method TEXT NOT NULL CHECK (method IN ('TRANSFER','BIZUM','GOOGLE_PAY','APPLE_PAY')),
+  status TEXT NOT NULL CHECK (status IN ('PENDING','COMPLETED','FAILED','REFUNDED')),
+  recurrence TEXT NOT NULL DEFAULT 'NONE' CHECK (recurrence IN ('NONE','MONTHLY','QUARTERLY','YEARLY')),
+  reference TEXT NOT NULL UNIQUE,
+  public_token TEXT NOT NULL UNIQUE,
+  provider_ref TEXT,
+  donated_at TEXT NOT NULL,
+  created_at TEXT NOT NULL,
+  purpose TEXT NOT NULL DEFAULT 'GENERAL',
+  subscription_status TEXT CHECK (subscription_status IN ('ACTIVE','CANCELLED')),
+  cancelled_at TEXT
+);
+INSERT INTO donation_new (id, donor_id, amount_cents, currency, method, status, recurrence, reference, public_token,
+  provider_ref, donated_at, created_at, purpose, subscription_status)
+SELECT id, donor_id, amount_cents, currency, method, status, recurrence, reference, public_token,
+  provider_ref, donated_at, created_at, purpose,
+  CASE WHEN recurrence <> 'NONE' THEN 'ACTIVE' END
+FROM donation;
+DROP TABLE donation;
+ALTER TABLE donation_new RENAME TO donation;
+CREATE INDEX idx_donation_donor ON donation(donor_id);
+
+ALTER TABLE donor ADD COLUMN postal_code TEXT;
+
+CREATE TABLE scholarship_request (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  child_name TEXT NOT NULL,
+  child_birth_date TEXT NOT NULL,
+  guardian_name TEXT NOT NULL,
+  guardian_tax_id TEXT NOT NULL,
+  guardian_email TEXT NOT NULL,
+  guardian_phone TEXT,
+  sport TEXT NOT NULL,
+  center TEXT,
+  kind TEXT NOT NULL CHECK (kind IN ('LODGING','MATERIAL','FINANCIAL')),
+  motivation TEXT NOT NULL,
+  guardian_authorization INTEGER NOT NULL CHECK (guardian_authorization = 1),
+  status TEXT NOT NULL DEFAULT 'NEW',
+  created_at TEXT NOT NULL
+);
+
+CREATE TABLE volunteer_document (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  volunteer_id INTEGER NOT NULL REFERENCES volunteer_application(id),
+  original_name TEXT NOT NULL,
+  mime TEXT NOT NULL,
+  size_bytes INTEGER NOT NULL,
+  stored_name TEXT NOT NULL UNIQUE,
+  created_at TEXT NOT NULL
+);
+CREATE INDEX idx_volunteer_document ON volunteer_document(volunteer_id);
 `,
   },
 ];

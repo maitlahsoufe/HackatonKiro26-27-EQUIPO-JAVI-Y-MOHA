@@ -1,7 +1,8 @@
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { formatEuros } from "@/server/donations";
+import { cancelSubscriptionAction } from "@/app/actions/public";
+import { formatEuros, nextChargeDate } from "@/server/donations";
 import { getDb } from "@/server/db";
 import { buildModel182, Model182Error, type Model182Result } from "@/server/model182";
 import { PROVINCES } from "@/server/provinces";
@@ -25,6 +26,8 @@ export default async function DonationStatusPage({ params }: { params: Promise<{
       if (!(e instanceof Model182Error)) throw e;
     }
   }
+  const nextCharge = nextChargeDate(donation.donated_at, donation.recurrence);
+  const freq = (r: string) => (r === "MONTHLY" ? "monthly" : r === "QUARTERLY" ? "quarterly" : "yearly");
   const line = model?.lines[0];
   const provinceName = (code: string) => PROVINCES.find((p) => p.code === code)?.name ?? code;
 
@@ -65,9 +68,36 @@ export default async function DonationStatusPage({ params }: { params: Promise<{
         </section>
       )}
 
+      {donation.recurrence !== "NONE" && donation.status === "COMPLETED" && (
+        <section aria-labelledby="sub-title" className="subscription-box">
+          <h2 id="sub-title">{t("subscription.title")}</h2>
+          <p>
+            <span className={`badge ${donation.subscription_status === "ACTIVE" ? "badge-teal" : "badge-amber"}`}>
+              {t(`subscription.${donation.subscription_status ?? "ACTIVE"}` as "subscription.ACTIVE")}
+            </span>{" "}
+            {t(`fields.${freq(donation.recurrence)}` as "fields.monthly")}
+          </p>
+          {donation.subscription_status === "ACTIVE" && nextCharge && (
+            <p>{t("subscription.next", { date: new Intl.DateTimeFormat(locale, { dateStyle: "long", timeZone: "Europe/Madrid" }).format(nextCharge) })}</p>
+          )}
+          {donation.subscription_status === "CANCELLED" && donation.cancelled_at && (
+            <p>{t("subscription.cancelledOn", { date: new Intl.DateTimeFormat(locale, { dateStyle: "long", timeZone: "Europe/Madrid" }).format(new Date(donation.cancelled_at)) })}</p>
+          )}
+          {donation.subscription_status === "ACTIVE" && (
+            <form action={cancelSubscriptionAction}>
+              <input type="hidden" name="token" value={token} />
+              <input type="hidden" name="locale" value={locale} />
+              <p className="hint">{t("subscription.cancelHelp")}</p>
+              <button className="btn danger" type="submit">{t("subscription.cancel")}</button>
+            </form>
+          )}
+        </section>
+      )}
+
       {donation.status === "COMPLETED" && donation.certificate_token && (
-        <p>
+        <p className="actions">
           <Link className="btn" href={`/certificate/${donation.certificate_token}`}>{t("status.certificate")}</Link>
+          <a className="btn cta" href={`/api/certificate/${donation.certificate_token}/pdf`} download>{t("status.certificatePdf")}</a>
         </p>
       )}
       {model && line && (

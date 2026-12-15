@@ -30,7 +30,10 @@
     "menu": "Main navigation",
     "workshops": "Workshops",
     "impact": "Transparency",
-    "foundations": "Foundations"
+    "foundations": "Foundations",
+    "centers": "Centres",
+    "scholarships": "Scholarships",
+    "stories": "Stories"
   },
   "footer": {
     "legal": "Legal notice",
@@ -47,7 +50,7 @@
     "lead": "Fair Play Kids provides grants, funding and volunteer coaches to teams of children with few resources. Your donation puts a whole team back on the pitch.",
     "ctaDonate": "Make a donation",
     "ctaVolunteer": "I want to volunteer",
-    "statsTitle": "Our impact (demo data)",
+    "statsTitle": "Our impact",
     "stats": [
       {
         "value": "128",
@@ -137,7 +140,7 @@
         "role": "Donor"
       }
     ],
-    "storiesNote": "Fictional demo testimonials.",
+    "storiesMore": "Read more stories",
     "stepsTitle": "Donating is easy",
     "steps": [
       {
@@ -221,15 +224,35 @@
       },
       {
         "title": "Transparency",
-        "text": "Charts and a map of where each donation goes.",
+        "text": "Charts and a map showing where every donation goes.",
         "cta": "See the impact"
       },
       {
         "title": "Foundations",
         "text": "The organisations we support and how to contact them.",
         "cta": "See contacts"
+      },
+      {
+        "title": "High performance centres",
+        "text": "Six centres on six continents named after great athletes.",
+        "cta": "See the centres"
+      },
+      {
+        "title": "Scholarships",
+        "text": "Accommodation, sports equipment or financial help so that nothing holds them back.",
+        "cta": "Apply for a scholarship"
+      },
+      {
+        "title": "Stories",
+        "text": "Children who started out in a neighbourhood team and now compete at the highest level.",
+        "cta": "Read stories"
       }
     ]
+  },
+  "photos": {
+    "kidFootball": "Boy with a prosthetic leg dribbling a black football on an artificial grass pitch",
+    "streetFootball": "Boys and girls playing football on a dirt pitch surrounded by fences, with people watching from behind",
+    "coach": "Coach seen from behind in a blue COACH shirt, watching a group of children in red and blue kits on a football pitch"
   },
   "projects": {
     "title": "Projects and aid",
@@ -275,7 +298,26 @@
     "sections": {
       "you": "Your details",
       "amount": "Amount",
-      "method": "Payment method"
+      "method": "Payment method",
+      "donation": "Your donation",
+      "contact": "Contact",
+      "fiscal": "I would like a tax certificate and tax relief (form 182)",
+      "fiscalBadge": "Required details"
+    },
+    "fiscal": {
+      "law": "To issue your certificate and report your donation to the tax authorities, Law 49/2002 (article 24) and form 182 require the NIF of the person donating. Without it we cannot record the donation.",
+      "person": "Individuals: DNI or NIE, including the letter.",
+      "company": "Companies and organisations: CIF.",
+      "foreign": "If you live outside Spain and have no NIF or NIE, apply for an NIE at the AEAT or the National Police before donating if you want to claim tax relief."
+    },
+    "subscription": {
+      "title": "Your subscription",
+      "ACTIVE": "Active",
+      "CANCELLED": "Cancelled",
+      "next": "Next payment: {date}.",
+      "cancelledOn": "Cancelled on {date}. Previous payments remain tax deductible.",
+      "cancel": "Cancel subscription",
+      "cancelHelp": "You can cancel at any time. No further payments will be taken."
     },
     "fields": {
       "kind": "Donor type",
@@ -292,7 +334,17 @@
       "recurrence": "Frequency",
       "once": "One time",
       "monthly": "Every month",
+      "quarterly": "Quarterly",
       "yearly": "Every year",
+      "mode": "Type of donation",
+      "modeOnce": "One-off donation",
+      "modeOnceHelp": "A single payment now.",
+      "modeTemporary": "Temporary donation",
+      "modeTemporaryHelp": "A regular automatic payment. Cancel whenever you like.",
+      "frequency": "Payment frequency",
+      "frequencyHelp": "The first payment is taken today and the following ones at the frequency you choose.",
+      "quickAmount": "Choose an amount",
+      "postalCode": "Postcode",
       "givenName": "First name",
       "surname1": "First surname",
       "surname2": "Second surname",
@@ -318,7 +370,8 @@
       "required": "This field is required.",
       "amount": "Enter an amount between 1 and 100,000 euros.",
       "consent": "You must accept the privacy policy.",
-      "province": "Choose a province."
+      "province": "Choose a province.",
+      "postalCode": "Enter a 5-digit postcode that matches the province."
     },
     "pay": {
       "title": "Donation payment",
@@ -344,6 +397,7 @@
       "beneficiary": "Beneficiary",
       "concept": "Reference",
       "certificate": "View donation certificate",
+      "certificatePdf": "Download certificate as PDF",
       "certificateLater": "The certificate will be available once the payment is confirmed. Keep this page.",
       "retry": "Try again",
       "purpose": "Destination"
@@ -401,7 +455,10 @@
       "qualificationDetailHelp": "For example: Basketball sports technician, level 1.",
       "confirmAdult": "I declare that I am over 18.",
       "confirmDegree": "I declare that I hold the stated qualification and will provide the document that proves it.",
-      "confirmClearance": "I commit to providing the certificate of no sexual offences."
+      "confirmClearance": "I commit to providing the certificate of no sexual offences.",
+      "documents": "Photos or PDFs of your certifications",
+      "documentsHelp": "Optional, up to 3 files of 5 MB each. JPG, PNG or PDF formats. They help show that you are suitable.",
+      "documentsError": "Please check your files: maximum 3, 5 MB each, in JPG, PNG or PDF format."
     },
     "success": "Thank you. We have received your application and will contact you.",
     "requirementsTitle": "Requirements",
@@ -455,6 +512,13 @@
   "certificate": {
     "title": "Donation certificate",
     "annualTitle": "Annual donation certificate",
+    "downloadPdf": "Download PDF",
+    "historyTitle": "Donation history",
+    "reference": "Reference",
+    "type": "Type",
+    "typeOnce": "One-off",
+    "typeTemporary": "Temporary",
+    "accumulated": "Total accumulated amount",
     "number": "Number",
     "issuedOn": "Issued on",
     "entity": "Beneficiary entity",
@@ -481,6 +545,82 @@
     "valid": "Valid certificate.",
     "invalid": "No certificate exists with that code.",
     "data": "Number {number}, issued on {date}. Donor tax ID: {taxId}. Amount: {amount}."
+  },
+  "admin": {
+    "title": "Administration panel",
+    "login": "Panel login",
+    "email": "Email address",
+    "password": "Password",
+    "enter": "Log in",
+    "logout": "Log out",
+    "badCredentials": "Incorrect email or password.",
+    "entity": "Organisation profile",
+    "entityIncomplete": "Complete the organisation profile so that certificates can be issued.",
+    "name": "Legal name",
+    "taxId": "NIF",
+    "address": "Registered address",
+    "iban": "IBAN",
+    "bizum": "Bizum phone number",
+    "contactEmail": "Contact email",
+    "law49": "Organisation covered by the tax regime of Law 49/2002",
+    "save": "Save",
+    "saved": "Saved.",
+    "donations": "Donations",
+    "donors": "Donors",
+    "volunteers": "Volunteers",
+    "messages": "Contact messages",
+    "teamRequests": "Team requests",
+    "dataRequests": "Data rights requests",
+    "date": "Date",
+    "donor": "Donor",
+    "amount": "Amount",
+    "method": "Payment method",
+    "status": "Status",
+    "actions": "Actions",
+    "confirm": "Confirm payment",
+    "issue": "Issue certificate",
+    "viewCertificate": "View certificate",
+    "annual": "Annual certificate",
+    "year": "Tax year",
+    "name2": "Name",
+    "email2": "Email",
+    "sport": "Sport",
+    "city": "Town or city",
+    "empty": "No records.",
+    "exportM182": "Download form 182 (.txt)",
+    "exportCsv": "Download CSV for Excel",
+    "filter": "Filter",
+    "groupedNote": "{count} donors with completed donations in this tax year, {total} in total. Each NIF appears only once with all its payments added together.",
+    "postalCode": "Postcode",
+    "donationKinds": "Donations",
+    "onceShort": "one-off",
+    "temporaryShort": "temporary",
+    "fiscalRecurrence": "Recurring",
+    "yes": "Yes",
+    "no": "No",
+    "documents": "Certifications",
+    "scholarships": "Scholarship applications",
+    "childName": "Child",
+    "scholarshipKind": "Scholarship type",
+    "dataNote": "Personal data is partially hidden.",
+    "model182Title": "Form 182",
+    "model182Text": "Download the file for the year with all donors (250-character records, AEAT format). Check it with the AEAT help program before filing.",
+    "model182Hint": "The contact person and phone are included in form 182.",
+    "contactPerson": "Contact person (surnames and name)",
+    "contactPhone": "Contact phone",
+    "ref": "Ref.",
+    "subject": "Subject",
+    "team": "Team",
+    "type": "Type",
+    "manualTitle": "Record a donation received outside the website",
+    "manualSaved": "Donation recorded and certificate updated.",
+    "chooseDonor": "Choose a donor",
+    "manualHint": "Use it for bank transfers or cash gifts. The donation is marked as received and added to the donor's annual certificate. If the donor does not exist, create them first with the public donation form.",
+    "manualSubmit": "Record donation",
+    "cancelPending": "Cancel",
+    "refund": "Mark as refunded",
+    "cancelSub": "Cancel recurring gift",
+    "confirmPayment": "Confirm payment"
   },
   "legal": {
     "draftNotice": "Indicative text generated as a draft. A legal professional must review it before production use.",
@@ -577,6 +717,262 @@
       ]
     }
   },
+  "charts": {
+    "title": "Impact dashboard",
+    "kpiLabel": "Key figures",
+    "kpiFunds": "raised between {from} and {to}",
+    "kpiPeople": "children helped",
+    "kpiCountries": "countries",
+    "kpiContinents": "continents",
+    "tabs": {
+      "funds": "Money raised",
+      "people": "People helped",
+      "countries": "Countries"
+    },
+    "continents": {
+      "EU": "Europe",
+      "AF": "Africa",
+      "AS": "Asia",
+      "OC": "Oceania",
+      "NA": "North America",
+      "SA": "South America"
+    },
+    "fundsTitle": "Money raised per year",
+    "filterContinent": "Continent",
+    "allContinents": "All continents",
+    "vsPrevious": "compared with the previous year",
+    "ofPeriod": "of the total for the period",
+    "showTable": "View the data in a table",
+    "year": "Year",
+    "funds": "Raised",
+    "total": "Total",
+    "peopleTitle": "Children helped by continent",
+    "peopleDetail": "{people} people ({share} of the total) in {countries} countries. Raised since 2022: {funds}.",
+    "countriesTitle": "Country ranking",
+    "metric": "Sort by",
+    "metric_people": "People helped",
+    "metric_funds": "Raised in {year}",
+    "countriesNote": "Funds raised in the {year} tax year. People helped is the cumulative total since the first programme."
+  },
+  "centers": {
+    "title": "High performance centres",
+    "lead": "Six centres on six continents where children train with qualified coaches, adapted equipment and psychological support. Each centre is named after a sportswoman who turned a difficulty into an extraordinary career.",
+    "sports": "Sports practised",
+    "contact": "Contact",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "inHonour": "In honour of",
+    "scholarshipCta": "Apply for a scholarship at this centre",
+    "items": [
+      {
+        "id": "perales",
+        "continent": "Europe",
+        "name": "Teresa Perales High Performance Centre",
+        "city": "Zaragoza, Spain",
+        "woman": "Teresa Perales",
+        "story": "Spanish Paralympic swimmer. She lost the use of her legs at 19 and turned swimming into a career that places her among the athletes with the most medals in the history of the Paralympic Games.",
+        "address": "Avenida de la Ciudad Deportiva, 12, 50018 Zaragoza",
+        "phone": "+34 976 55 01 20",
+        "email": "zaragoza@fairplaykids.org",
+        "sports": [
+          "Adapted swimming",
+          "Wheelchair basketball",
+          "Athletics",
+          "Inclusive football",
+          "Boccia"
+        ]
+      },
+      {
+        "id": "elmoutawakel",
+        "continent": "Africa",
+        "name": "Nawal El Moutawakel High Performance Centre",
+        "city": "Casablanca, Morocco",
+        "woman": "Nawal El Moutawakel",
+        "story": "Moroccan athlete. At the Los Angeles 1984 Games she won the 400 metres hurdles, becoming the first woman from a Muslim-majority country and the first Moroccan woman to be an Olympic champion. She opened the way for thousands of girls.",
+        "address": "Boulevard Al Massira, 45, Casablanca",
+        "phone": "+212 522 55 01 36",
+        "email": "casablanca@fairplaykids.org",
+        "sports": [
+          "Athletics",
+          "Football",
+          "Basketball",
+          "Judo",
+          "Volleyball"
+        ]
+      },
+      {
+        "id": "kom",
+        "continent": "Asia",
+        "name": "Mary Kom High Performance Centre",
+        "city": "Imphal, India",
+        "woman": "Mary Kom",
+        "story": "Indian boxer from a farming family in Manipur. She was a six-time world champion and won Olympic bronze at London 2012, when she was already a mother.",
+        "address": "Khuman Lampak Sports Complex Road, Imphal, Manipur 795001",
+        "phone": "+91 385 255 0142",
+        "email": "imphal@fairplaykids.org",
+        "sports": [
+          "Boxing",
+          "Weightlifting",
+          "Athletics",
+          "Badminton",
+          "Football"
+        ]
+      },
+      {
+        "id": "freeman",
+        "continent": "Oceania",
+        "name": "Cathy Freeman High Performance Centre",
+        "city": "Brisbane, Australia",
+        "woman": "Cathy Freeman",
+        "story": "Aboriginal Australian sprinter. She won the 400 metres at the Sydney 2000 Games in front of her home crowd and became a symbol of reconciliation and pride for Indigenous communities.",
+        "address": "42 Athletic Parade, Brisbane QLD 4000",
+        "phone": "+61 7 5550 0173",
+        "email": "brisbane@fairplaykids.org",
+        "sports": [
+          "Athletics",
+          "Swimming",
+          "Adapted rugby",
+          "Basketball",
+          "Gymnastics"
+        ]
+      },
+      {
+        "id": "rudolph",
+        "continent": "North America",
+        "name": "Wilma Rudolph High Performance Centre",
+        "city": "Nashville, United States",
+        "woman": "Wilma Rudolph",
+        "story": "American sprinter. As a child she overcame polio and had to wear a leg brace. At Rome 1960 she won three Olympic golds and was the fastest woman in the world.",
+        "address": "1200 Rudolph Way, Nashville, TN 37208",
+        "phone": "+1 615 555 0148",
+        "email": "nashville@fairplaykids.org",
+        "sports": [
+          "Athletics",
+          "Basketball",
+          "Wheelchair basketball",
+          "Swimming",
+          "Football"
+        ]
+      },
+      {
+        "id": "marta",
+        "continent": "South America",
+        "name": "Marta Vieira da Silva High Performance Centre",
+        "city": "Maceió, Brazil",
+        "woman": "Marta Vieira da Silva",
+        "story": "Brazilian footballer born into a humble family in Alagoas. She began by playing with boys in the street and was named the world's best player six times by FIFA.",
+        "address": "Avenida da Paz, 880, Maceió, Alagoas",
+        "phone": "+55 82 5550 0194",
+        "email": "maceio@fairplaykids.org",
+        "sports": [
+          "Football",
+          "Futsal",
+          "Volleyball",
+          "Capoeira",
+          "Athletics",
+          "Swimming"
+        ]
+      }
+    ]
+  },
+  "stories": {
+    "title": "Stories that began in a neighbourhood team",
+    "lead": "These children started with a scholarship, a ball and someone who believed in them. Today they compete at the highest level.",
+    "from": "Scholarship since",
+    "now": "Today",
+    "cta": "Help us write the next story",
+    "items": [
+      {
+        "name": "Karim",
+        "age": 26,
+        "now": "Professional point guard in the NBA",
+        "from": "2012",
+        "text": "At 11 he had no trainers to practise in. The equipment scholarship gave him his first pair and a volunteer coach taught him to play point guard. At 19 he started university on a sports scholarship."
+      },
+      {
+        "name": "Daniela",
+        "age": 23,
+        "now": "Goalkeeper in the women's Ligue 1",
+        "from": "2015",
+        "text": "She arrived at the Casablanca centre with a prosthetic leg she had outgrown. With financial help she was able to replace it every year, and she has kept growing as a goalkeeper."
+      },
+      {
+        "name": "Mateo",
+        "age": 28,
+        "now": "Professional boxer, national champion",
+        "from": "2010",
+        "text": "He used to fight in the street until a volunteer suggested he try boxing with rules. Sport gave him discipline, and the accommodation scholarship let him study and train at the same time."
+      },
+      {
+        "name": "Amara",
+        "age": 25,
+        "now": "Olympic swimming medallist",
+        "from": "2013",
+        "text": "She learned to swim at 12 in a pool that the workshop programme opened in her neighbourhood. Ten years later she stood on the Olympic podium."
+      },
+      {
+        "name": "Youssef",
+        "age": 22,
+        "now": "Midfielder in Ligue 1",
+        "from": "2016",
+        "text": "He played barefoot on a dirt pitch. A scout spotted him at a tournament run by the foundation, and today he supports his whole family financially."
+      },
+      {
+        "name": "Lucía",
+        "age": 24,
+        "now": "Olympic judo medallist",
+        "from": "2014",
+        "text": "Born deaf, she found in judo a sport where the tatami says it all. The foundation paid her club fees and the sign language interpreters at competitions."
+      }
+    ]
+  },
+  "scholarships": {
+    "title": "Fair Play Kids Scholarships",
+    "lead": "So that nothing holds back a child who wants to go far. There are three types of scholarship, and you can ask for the one that helps most.",
+    "typesTitle": "Types of scholarship",
+    "types": {
+      "LODGING": {
+        "name": "Accommodation at a high performance centre",
+        "text": "A room, meals, school support and daily training at one of our six centres."
+      },
+      "MATERIAL": {
+        "name": "Donated sports equipment",
+        "text": "Trainers, kit, balls and adapted equipment, including sports wheelchairs and prosthetics."
+      },
+      "FINANCIAL": {
+        "name": "Financial help",
+        "text": "Club fees, insurance, travel to competitions and physiotherapy."
+      }
+    },
+    "requirementsTitle": "How it is awarded",
+    "requirements": [
+      "The application must always be made by an adult who is the child's parent or legal guardian.",
+      "They must expressly authorise us to process the child's data.",
+      "Tell us why the child should be selected: their story, their effort and what they dream of achieving.",
+      "A committee reviews the applications and we will reply by email."
+    ],
+    "formTitle": "Apply for a scholarship",
+    "fields": {
+      "childName": "Child's name",
+      "childBirthDate": "Date of birth",
+      "childBirthDateHelp": "Between 5 and 17 years old.",
+      "sport": "Sport they play",
+      "center": "High performance centre (optional)",
+      "centerNone": "No preference",
+      "kind": "Type of scholarship you are applying for",
+      "motivation": "Why should they be selected?",
+      "motivationHelp": "Minimum 50 characters. Tell us their story and their dream.",
+      "guardianName": "Full name of the parent or legal guardian",
+      "guardianTaxId": "Legal guardian's DNI or NIE",
+      "guardianTaxIdHelp": "We use it to check that you are the person giving authorisation.",
+      "guardianEmail": "Legal guardian's email address",
+      "guardianPhone": "Phone number (optional)",
+      "guardianAuthorization": "I am the child's parent or legal guardian, and I authorise this application and the processing of their data in order to assess it."
+    },
+    "submit": "Submit application",
+    "success": "We have received your application. A committee will review it and we will write to you at the email address provided."
+  },
   "a11y": {
     "button": "Accessibility",
     "title": "Accessibility options",
@@ -591,7 +987,7 @@
         "help": "Fewer distractions: removes decoration and keeps content in one column."
       },
       "easy": {
-        "name": "Easy read (Down syndrome)",
+        "name": "Easy read",
         "help": "Large text, short sentences, big buttons and a step summary."
       },
       "contrast": {
@@ -749,7 +1145,8 @@
   "impact": {
     "title": "Transparency: where it comes from and where it goes",
     "lead": "Figures for {year}: how much we received, what we used it for and in which regions.",
-    "demo": "Fictitious demo data",
+    "globalTitle": "Our impact around the world",
+    "spainTitle": "Spain in detail, tax year {year}",
     "kpiRaised": "raised",
     "kpiTeams": "teams supported",
     "kpiRegions": "territories",
@@ -766,13 +1163,5 @@
     "teams": "Teams",
     "teamsCount": "{count, plural, one {# team} other {# teams}}",
     "cta": "I want to donate"
-  },
-  "admin": {
-    "model182Title": "Form 182",
-    "model182Text": "Download the file for the year with all donors (250-character records, AEAT format). Check it with the AEAT help program before filing.",
-    "model182Hint": "The contact person and phone are included in form 182.",
-    "contactPerson": "Contact person (surnames and name)",
-    "contactPhone": "Contact phone",
-    "exportM182": "Download form 182 (.txt)"
   }
 }

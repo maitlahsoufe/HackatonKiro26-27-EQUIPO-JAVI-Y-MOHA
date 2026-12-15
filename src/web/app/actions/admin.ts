@@ -5,12 +5,17 @@ import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
+import { DONATION_PURPOSES } from "@/server/constants";
 import { getDb } from "@/server/db";
 import {
   CertificateError,
+  cancelSubscription,
   completeDonation,
+  createDonation,
+  failDonationById,
   issueAnnualCertificate,
   issueCertificate,
+  refundDonation,
 } from "@/server/donations";
 import { allow } from "@/server/rateLimit";
 import { endAdminSession, getAdmin, startAdminSession } from "@/server/session";
@@ -91,12 +96,12 @@ export async function saveEntity(_prev: FormState, formData: FormData): Promise<
   return { ok: true };
 }
 
-/** Marks a pending transfer as received and issues its certificate if possible. */
+/** Marks a pending donation as received and issues its certificate if possible. */
 export async function confirmTransfer(formData: FormData): Promise<void> {
   await requireAdmin(localeOf(formData));
   const id = Number(formData.get("donationId"));
   const db = getDb();
-  const row = db.prepare("SELECT id, reference FROM donation WHERE id = ? AND method = 'TRANSFER'").get(id) as
+  const row = db.prepare("SELECT id, reference FROM donation WHERE id = ?").get(id) as
     | { id: number; reference: string }
     | undefined;
   if (row && completeDonation(db, row.reference, "manual-confirmation")) {
@@ -129,3 +134,70 @@ export async function issueAnnualAction(formData: FormData): Promise<void> {
   revalidatePath("/", "layout");
 }
 
+function revalidateAll() {
+  revalidatePath("/", "layout");
+}
+
+/** Cancels a pending donation (abandoned payment, transfer that never arrived). */
+export async function failPendingAction(formData: FormData): Promise<void> {
+  await requireAdmin(localeOf(formData));
+  failDonationById(getDb(), Number(formData.get("donationId")));
+  revalidateAll();
+}
+
+/** Marks a completed donation as refunded. It no longer counts for certificates or the Modelo 182. */
+export async function refundAction(formData: FormData): Promise<void> {
+  await requireAdmin(localeOf(formData));
+  refundDonation(getDb(), Number(formData.get("donationId")));
+  revalidateAll();
+}
+
+/** Stops the recurring charge of a donation. Charges already made keep their tax validity. */
+export async function adminCancelSubscription(formData: FormData): Promise<void> {
+  await requireAdmin(localeOf(formData));
+  const db = getDb();
+  const row = db.prepare("SELECT public_token FROM donation WHERE id = ?").get(Number(formData.get("donationId"))) as
+    | { public_token: string }
+    | undefined;
+  if (row) cancelSubscription(db, row.public_token);
+  revalidateAll();
+}
+
+const manualSchema = z.object({
+  donorId: z.coerce.number().int().positive(),
+  amount: z.coerce.number().min(1).max(100000),
+  method: z.enum(["TRANSFER", "BIZUM", "GOOGLE_PAY", "APPLE_PAY"]),
+  purpose: z.enum(DONATION_PURPOSES),
+  date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+});
+
+/** Records a donation received outside the website (bank transfer, in person). It is completed at once. */
+export async function registerManualDonation(_prev: FormState, formData: FormData): Promise<FormState> {
+  await requireAdmin(localeOf(formData));
+  const parsed = manualSchema.safeParse(Object.fromEntries(formData));
+  if (!parsed.success) {
+    const errors: Record<string, true> = {};
+    for (const i of parsed.error.issues) errors[String(i.path[0])] = true;
+    return { errors };
+  }
+  const d = parsed.data;
+  const when = new Date(`${d.date}T12:00:00Z`);
+  if (Number.isNaN(when.getTime()) || when.getTime() > Date.now() + 24 * 3600 * 1000) return { errors: { date: true } };
+  const db = getDb();
+  if (!db.prepare("SELECT 1 FROM donor WHERE id = ? AND erased_at IS NULL").get(d.donorId)) return { errors: { donorId: true } };
+  db.transaction(() => {
+    const donation = createDonation(
+      db,
+      { donorId: d.donorId, amountCents: Math.round(d.amount * 100), method: d.method, recurrence: "NONE", purpose: d.purpose },
+      when,
+    );
+    completeDonation(db, donation.reference, "manual-entry", when);
+    try {
+      issueCertificate(db, donation.id);
+    } catch (e) {
+      if (!(e instanceof CertificateError)) throw e;
+    }
+  })();
+  revalidateAll();
+  return { ok: true };
+}

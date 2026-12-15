@@ -23,6 +23,8 @@ export interface DonorRow {
   locale: string;
   created_at: string;
   erased_at: string | null;
+  postal_code: string | null;
+  province_code: string | null;
 }
 
 export function getEntity(): EntityRow | undefined {
@@ -32,8 +34,13 @@ export function getEntity(): EntityRow | undefined {
 export function getDonationByToken(token: string): (DonationRow & { certificate_token: string | null }) | undefined {
   return getDb()
     .prepare(
-      `SELECT d.*, c.access_token AS certificate_token
-       FROM donation d LEFT JOIN certificate c ON c.donation_id = d.id
+      `SELECT d.*, (
+         SELECT c.access_token FROM certificate c
+         WHERE c.donor_id = d.donor_id
+           AND (c.donation_id = d.id OR (c.kind = 'ANNUAL' AND c.year = CAST(substr(d.donated_at,1,4) AS INTEGER)))
+         ORDER BY (c.kind = 'ANNUAL') DESC LIMIT 1
+       ) AS certificate_token
+       FROM donation d
        WHERE d.public_token = ?`,
     )
     .get(token) as (DonationRow & { certificate_token: string | null }) | undefined;

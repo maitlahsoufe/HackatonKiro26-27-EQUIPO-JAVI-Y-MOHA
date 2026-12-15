@@ -1,7 +1,7 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import { usePathname, useRouter } from "@/i18n/navigation";
+import { usePathname } from "@/i18n/navigation";
 import { LOCALES } from "@/i18n/region";
 
 const NAMES: Record<string, string> = {
@@ -15,7 +15,7 @@ const NAMES: Record<string, string> = {
 export default function LanguageSwitcher() {
   const t = useTranslations("common");
   const locale = useLocale();
-  const router = useRouter();
+  // Path without the locale prefix, e.g. "/donate" for "/es/donate".
   const pathname = usePathname();
 
   return (
@@ -26,9 +26,15 @@ export default function LanguageSwitcher() {
         value={locale}
         onChange={(e) => {
           const next = e.target.value;
+          if (next === locale) return;
           // Remember the explicit choice so it wins over the region guess.
           document.cookie = `NEXT_LOCALE=${next}; path=/; max-age=31536000; SameSite=Lax`;
-          router.replace(pathname, { locale: next });
+          // Full page load: every text, the <html lang> and the screen reader voice switch at once,
+          // and the query string (e.g. ?year= in the admin panel) and the anchor are kept.
+          const suffix = pathname === "/" ? "" : pathname;
+          // A reload is wanted here (not a client transition): the whole page must be rebuilt in the new language.
+          // eslint-disable-next-line @next/next/no-location-assign-relative-destination
+          window.location.assign(`/${next}${suffix}${window.location.search}${window.location.hash}`);
         }}
       >
         {LOCALES.map((l) => (

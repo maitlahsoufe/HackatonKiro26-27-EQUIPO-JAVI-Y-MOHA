@@ -1,5 +1,6 @@
 {
   "meta": {
+    "title": "Fair Play Kids",
     "description": "Fair Play Kids dá subvencións, axudas e adestradores voluntarios a equipos deportivos infantís con poucos recursos. Doa e desgrava."
   },
   "common": {
@@ -9,6 +10,8 @@
     "send": "Enviar",
     "back": "Volver",
     "print": "Imprimir",
+    "yes": "Si",
+    "no": "Non",
     "errorSummary": "Revisa os campos marcados.",
     "errorRate": "Demasiados intentos. Téntao de novo en uns minutos.",
     "errorServer": "Non puidemos completar a operación. Téntao de novo.",
@@ -27,7 +30,10 @@
     "menu": "Navegación principal",
     "workshops": "Obradoiros",
     "impact": "Transparencia",
-    "foundations": "Fundacións"
+    "foundations": "Fundacións",
+    "centers": "Centros",
+    "scholarships": "Bolsas",
+    "stories": "Historias"
   },
   "footer": {
     "legal": "Aviso legal",
@@ -44,7 +50,7 @@
     "lead": "En Fair Play Kids damos subvencións, axudas económicas e adestradores voluntarios a equipos de nenos e nenas con poucos recursos. Coa túa doazón, un equipo enteiro volve ao campo.",
     "ctaDonate": "Facer unha doazón",
     "ctaVolunteer": "Quero ser voluntario",
-    "statsTitle": "O noso impacto (datos de demostración)",
+    "statsTitle": "O noso impacto",
     "stats": [
       {
         "value": "128",
@@ -134,7 +140,7 @@
         "role": "Doante"
       }
     ],
-    "storiesNote": "Testemuños ficticios de demostración.",
+    "storiesMore": "Ler máis historias",
     "stepsTitle": "Doar é doado",
     "steps": [
       {
@@ -223,10 +229,30 @@
       },
       {
         "title": "Fundacións",
-        "text": "As entidades ás que apoiamos.",
+        "text": "As entidades ás que apoiamos e como contactar con elas.",
         "cta": "Ver contactos"
+      },
+      {
+        "title": "Centros de alto rendemento",
+        "text": "Seis centros en seis continentes cos nomes de grandes deportistas.",
+        "cta": "Ver os centros"
+      },
+      {
+        "title": "Bolsas",
+        "text": "Aloxamento, material deportivo ou axuda económica para que nada os deteña.",
+        "cta": "Solicitar unha bolsa"
+      },
+      {
+        "title": "Historias",
+        "text": "Nenos e nenas que comezaron nun equipo de barrio e hoxe compiten ao máximo nivel.",
+        "cta": "Ler historias"
       }
     ]
+  },
+  "photos": {
+    "kidFootball": "Neno cunha prótese na perna conducindo un balón negro nun campo de céspede artificial",
+    "streetFootball": "Nenos e nenas xogando ao fútbol nunha cancha de terra rodeada de valados, con persoas mirando desde detrás",
+    "coach": "Adestrador de costas con camiseta azul de COACH observando un grupo de nenos con equipacións vermellas e azuis nun campo de fútbol"
   },
   "projects": {
     "title": "Proxectos e axudas",
@@ -272,7 +298,26 @@
     "sections": {
       "you": "Os teus datos",
       "amount": "Importe",
-      "method": "Forma de pagamento"
+      "method": "Forma de pagamento",
+      "donation": "A túa doazón",
+      "contact": "Contacto",
+      "fiscal": "Quero certificado fiscal e desgravación (modelo 182)",
+      "fiscalBadge": "Datos obrigatorios"
+    },
+    "fiscal": {
+      "law": "Para poder emitir o teu certificado e declarar a túa doazón á Facenda, a Lei 49/2002 (artigo 24) e o modelo 182 esixen o NIF da persoa que doa. Sen ese dato non podemos rexistrar a doazón.",
+      "person": "Persoas físicas: DNI ou NIE, coa súa letra.",
+      "company": "Empresas e entidades: CIF.",
+      "foreign": "Se resides fóra de España e non tes NIF nin NIE, solicita un NIE na AEAT ou na Policía Nacional antes de doar se queres deducila."
+    },
+    "subscription": {
+      "title": "A túa subscrición",
+      "ACTIVE": "Activa",
+      "CANCELLED": "Cancelada",
+      "next": "Próximo cargo: {date}.",
+      "cancelledOn": "Cancelada o {date}. Os cargos anteriores seguen sendo deducibles.",
+      "cancel": "Cancelar a subscrición",
+      "cancelHelp": "Podes cancelar cando queiras. Non se fará ningún cargo máis."
     },
     "fields": {
       "kind": "Tipo de doador",
@@ -289,7 +334,28 @@
       "recurrence": "Frecuencia",
       "once": "Unha soa vez",
       "monthly": "Cada mes",
-      "yearly": "Cada ano"
+      "quarterly": "Trimestral",
+      "yearly": "Cada ano",
+      "mode": "Tipo de doazón",
+      "modeOnce": "Doazón única",
+      "modeOnceHelp": "Un só cargo agora.",
+      "modeTemporary": "Doazón temporal",
+      "modeTemporaryHelp": "Un cargo automático periódico. Cancelas cando queiras.",
+      "frequency": "Frecuencia do cargo",
+      "frequencyHelp": "O primeiro cargo é hoxe e os seguintes fanse coa frecuencia escollida.",
+      "quickAmount": "Escolle un importe",
+      "postalCode": "Código postal",
+      "givenName": "Nome",
+      "surname1": "Primeiro apelido",
+      "surname2": "Segundo apelido",
+      "taxIdPerson": "DNI ou NIE",
+      "taxIdPersonHelp": "Por exemplo 12345678Z. Aparece no certificado e no modelo 182.",
+      "taxIdCompany": "CIF",
+      "taxIdCompanyHelp": "Por exemplo B12345674. Aparece no certificado e no modelo 182.",
+      "province": "Provincia",
+      "provincePlaceholder": "Escolle unha provincia",
+      "provinceHelp": "Provincia do teu domicilio fiscal. A Facenda pídea no modelo 182.",
+      "purpose": "A que queres destinar a túa doazón?"
     },
     "methods": {
       "TRANSFER": "Transferencia bancaria",
@@ -303,7 +369,9 @@
       "email": "Introduce un correo válido.",
       "required": "Este campo é obrigatorio.",
       "amount": "Introduce un importe entre 1 e 100.000 euros.",
-      "consent": "Debes aceptar a política de privacidade."
+      "consent": "Debes aceptar a política de privacidade.",
+      "province": "Escolle unha provincia.",
+      "postalCode": "Introduce un código postal de 5 cifras que corresponda á provincia."
     },
     "pay": {
       "title": "Pagamento da doazón",
@@ -329,8 +397,42 @@
       "beneficiary": "Beneficiario",
       "concept": "Concepto",
       "certificate": "Ver o certificado de doazón",
+      "certificatePdf": "Descargar certificado en PDF",
       "certificateLater": "O certificado estará dispoñible cando se confirme o pagamento. Garda esta páxina.",
-      "retry": "Tentar de novo"
+      "retry": "Tentar de novo",
+      "purpose": "Destino"
+    },
+    "purposes": {
+      "GENERAL": "Onde máis se necesite",
+      "PROSTHETICS": "Próteses deportivas e material adaptado",
+      "WORKSHOPS": "Obradoiros inclusivos",
+      "EQUIPMENT": "Material deportivo",
+      "TRAVEL": "Desprazamentos",
+      "FEES": "Cotas e seguros"
+    },
+    "model182": {
+      "title": "Modelo 182 da túa doazón",
+      "intro": "Cos datos que nos deches preparamos o teu rexistro do modelo 182 (declaración informativa de donativos) do exercicio {year}.",
+      "year": "Exercicio",
+      "taxId": "NIF",
+      "name": "Apelidos e nome",
+      "province": "Provincia",
+      "key": "Clave",
+      "percentage": "% dedución",
+      "amount": "Importe do ano",
+      "nature": "Natureza",
+      "recurrence": "Recorrencia",
+      "natures": {
+        "F": "Persoa física",
+        "J": "Persoa xurídica"
+      },
+      "recurrences": {
+        "1": "Doante recorrente",
+        "2": "Non recorrente"
+      },
+      "download": "Descargar modelo 182 (.txt)",
+      "note": "Ficheiro orientativo co formato da AEAT (rexistros de 250 caracteres). A entidade presenta o modelo 182 en xaneiro do ano seguinte e debe revisalo co programa de axuda da AEAT. Datos de demostración.",
+      "incomplete": "Faltan algúns datos (apelidos ou provincia) dunha doazón anterior. Escríbenos para completalos."
     }
   },
   "volunteer": {
@@ -343,9 +445,37 @@
       "sport": "Deporte que podes adestrar",
       "city": "Localidade",
       "availability": "Dispoñibilidade (días e horas)",
-      "experience": "Experiencia (opcional)"
+      "experience": "Experiencia (opcional)",
+      "taxId": "DNI ou NIE",
+      "taxIdHelp": "Úsámolo para comprobar a túa identidade e a túa titulación.",
+      "birthDate": "Data de nacemento",
+      "birthDateHelp": "Só poden ser voluntarias as persoas maiores de idade.",
+      "qualification": "Tipo de titulación",
+      "qualificationDetail": "Nome da túa titulación",
+      "qualificationDetailHelp": "Por exemplo: Técnico deportivo de baloncesto, nivel 1.",
+      "confirmAdult": "Declaro que son maior de 18 anos.",
+      "confirmDegree": "Declaro que teño a titulación indicada e que achegarei o documento que a acredite.",
+      "confirmClearance": "Comprometome a achegar o certificado negativo do Rexistro Central de Delincuentes Sexuais.",
+      "documents": "Fotos ou PDF das túas certificacións",
+      "documentsHelp": "Opcional, ata 3 arquivos de 5 MB. Formatos JPG, PNG ou PDF. Serven para demostrar que es apto ou apta.",
+      "documentsError": "Revisa os arquivos: máximo 3, de 5 MB cada un e en formato JPG, PNG ou PDF."
     },
-    "success": "Grazas. Recibimos a túa solicitude e poñerémonos en contacto contigo."
+    "success": "Grazas. Recibimos a túa solicitude e poñerémonos en contacto contigo.",
+    "requirementsTitle": "Requisitos",
+    "requirements": [
+      "Ter 18 anos cumpridos.",
+      "Contar cunha titulación relacionada co deporte, a educación ou a saúde.",
+      "Achegar o certificado negativo do Rexistro Central de Delincuentes Sexuais antes de comezar, como esixe a lei para traballar con menores.",
+      "Comprometerte polo menos unha tempada. Dámosche formación básica de primeiros auxilios."
+    ],
+    "qualifications": {
+      "COACH": "Técnico/a deportivo (título oficial)",
+      "PHYSICAL_EDUCATION": "Ciencias da Actividade Física e do Deporte ou Maxisterio en Educación Física",
+      "PHYSIO": "Fisioterapia",
+      "PSYCHOLOGY": "Psicoloxía",
+      "EDUCATION": "Educación social, Maxisterio ou outro título educativo",
+      "OTHER": "Outra titulación relacionada"
+    }
   },
   "contact": {
     "title": "Contacto",
@@ -382,6 +512,13 @@
   "certificate": {
     "title": "Certificado de doazón",
     "annualTitle": "Certificado anual de doazóns",
+    "downloadPdf": "Descargar PDF",
+    "historyTitle": "Histórico de doazóns",
+    "reference": "Referencia",
+    "type": "Tipo",
+    "typeOnce": "Única",
+    "typeTemporary": "Temporal",
+    "accumulated": "Importe total acumulado",
     "number": "Número",
     "issuedOn": "Emitido o",
     "entity": "Entidade beneficiaria",
@@ -392,10 +529,13 @@
     "date": "Data da doazón",
     "amount": "Importe",
     "method": "Forma de pagamento",
+    "text1": "A entidade certificante está incluída entre as entidades beneficiarias do mecenado reguladas no título III da Lei 49/2002, do 23 de decembro, de réxime fiscal das entidades sen fins lucrativos e dos incentivos fiscais ao mecenado.",
+    "text2": "A doazón é de carácter irrevogable, de acordo co artigo 24 da Lei 49/2002.",
     "annualIntro": "{entity}, con NIF {entityTaxId}, certifica que recibiu da persoa doante as seguintes doazóns durante o exercicio {year}:",
     "total": "Total do exercicio",
     "verifyWith": "Código de verificación",
-    "verifyAt": "Podes comprobar a autenticidade en"
+    "verifyAt": "Podes comprobar a autenticidade en",
+    "demo": "Documento de demostración con datos ficticios. Sen validez fiscal."
   },
   "verify": {
     "title": "Verificar certificado",
@@ -403,7 +543,426 @@
     "code": "Código de verificación",
     "check": "Comprobar",
     "valid": "Certificado válido.",
-    "invalid": "Non existe ningún certificado con ese código."
+    "invalid": "Non existe ningún certificado con ese código.",
+    "data": "Número {number}, emitido o {date}. NIF do doante: {taxId}. Importe: {amount}."
+  },
+  "admin": {
+    "title": "Panel de administración",
+    "login": "Acceso ao panel",
+    "email": "Correo electrónico",
+    "password": "Contrasinal",
+    "enter": "Entrar",
+    "logout": "Pechar sesión",
+    "badCredentials": "Correo ou contrasinal incorrectos.",
+    "entity": "Ficha da entidade",
+    "entityIncomplete": "Completa a ficha da entidade para poder emitir certificados.",
+    "name": "Denominación",
+    "taxId": "NIF",
+    "address": "Domicilio",
+    "iban": "IBAN",
+    "bizum": "Teléfono Bizum",
+    "contactEmail": "Correo de contacto",
+    "law49": "Entidade acollida ao réxime fiscal da Lei 49/2002",
+    "save": "Gardar",
+    "saved": "Gardado.",
+    "donations": "Doazóns",
+    "donors": "Doantes",
+    "volunteers": "Voluntarios",
+    "messages": "Mensaxes de contacto",
+    "teamRequests": "Solicitudes de equipos",
+    "dataRequests": "Solicitudes de dereitos",
+    "date": "Data",
+    "donor": "Doante",
+    "amount": "Importe",
+    "method": "Forma de pagamento",
+    "status": "Estado",
+    "actions": "Accións",
+    "confirm": "Confirmar cobro",
+    "issue": "Emitir certificado",
+    "viewCertificate": "Ver certificado",
+    "annual": "Certificado anual",
+    "year": "Exercicio",
+    "name2": "Nome",
+    "email2": "Correo",
+    "sport": "Deporte",
+    "city": "Localidade",
+    "empty": "Non hai rexistros.",
+    "exportM182": "Descargar modelo 182 (.txt)",
+    "exportCsv": "Descargar CSV para Excel",
+    "filter": "Filtrar",
+    "groupedNote": "{count} doantes con doazóns completadas neste exercicio, {total} en total. Cada NIF aparece unha soa vez con todas as súas cotas sumadas.",
+    "postalCode": "C. postal",
+    "donationKinds": "Doazóns",
+    "onceShort": "únicas",
+    "temporaryShort": "temporais",
+    "fiscalRecurrence": "Recorrente",
+    "yes": "Si",
+    "no": "Non",
+    "documents": "Certificacións",
+    "scholarships": "Solicitudes de bolsa",
+    "childName": "Menor",
+    "scholarshipKind": "Tipo de bolsa",
+    "dataNote": "Os datos persoais móstranse parcialmente ocultos.",
+    "model182Title": "Modelo 182",
+    "model182Text": "Descarga o ficheiro do exercicio con todos os doantes (rexistros de 250 caracteres, formato AEAT). Revísao co programa de axuda da AEAT antes de presentalo.",
+    "model182Hint": "A persoa de contacto e o seu teléfono inclúense no modelo 182.",
+    "contactPerson": "Persoa de contacto (apelidos e nome)",
+    "contactPhone": "Teléfono de contacto",
+    "ref": "Ref.",
+    "subject": "Asunto",
+    "team": "Equipo",
+    "type": "Tipo"
+  },
+  "legal": {
+    "draftNotice": "Texto orientativo xerado como borrador. Debe revisalo un profesional xurídico antes de usarse en produción.",
+    "updated": "Versión do documento",
+    "notice": {
+      "title": "Aviso legal",
+      "sections": [
+        {
+          "h": "Titular do sitio",
+          "p": "Este sitio web pertence a Fair Play Kids (entidade ficticia de demostración), con NIF G12345674 e domicilio en Calle Demo 1, 28000 Madrid. Contacto: info@fairplaykids.example."
+        },
+        {
+          "h": "Obxecto",
+          "p": "Informar sobre a actividade da entidade, recibir doazóns, xestionar solicitudes de voluntariado e de axuda de equipos deportivos."
+        },
+        {
+          "h": "Propiedade intelectual",
+          "p": "Os contidos do sitio son da entidade ou úsanse con licenza. Non se permite a súa reprodución sen autorización, salvo para uso persoal."
+        },
+        {
+          "h": "Responsabilidade",
+          "p": "A entidade procura que a información sexa correcta e actual, pero non garante a ausencia de erros nin a dispoñibilidade continua do servizo."
+        },
+        {
+          "h": "Lexislación aplicable",
+          "p": "Esta web réxese pola lei española, en especial a Lei 34/2002 (LSSI-CE). Para calquera conflito serán competentes os xulgados do domicilio da entidade, salvo que a lei estableza outro foro."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Política de privacidade",
+      "sections": [
+        {
+          "h": "Responsable do tratamento",
+          "p": "Fair Play Kids, NIF G12345674, Calle Demo 1, 28000 Madrid. Contacto: privacidad@fairplaykids.example."
+        },
+        {
+          "h": "Que datos tratamos e para que",
+          "p": "Doazóns: nome ou razón social, NIF, domicilio fiscal, correo, importe, forma de pagamento e data. Úsámolos para rexistrar a doazón e emitir o certificado fiscal. Voluntariado: nome, correo, teléfono, deporte, localidade, dispoñibilidade e experiencia, para xestionar a túa candidatura. Contacto e solicitudes de equipos: os datos que nos envías, para respondérmosche."
+        },
+        {
+          "h": "Base xurídica",
+          "p": "O teu consentimento (art. 6.1.a RXPD) para voluntariado, contacto e solicitudes. A execución da doazón e o cumprimento de obrigas legais fiscais (art. 6.1.b e 6.1.c RXPD, Lei 49/2002 e normativa do modelo 182) para as doazóns."
+        },
+        {
+          "h": "Conservación",
+          "p": "Os datos das doazóns consérvanse durante o prazo esixido pola normativa fiscal e mercantil. O resto, mentres sexa necesario para atender a túa solicitude e, despois, bloqueados durante os prazos de prescrición."
+        },
+        {
+          "h": "Destinatarios",
+          "p": "Non cedemos datos a terceiros, salvo á Administración tributaria cando a lei o esixa. Os provedores de pagamento actúan como encargados ou responsables independentes dos datos do pagamento. Non tratamos datos de tarxeta nos nosos servidores. Se marcas a caixa opcional, compartiremos o teu nome e correo coas fundacións colaboradoras da páxina de fundacións, só para que che informen das súas actividades. Podes retirar ese consentimento cando queiras."
+        },
+        {
+          "h": "Os teus dereitos",
+          "p": "Podes exercer os dereitos de acceso, rectificación, supresión, oposición, limitación e portabilidade desde a páxina de dereitos ou escribindo ao contacto indicado. Se non estás conforme, podes reclamar ante a Axencia Española de Protección de Datos (aepd.es)."
+        },
+        {
+          "h": "Menores",
+          "p": "Os formularios están dirixidos a persoas maiores de 14 anos."
+        },
+        {
+          "h": "Seguridade",
+          "p": "Aplicamos medidas técnicas e organizativas razoables: conexión cifrada, acceso restrinxido e contrasinais almacenados con hash."
+        },
+        {
+          "h": "Modelo 182 e obrigas fiscais",
+          "p": "Cos datos da túa doazón (NIF, apelidos e nome, provincia, importe e data) preparamos o teu rexistro do modelo 182, que a entidade presenta á Axencia Tributaria. Base xurídica: obriga legal (Lei 49/2002 e normativa do modelo 182). Podes descargar o teu rexistro desde a páxina de estado da túa doazón."
+        },
+        {
+          "h": "Voluntariado e obradoiros",
+          "p": "Para ser voluntario pedimos DNI ou NIE, data de nacemento (só persoas maiores de 18 anos) e a túa titulación, e pediremos o certificado negativo do Rexistro Central de Delincuentes Sexuais. Úsámolos só para valorar a túa candidatura. Os obradoiros inscríbeos unha persoa adulta responsable e só pedimos a idade do neno ou da nena."
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Política de cookies",
+      "sections": [
+        {
+          "h": "Que son",
+          "p": "As cookies son pequenos arquivos que se gardan no teu dispositivo cando visitas unha web."
+        },
+        {
+          "h": "Cookies que usamos",
+          "p": "NEXT_LOCALE (técnica, 1 ano): lembra o teu idioma. cookie_consent (técnica, 6 meses): garda a túa elección sobre cookies. admin_session (técnica, só persoal autorizado, 8 horas): mantén a sesión do panel. Ademais, as túas preferencias de accesibilidade gárdanse no almacenamento local do navegador (clave fpk-a11y) e non se envían ao servidor."
+        },
+        {
+          "h": "Cookies de análise e publicidade",
+          "p": "Esta web non usa cookies de análise nin de publicidade. Se as incorporase, só se activarían tras o teu consentimento."
+        },
+        {
+          "h": "Como cambiar a túa elección",
+          "p": "Podes cambiar a túa elección en calquera momento desde a ligazón «Configurar cookies» do pé de páxina, ou borrar as cookies no teu navegador."
+        }
+      ]
+    }
+  },
+  "charts": {
+    "title": "Panel de impacto",
+    "kpiLabel": "Cifras clave",
+    "kpiFunds": "recadados entre {from} e {to}",
+    "kpiPeople": "nenos e nenas axudados",
+    "kpiCountries": "países",
+    "kpiContinents": "continentes",
+    "tabs": {
+      "funds": "Diñeiro recadado",
+      "people": "Persoas axudadas",
+      "countries": "Países"
+    },
+    "continents": {
+      "EU": "Europa",
+      "AF": "África",
+      "AS": "Asia",
+      "OC": "Oceanía",
+      "NA": "América do Norte",
+      "SA": "América do Sur"
+    },
+    "fundsTitle": "Diñeiro recadado por ano",
+    "filterContinent": "Continente",
+    "allContinents": "Todos os continentes",
+    "vsPrevious": "respecto ao ano anterior",
+    "ofPeriod": "do total do período",
+    "showTable": "Ver os datos nunha táboa",
+    "year": "Ano",
+    "funds": "Recadado",
+    "total": "Total",
+    "peopleTitle": "Nenos e nenas axudados por continente",
+    "peopleDetail": "{people} persoas ({share} do total) en {countries} países. Recadado desde 2022: {funds}.",
+    "countriesTitle": "Ranking de países",
+    "metric": "Ordenar por",
+    "metric_people": "Persoas axudadas",
+    "metric_funds": "Recadado en {year}",
+    "countriesNote": "Recadación do exercicio {year}. As persoas axudadas son o total acumulado desde o primeiro programa."
+  },
+  "centers": {
+    "title": "Centros de alto rendemento",
+    "lead": "Seis centros en seis continentes onde nenos e nenas adestran con técnicos titulados, material adaptado e apoio psicolóxico. Cada centro leva o nome dunha deportista que converteu unha dificultade nunha carreira extraordinaria.",
+    "sports": "Deportes que se practican",
+    "contact": "Contacto",
+    "address": "Enderezo",
+    "phone": "Teléfono",
+    "email": "Correo",
+    "inHonour": "En homenaxe a",
+    "scholarshipCta": "Solicitar unha bolsa neste centro",
+    "items": [
+      {
+        "id": "perales",
+        "continent": "Europa",
+        "name": "Centro de Alto Rendemento Teresa Perales",
+        "city": "Zaragoza, España",
+        "woman": "Teresa Perales",
+        "story": "Nadadora paralímpica española. Perdeu a mobilidade das pernas aos 19 anos e converteu a natación nunha carreira que a sitúa entre as deportistas con máis medallas da historia dos Xogos Paralímpicos.",
+        "address": "Avenida de la Ciudad Deportiva, 12, 50018 Zaragoza",
+        "phone": "+34 976 55 01 20",
+        "email": "zaragoza@fairplaykids.org",
+        "sports": [
+          "Natación adaptada",
+          "Baloncesto en cadeira de rodas",
+          "Atletismo",
+          "Fútbol inclusivo",
+          "Boccia"
+        ]
+      },
+      {
+        "id": "elmoutawakel",
+        "continent": "África",
+        "name": "Centro de Alto Rendemento Nawal El Moutawakel",
+        "city": "Casablanca, Marrocos",
+        "woman": "Nawal El Moutawakel",
+        "story": "Atleta marroquina. Nos Xogos de Los Ángeles 1984 gañou os 400 metros obstáculos e foi a primeira muller dun país musulmán e a primeira marroquina campioa olímpica. Abriu o camiño a miles de nenas.",
+        "address": "Boulevard Al Massira, 45, Casablanca",
+        "phone": "+212 522 55 01 36",
+        "email": "casablanca@fairplaykids.org",
+        "sports": [
+          "Atletismo",
+          "Fútbol",
+          "Baloncesto",
+          "Judo",
+          "Voleibol"
+        ]
+      },
+      {
+        "id": "kom",
+        "continent": "Asia",
+        "name": "Centro de Alto Rendemento Mary Kom",
+        "city": "Imphal, India",
+        "woman": "Mary Kom",
+        "story": "Boxeadora india dunha familia de agricultores de Manipur. Foi seis veces campioa do mundo e gañou o bronce olímpico en Londres 2012, cando xa era nai.",
+        "address": "Khuman Lampak Sports Complex Road, Imphal, Manipur 795001",
+        "phone": "+91 385 255 0142",
+        "email": "imphal@fairplaykids.org",
+        "sports": [
+          "Boxeo",
+          "Halterofilia",
+          "Atletismo",
+          "Bádminton",
+          "Fútbol"
+        ]
+      },
+      {
+        "id": "freeman",
+        "continent": "Oceanía",
+        "name": "Centro de Alto Rendemento Cathy Freeman",
+        "city": "Brisbane, Australia",
+        "woman": "Cathy Freeman",
+        "story": "Velocista aborixe australiana. Gañou os 400 metros nos Xogos de Sidney 2000 ante o seu país e converteuse en símbolo de reconciliación e de orgullo para as comunidades indíxenas.",
+        "address": "42 Athletic Parade, Brisbane QLD 4000",
+        "phone": "+61 7 5550 0173",
+        "email": "brisbane@fairplaykids.org",
+        "sports": [
+          "Atletismo",
+          "Natación",
+          "Rugby adaptado",
+          "Baloncesto",
+          "Ximnasia"
+        ]
+      },
+      {
+        "id": "rudolph",
+        "continent": "América do Norte",
+        "name": "Centro de Alto Rendemento Wilma Rudolph",
+        "city": "Nashville, Estados Unidos",
+        "woman": "Wilma Rudolph",
+        "story": "Velocista estadounidense. De nena superou a polio e tivo que levar un aparello ortopédico na perna. En Roma 1960 gañou tres ouros olímpicos e foi a muller máis rápida do mundo.",
+        "address": "1200 Rudolph Way, Nashville, TN 37208",
+        "phone": "+1 615 555 0148",
+        "email": "nashville@fairplaykids.org",
+        "sports": [
+          "Atletismo",
+          "Baloncesto",
+          "Baloncesto en cadeira de rodas",
+          "Natación",
+          "Fútbol"
+        ]
+      },
+      {
+        "id": "marta",
+        "continent": "América do Sur",
+        "name": "Centro de Alto Rendemento Marta Vieira da Silva",
+        "city": "Maceió, Brasil",
+        "woman": "Marta Vieira da Silva",
+        "story": "Futbolista brasileira nada nunha familia humilde de Alagoas. Comezou xogando con rapaces na rúa e foi elixida seis veces mellor xogadora do mundo pola FIFA.",
+        "address": "Avenida da Paz, 880, Maceió, Alagoas",
+        "phone": "+55 82 5550 0194",
+        "email": "maceio@fairplaykids.org",
+        "sports": [
+          "Fútbol",
+          "Futsal",
+          "Voleibol",
+          "Capoeira",
+          "Atletismo",
+          "Natación"
+        ]
+      }
+    ]
+  },
+  "stories": {
+    "title": "Historias que comezaron nun equipo de barrio",
+    "lead": "Estes nenos e nenas comezaron cunha bolsa, un balón e alguén que creu neles. Hoxe compiten ao máximo nivel.",
+    "from": "Bolsa desde",
+    "now": "Hoxe",
+    "cta": "Axúdanos a escribir a seguinte historia",
+    "items": [
+      {
+        "name": "Karim",
+        "age": 26,
+        "now": "Base profesional na NBA",
+        "from": "2012",
+        "text": "Con 11 anos non tiña zapatillas para adestrar. A bolsa de material deulle as primeiras e un adestrador voluntario ensinoulle a xogar de base. Aos 19 entrou na universidade cunha bolsa deportiva."
+      },
+      {
+        "name": "Daniela",
+        "age": 23,
+        "now": "Porteira na Ligue 1 feminina",
+        "from": "2015",
+        "text": "Chegou ao centro de Casablanca cunha prótese de perna que lle quedara pequena. Coa axuda económica puido cambiala cada ano e non deixou de medrar como porteira."
+      },
+      {
+        "name": "Mateo",
+        "age": 28,
+        "now": "Boxeador profesional, campión nacional",
+        "from": "2010",
+        "text": "Loitaba na rúa ata que un voluntario lle propuxo probar o boxeo con regras. O deporte deulle disciplina e a bolsa de aloxamento permitiulle estudar e adestrar á vez."
+      },
+      {
+        "name": "Amara",
+        "age": 25,
+        "now": "Medallista olímpica de natación",
+        "from": "2013",
+        "text": "Aprendeu a nadar aos 12 anos nunha piscina que o programa de obradoiros abriu no seu barrio. Dez anos despois subiu ao podio olímpico."
+      },
+      {
+        "name": "Youssef",
+        "age": 22,
+        "now": "Centrocampista na Ligue 1",
+        "from": "2016",
+        "text": "Xogaba descalzo nun campo de terra. Un olleador viuno nun torneo da fundación e hoxe sostén economicamente a toda a súa familia."
+      },
+      {
+        "name": "Lucía",
+        "age": 24,
+        "now": "Medallista olímpica de judo",
+        "from": "2014",
+        "text": "Xorda de nacemento, atopou no judo un deporte no que o tatami o di todo. A fundación pagou as cotas do seu club e as intérpretes de signos nas competicións."
+      }
+    ]
+  },
+  "scholarships": {
+    "title": "Bolsas Fair Play Kids",
+    "lead": "Para que nada detña un neno ou unha nena con ganas de chegar lonxe. Hai tres tipos de bolsa e podes pedir a que máis che axude.",
+    "typesTitle": "Tipos de bolsa",
+    "types": {
+      "LODGING": {
+        "name": "Aloxamento nun centro de alto rendemento",
+        "text": "Habitación, comidas, apoio escolar e adestramento diario nun dos nosos seis centros."
+      },
+      "MATERIAL": {
+        "name": "Material deportivo doado",
+        "text": "Zapatillas, equipación, balóns e material adaptado, incluídas cadeiras deportivas e próteses."
+      },
+      "FINANCIAL": {
+        "name": "Axuda económica",
+        "text": "Cotas de club, seguros, viaxes a competicións e fisioterapia."
+      }
+    },
+    "requirementsTitle": "Como se concede",
+    "requirements": [
+      "A solicitude faina sempre unha persoa adulta que sexa o pai, a nai ou o titor legal.",
+      "Debe autorizar de forma expresa que tratemos os datos do menor.",
+      "Cóntanos por que debería ser seleccionado: a súa historia, o seu esforzo e que soña conseguir.",
+      "Un comité revisa as solicitudes e responderémosche por correo."
+    ],
+    "formTitle": "Solicitar unha bolsa",
+    "fields": {
+      "childName": "Nome do neno ou da nena",
+      "childBirthDate": "Data de nacemento",
+      "childBirthDateHelp": "Entre 5 e 17 anos.",
+      "sport": "Deporte que practica",
+      "center": "Centro de alto rendemento (opcional)",
+      "centerNone": "Sen preferencia",
+      "kind": "Tipo de bolsa que solicitas",
+      "motivation": "Por que debería ser seleccionado?",
+      "motivationHelp": "Mínimo 50 caracteres. Cóntanos a súa historia e o seu soño.",
+      "guardianName": "Nome e apelidos do pai, nai ou titor legal",
+      "guardianTaxId": "DNI ou NIE do titor legal",
+      "guardianTaxIdHelp": "Úsámolo para comprobar que es quen autoriza.",
+      "guardianEmail": "Correo electrónico do titor legal",
+      "guardianPhone": "Teléfono (opcional)",
+      "guardianAuthorization": "Son o pai, a nai ou o titor legal do menor e autorizo esta solicitude e o tratamento dos seus datos para valorala."
+    },
+    "submit": "Enviar solicitude",
+    "success": "Recibimos a solicitude. Un comité revisaraa e escribirémosche ao correo indicado."
   },
   "a11y": {
     "button": "Accesibilidade",
@@ -419,7 +978,7 @@
         "help": "Menos distraccións: quita decoración e deixa o contido nunha columna."
       },
       "easy": {
-        "name": "Lectura fácil (síndrome de Down)",
+        "name": "Lectura fácil",
         "help": "Letra grande, frases curtas e botóns grandes."
       },
       "contrast": {
@@ -435,5 +994,165 @@
     "stopReading": "Parar a lectura",
     "reset": "Restablecer",
     "close": "Pechar"
+  },
+  "workshops": {
+    "title": "Obradoiros inclusivos",
+    "lead": "Actividades deportivas pensadas para que cada neno e cada nena participe á súa maneira. Todas teñen monitores formados e material adaptado.",
+    "audience": "Para",
+    "when": "Cando",
+    "where": "Onde",
+    "seats": "Prazas",
+    "signupTitle": "Apúntate a un obradoiro",
+    "signupLead": "A inscrición faina unha persoa adulta responsable. Só pedimos a idade do neno ou da nena.",
+    "fields": {
+      "workshop": "Obradoiro",
+      "guardianName": "Nome da persoa adulta responsable",
+      "email": "Correo electrónico",
+      "phone": "Teléfono (opcional)",
+      "childAge": "Idade do neno ou da nena",
+      "childAgeHelp": "Entre 3 e 18 anos."
+    },
+    "success": "Recibimos a inscrición. Escribirémosche para confirmar a praza.",
+    "items": [
+      {
+        "id": "wheelchair-basket",
+        "title": "Baloncesto en cadeira de rodas",
+        "text": "Primeiro contacto co baloncesto adaptado. Poñemos as cadeiras deportivas.",
+        "audience": "8 a 14 anos, con ou sen discapacidade física",
+        "when": "Sábados, 10:00 a 12:00",
+        "where": "Polideportivo Demo, Madrid",
+        "seats": "12 prazas"
+      },
+      {
+        "id": "inclusive-football",
+        "title": "Fútbol inclusivo",
+        "text": "Equipos mixtos nos que todos xogan, con regras adaptadas e adestradores formados.",
+        "audience": "7 a 12 anos",
+        "when": "Domingos, 11:00 a 13:00",
+        "where": "Campo Municipal Demo, Valencia",
+        "seats": "20 prazas"
+      },
+      {
+        "id": "calm-sports",
+        "title": "Deporte con calma (TDAH)",
+        "text": "Sesións con rutinas visuais, pausas activas e poucos estímulos para axudar á atención e á autorregulación.",
+        "audience": "6 a 12 anos, con ou sen TDAH",
+        "when": "Martes e xoves, 17:30 a 18:30",
+        "where": "Ximnasio Demo, Barcelona",
+        "seats": "10 prazas"
+      },
+      {
+        "id": "easy-athletics",
+        "title": "Atletismo en lectura fácil (síndrome de Down)",
+        "text": "Circuítos con pictogramas e explicacións paso a paso, cada neno ao seu ritmo.",
+        "audience": "8 a 16 anos, con ou sen síndrome de Down",
+        "when": "Mércores, 17:00 a 18:30",
+        "where": "Pista Demo, Sevilla",
+        "seats": "12 prazas"
+      },
+      {
+        "id": "prosthetics-run",
+        "title": "Correr con próteses",
+        "text": "Obradoiro con técnicos ortopédicos: proba de coitelas de carreira e técnica de carreira.",
+        "audience": "10 a 18 anos, con prótese ou sen ela",
+        "when": "Un sábado ao mes, 10:00 a 13:00",
+        "where": "Pista Demo, Bilbao",
+        "seats": "8 prazas"
+      },
+      {
+        "id": "epilepsy-safe",
+        "title": "Deporte seguro con epilepsia",
+        "text": "Actividades sen luces estroboscópicas e con persoal formado en primeiros auxilios.",
+        "audience": "7 a 14 anos, con ou sen epilepsia",
+        "when": "Venres, 17:00 a 18:30",
+        "where": "Pavillón Demo, A Coruña",
+        "seats": "10 prazas"
+      }
+    ]
+  },
+  "foundations": {
+    "title": "Fundacións ás que apoiamos",
+    "lead": "Traballamos con entidades que acompañan a nenos e nenas con discapacidade. Podes contactar con elas directamente.",
+    "demo": "Entidades e contactos ficticios de demostración",
+    "shareNote": "Só compartimos os teus datos con estas fundacións se o aceptas coa caixa opcional dos formularios.",
+    "privacyLink": "Política de privacidade",
+    "items": [
+      {
+        "name": "Fundación Paso a Paso",
+        "focus": "Próteses e ortopedia deportiva",
+        "text": "Adapta próteses de carreira e cadeiras de deporte para menores.",
+        "city": "Madrid",
+        "email": "contacto@pasoapaso.example",
+        "phone": "+34 900 000 101",
+        "web": "www.pasoapaso.example"
+      },
+      {
+        "name": "Asociación Sin Límites 21",
+        "focus": "Síndrome de Down",
+        "text": "Programas de deporte con lectura fácil e apoio ás familias.",
+        "city": "Valencia",
+        "email": "hola@sinlimites21.example",
+        "phone": "+34 900 000 102",
+        "web": "www.sinlimites21.example"
+      },
+      {
+        "name": "Fundación Foco TDAH",
+        "focus": "TDAH",
+        "text": "Orientación a familias e formación a adestradores sobre atención e autorregulación.",
+        "city": "Barcelona",
+        "email": "info@focotdah.example",
+        "phone": "+34 900 000 103",
+        "web": "www.focotdah.example"
+      },
+      {
+        "name": "Fundación Luz Segura",
+        "focus": "Epilepsia",
+        "text": "Formación en primeiros auxilios e protocolos de deporte seguro.",
+        "city": "Sevilla",
+        "email": "contacto@luzsegura.example",
+        "phone": "+34 900 000 104",
+        "web": "www.luzsegura.example"
+      },
+      {
+        "name": "Asociación Ruedas Libres",
+        "focus": "Deporte en cadeira de rodas",
+        "text": "Clubs de baloncesto e atletismo adaptados para a infancia.",
+        "city": "Bilbao",
+        "email": "club@ruedaslibres.example",
+        "phone": "+34 900 000 105",
+        "web": "www.ruedaslibres.example"
+      },
+      {
+        "name": "Fundación Mirada Inclusiva",
+        "focus": "Autismo e inclusión",
+        "text": "Actividades deportivas con apoios visuais e espazos tranquilos.",
+        "city": "A Coruña",
+        "email": "info@miradainclusiva.example",
+        "phone": "+34 900 000 106",
+        "web": "www.miradainclusiva.example"
+      }
+    ]
+  },
+  "impact": {
+    "title": "Transparencia: de onde vén e a onde vai",
+    "lead": "Cifras do exercicio {year}: canto recibimos, en que o usamos e en que comunidades.",
+    "globalTitle": "O noso impacto no mundo",
+    "spainTitle": "Detalle en España, exercicio {year}",
+    "kpiRaised": "recadados",
+    "kpiTeams": "equipos apoiados",
+    "kpiRegions": "territorios",
+    "kpiDirect": "vai directo a proxectos",
+    "monthlyTitle": "Doazóns por mes, {year}",
+    "purposeTitle": "Destino das doazóns",
+    "mapTitle": "Mapa de destino por comunidade",
+    "mapLead": "Cada cadrado é unha comunidade autónoma. Canto máis escuro, máis fondos recibiu.",
+    "legendLow": "Menos",
+    "legendHigh": "Máis",
+    "showTable": "Ver os datos nunha táboa",
+    "region": "Comunidade",
+    "funds": "Fondos recibidos",
+    "teams": "Equipos",
+    "teamsCount": "{count, plural, one {# equipo} other {# equipos}}",
+    "cta": "Quero doar"
   }
 }

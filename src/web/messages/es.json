@@ -30,7 +30,10 @@
     "menu": "Navegación principal",
     "workshops": "Talleres",
     "impact": "Transparencia",
-    "foundations": "Fundaciones"
+    "foundations": "Fundaciones",
+    "centers": "Centros",
+    "scholarships": "Becas",
+    "stories": "Historias"
   },
   "footer": {
     "legal": "Aviso legal",
@@ -47,7 +50,7 @@
     "lead": "En Fair Play Kids damos subvenciones, ayudas económicas y entrenadores voluntarios a equipos de niños y niñas con pocos recursos. Con tu donación, un equipo entero vuelve al campo.",
     "ctaDonate": "Hacer una donación",
     "ctaVolunteer": "Quiero ser voluntario",
-    "statsTitle": "Nuestro impacto (datos de demostración)",
+    "statsTitle": "Nuestro impacto",
     "stats": [
       {
         "value": "128",
@@ -137,7 +140,7 @@
         "role": "Donante"
       }
     ],
-    "storiesNote": "Testimonios ficticios de demostración.",
+    "storiesMore": "Leer más historias",
     "stepsTitle": "Donar es fácil",
     "steps": [
       {
@@ -228,8 +231,28 @@
         "title": "Fundaciones",
         "text": "Las entidades a las que apoyamos y cómo contactarlas.",
         "cta": "Ver contactos"
+      },
+      {
+        "title": "Centros de alto rendimiento",
+        "text": "Seis centros en seis continentes con los nombres de grandes deportistas.",
+        "cta": "Ver los centros"
+      },
+      {
+        "title": "Becas",
+        "text": "Alojamiento, material deportivo o ayuda económica para que nada los detenga.",
+        "cta": "Solicitar una beca"
+      },
+      {
+        "title": "Historias",
+        "text": "Niños y niñas que empezaron en un equipo de barrio y hoy compiten al máximo nivel.",
+        "cta": "Leer historias"
       }
     ]
+  },
+  "photos": {
+    "kidFootball": "Niño con una prótesis en la pierna conduciendo un balón negro en un campo de césped artificial",
+    "streetFootball": "Niños y niñas jugando al fútbol en una cancha de tierra rodeada de vallas, con personas mirando desde detrás",
+    "coach": "Entrenador de espaldas con camiseta azul de COACH observando a un grupo de niños con equipaciones rojas y azules en un campo de fútbol"
   },
   "projects": {
     "title": "Proyectos y ayudas",
@@ -275,7 +298,26 @@
     "sections": {
       "you": "Tus datos",
       "amount": "Importe",
-      "method": "Forma de pago"
+      "method": "Forma de pago",
+      "donation": "Tu donación",
+      "contact": "Contacto",
+      "fiscal": "Quiero certificado fiscal y desgravación (modelo 182)",
+      "fiscalBadge": "Datos obligatorios"
+    },
+    "fiscal": {
+      "law": "Para poder emitir tu certificado y declarar tu donación a Hacienda, la Ley 49/2002 (artículo 24) y el modelo 182 exigen el NIF de la persona que dona. Sin ese dato no podemos registrar la donación.",
+      "person": "Personas físicas: DNI o NIE, con su letra.",
+      "company": "Empresas y entidades: CIF.",
+      "foreign": "Si resides fuera de España y no tienes NIF ni NIE, solicita un NIE en la AEAT o en la Policía Nacional antes de donar si quieres deducirla."
+    },
+    "subscription": {
+      "title": "Tu suscripción",
+      "ACTIVE": "Activa",
+      "CANCELLED": "Cancelada",
+      "next": "Próximo cargo: {date}.",
+      "cancelledOn": "Cancelada el {date}. Los cargos anteriores siguen siendo deducibles.",
+      "cancel": "Cancelar la suscripción",
+      "cancelHelp": "Puedes cancelar cuando quieras. No se hará ningún cargo más."
     },
     "fields": {
       "kind": "Tipo de donante",
@@ -291,8 +333,18 @@
       "other": "Otra cantidad",
       "recurrence": "Frecuencia",
       "once": "Una sola vez",
-      "monthly": "Cada mes",
-      "yearly": "Cada año",
+      "monthly": "Mensual",
+      "quarterly": "Trimestral",
+      "yearly": "Anual",
+      "mode": "Tipo de donación",
+      "modeOnce": "Donación única",
+      "modeOnceHelp": "Un solo cargo ahora.",
+      "modeTemporary": "Donación temporal",
+      "modeTemporaryHelp": "Un cargo automático periódico. Cancelas cuando quieras.",
+      "frequency": "Frecuencia del cargo",
+      "frequencyHelp": "El primer cargo es hoy y los siguientes se hacen con la frecuencia elegida.",
+      "quickAmount": "Elige un importe",
+      "postalCode": "Código postal",
       "givenName": "Nombre",
       "surname1": "Primer apellido",
       "surname2": "Segundo apellido",
@@ -318,7 +370,8 @@
       "required": "Este campo es obligatorio.",
       "amount": "Introduce un importe entre 1 y 100.000 euros.",
       "consent": "Debes aceptar la política de privacidad.",
-      "province": "Elige una provincia."
+      "province": "Elige una provincia.",
+      "postalCode": "Introduce un código postal de 5 cifras que corresponda a la provincia."
     },
     "pay": {
       "title": "Pago de la donación",
@@ -344,6 +397,7 @@
       "beneficiary": "Beneficiario",
       "concept": "Concepto",
       "certificate": "Ver certificado de donación",
+      "certificatePdf": "Descargar certificado en PDF",
       "certificateLater": "El certificado estará disponible cuando se confirme el pago. Guarda esta página.",
       "retry": "Volver a intentarlo",
       "purpose": "Destino"
@@ -401,7 +455,10 @@
       "qualificationDetailHelp": "Por ejemplo: Técnico deportivo de baloncesto, nivel 1.",
       "confirmAdult": "Declaro que soy mayor de 18 años.",
       "confirmDegree": "Declaro que tengo la titulación indicada y que aportaré el documento que la acredite.",
-      "confirmClearance": "Me comprometo a aportar el certificado negativo del Registro Central de Delincuentes Sexuales."
+      "confirmClearance": "Me comprometo a aportar el certificado negativo del Registro Central de Delincuentes Sexuales.",
+      "documents": "Fotos o PDF de tus certificaciones",
+      "documentsHelp": "Opcional, hasta 3 archivos de 5 MB. Formatos JPG, PNG o PDF. Sirven para demostrar que eres apto o apta.",
+      "documentsError": "Revisa los archivos: máximo 3, de 5 MB cada uno y en formato JPG, PNG o PDF."
     },
     "success": "Gracias. Hemos recibido tu solicitud y nos pondremos en contacto contigo.",
     "requirementsTitle": "Requisitos",
@@ -455,6 +512,13 @@
   "certificate": {
     "title": "Certificado de donación",
     "annualTitle": "Certificado anual de donaciones",
+    "downloadPdf": "Descargar PDF",
+    "historyTitle": "Histórico de donaciones",
+    "reference": "Referencia",
+    "type": "Tipo",
+    "typeOnce": "Única",
+    "typeTemporary": "Temporal",
+    "accumulated": "Importe total acumulado",
     "number": "Número",
     "issuedOn": "Emitido el",
     "entity": "Entidad beneficiaria",
@@ -524,12 +588,39 @@
     "city": "Localidad",
     "empty": "No hay registros.",
     "exportM182": "Descargar modelo 182 (.txt)",
+    "exportCsv": "Descargar CSV para Excel",
+    "filter": "Filtrar",
+    "groupedNote": "{count} donantes con donaciones completadas en este ejercicio, {total} en total. Cada NIF aparece una sola vez con todas sus cuotas sumadas.",
+    "postalCode": "C. postal",
+    "donationKinds": "Donaciones",
+    "onceShort": "únicas",
+    "temporaryShort": "temporales",
+    "fiscalRecurrence": "Recurrente",
+    "yes": "Sí",
+    "no": "No",
+    "documents": "Certificaciones",
+    "scholarships": "Solicitudes de beca",
+    "childName": "Menor",
+    "scholarshipKind": "Tipo de beca",
     "dataNote": "Los datos personales se muestran parcialmente ocultos.",
     "model182Title": "Modelo 182",
     "model182Text": "Descarga el fichero del ejercicio con todos los donantes (registros de 250 caracteres, formato AEAT). Revísalo con el programa de ayuda de la AEAT antes de presentarlo.",
     "model182Hint": "La persona de contacto y su teléfono se incluyen en el modelo 182.",
     "contactPerson": "Persona de contacto (apellidos y nombre)",
-    "contactPhone": "Teléfono de contacto"
+    "contactPhone": "Teléfono de contacto",
+    "ref": "Ref.",
+    "subject": "Asunto",
+    "team": "Equipo",
+    "type": "Tipo",
+    "manualTitle": "Registrar una donaci?n recibida fuera de la web",
+    "manualSaved": "Donaci?n registrada y certificado actualizado.",
+    "chooseDonor": "Elige un donante",
+    "manualHint": "?salo para transferencias o aportaciones en mano. La donaci?n se marca como cobrada y se a?ade al certificado anual del donante. Si el donante no existe, cr?alo antes desde el formulario p?blico de donaci?n.",
+    "manualSubmit": "Registrar donaci?n",
+    "cancelPending": "Cancelar",
+    "refund": "Marcar como devuelta",
+    "cancelSub": "Cancelar cuota",
+    "confirmPayment": "Confirmar cobro"
   },
   "legal": {
     "draftNotice": "Texto orientativo generado como borrador. Debe revisarlo un profesional jurídico antes de usarse en producción.",
@@ -626,6 +717,262 @@
       ]
     }
   },
+  "charts": {
+    "title": "Panel de impacto",
+    "kpiLabel": "Cifras clave",
+    "kpiFunds": "recaudados entre {from} y {to}",
+    "kpiPeople": "niños y niñas ayudados",
+    "kpiCountries": "países",
+    "kpiContinents": "continentes",
+    "tabs": {
+      "funds": "Dinero recaudado",
+      "people": "Personas ayudadas",
+      "countries": "Países"
+    },
+    "continents": {
+      "EU": "Europa",
+      "AF": "África",
+      "AS": "Asia",
+      "OC": "Oceanía",
+      "NA": "América del Norte",
+      "SA": "América del Sur"
+    },
+    "fundsTitle": "Dinero recaudado por año",
+    "filterContinent": "Continente",
+    "allContinents": "Todos los continentes",
+    "vsPrevious": "respecto al año anterior",
+    "ofPeriod": "del total del periodo",
+    "showTable": "Ver los datos en una tabla",
+    "year": "Año",
+    "funds": "Recaudado",
+    "total": "Total",
+    "peopleTitle": "Niños y niñas ayudados por continente",
+    "peopleDetail": "{people} personas ({share} del total) en {countries} países. Recaudado desde 2022: {funds}.",
+    "countriesTitle": "Ranking de países",
+    "metric": "Ordenar por",
+    "metric_people": "Personas ayudadas",
+    "metric_funds": "Recaudado en {year}",
+    "countriesNote": "Recaudación del ejercicio {year}. Las personas ayudadas son el total acumulado desde el primer programa."
+  },
+  "centers": {
+    "title": "Centros de alto rendimiento",
+    "lead": "Seis centros en seis continentes donde niños y niñas entrenan con técnicos titulados, material adaptado y apoyo psicológico. Cada centro lleva el nombre de una deportista que convirtió una dificultad en una carrera extraordinaria.",
+    "sports": "Deportes que se practican",
+    "contact": "Contacto",
+    "address": "Dirección",
+    "phone": "Teléfono",
+    "email": "Correo",
+    "inHonour": "En homenaje a",
+    "scholarshipCta": "Solicitar una beca en este centro",
+    "items": [
+      {
+        "id": "perales",
+        "continent": "Europa",
+        "name": "Centro de Alto Rendimiento Teresa Perales",
+        "city": "Zaragoza, España",
+        "woman": "Teresa Perales",
+        "story": "Nadadora paralímpica española. Perdió la movilidad de las piernas a los 19 años y convirtió la natación en una carrera que la sitúa entre las deportistas con más medallas de la historia de los Juegos Paralímpicos.",
+        "address": "Avenida de la Ciudad Deportiva, 12, 50018 Zaragoza",
+        "phone": "+34 976 55 01 20",
+        "email": "zaragoza@fairplaykids.org",
+        "sports": [
+          "Natación adaptada",
+          "Baloncesto en silla de ruedas",
+          "Atletismo",
+          "Fútbol inclusivo",
+          "Boccia"
+        ]
+      },
+      {
+        "id": "elmoutawakel",
+        "continent": "África",
+        "name": "Centro de Alto Rendimiento Nawal El Moutawakel",
+        "city": "Casablanca, Marruecos",
+        "woman": "Nawal El Moutawakel",
+        "story": "Atleta marroquí. En los Juegos de Los Ángeles 1984 ganó los 400 metros vallas y fue la primera mujer de un país musulmán y la primera marroquí campeona olímpica. Abrió el camino a miles de niñas.",
+        "address": "Boulevard Al Massira, 45, Casablanca",
+        "phone": "+212 522 55 01 36",
+        "email": "casablanca@fairplaykids.org",
+        "sports": [
+          "Atletismo",
+          "Fútbol",
+          "Baloncesto",
+          "Judo",
+          "Voleibol"
+        ]
+      },
+      {
+        "id": "kom",
+        "continent": "Asia",
+        "name": "Centro de Alto Rendimiento Mary Kom",
+        "city": "Imphal, India",
+        "woman": "Mary Kom",
+        "story": "Boxeadora india de una familia de agricultores de Manipur. Fue seis veces campeona del mundo y ganó el bronce olímpico en Londres 2012, cuando ya era madre.",
+        "address": "Khuman Lampak Sports Complex Road, Imphal, Manipur 795001",
+        "phone": "+91 385 255 0142",
+        "email": "imphal@fairplaykids.org",
+        "sports": [
+          "Boxeo",
+          "Halterofilia",
+          "Atletismo",
+          "Bádminton",
+          "Fútbol"
+        ]
+      },
+      {
+        "id": "freeman",
+        "continent": "Oceanía",
+        "name": "Centro de Alto Rendimiento Cathy Freeman",
+        "city": "Brisbane, Australia",
+        "woman": "Cathy Freeman",
+        "story": "Velocista aborigen australiana. Ganó los 400 metros en los Juegos de Sídney 2000 ante su país y se convirtió en símbolo de reconciliación y de orgullo para las comunidades indígenas.",
+        "address": "42 Athletic Parade, Brisbane QLD 4000",
+        "phone": "+61 7 5550 0173",
+        "email": "brisbane@fairplaykids.org",
+        "sports": [
+          "Atletismo",
+          "Natación",
+          "Rugby adaptado",
+          "Baloncesto",
+          "Gimnasia"
+        ]
+      },
+      {
+        "id": "rudolph",
+        "continent": "América del Norte",
+        "name": "Centro de Alto Rendimiento Wilma Rudolph",
+        "city": "Nashville, Estados Unidos",
+        "woman": "Wilma Rudolph",
+        "story": "Velocista estadounidense. De niña superó la polio y tuvo que llevar un aparato ortopédico en la pierna. En Roma 1960 ganó tres oros olímpicos y fue la mujer más rápida del mundo.",
+        "address": "1200 Rudolph Way, Nashville, TN 37208",
+        "phone": "+1 615 555 0148",
+        "email": "nashville@fairplaykids.org",
+        "sports": [
+          "Atletismo",
+          "Baloncesto",
+          "Baloncesto en silla de ruedas",
+          "Natación",
+          "Fútbol"
+        ]
+      },
+      {
+        "id": "marta",
+        "continent": "América del Sur",
+        "name": "Centro de Alto Rendimiento Marta Vieira da Silva",
+        "city": "Maceió, Brasil",
+        "woman": "Marta Vieira da Silva",
+        "story": "Futbolista brasileña nacida en una familia humilde de Alagoas. Empezó jugando con chicos en la calle y fue elegida seis veces mejor jugadora del mundo por la FIFA.",
+        "address": "Avenida da Paz, 880, Maceió, Alagoas",
+        "phone": "+55 82 5550 0194",
+        "email": "maceio@fairplaykids.org",
+        "sports": [
+          "Fútbol",
+          "Futsal",
+          "Voleibol",
+          "Capoeira",
+          "Atletismo",
+          "Natación"
+        ]
+      }
+    ]
+  },
+  "stories": {
+    "title": "Historias que empezaron en un equipo de barrio",
+    "lead": "Estos niños y niñas empezaron con una beca, un balón y alguien que creyó en ellos. Hoy compiten al máximo nivel.",
+    "from": "Beca desde",
+    "now": "Hoy",
+    "cta": "Ayúdanos a escribir la siguiente historia",
+    "items": [
+      {
+        "name": "Karim",
+        "age": 26,
+        "now": "Base profesional en la NBA",
+        "from": "2012",
+        "text": "Con 11 años no tenía zapatillas para entrenar. La beca de material le dio las primeras y un entrenador voluntario le enseñó a jugar de base. A los 19 entró en la universidad con una beca deportiva."
+      },
+      {
+        "name": "Daniela",
+        "age": 23,
+        "now": "Portera en la Ligue 1 femenina",
+        "from": "2015",
+        "text": "Llegó al centro de Casablanca con una prótesis de pierna que se le había quedado pequeña. Con la ayuda económica pudo cambiarla cada año y no ha dejado de crecer como portera."
+      },
+      {
+        "name": "Mateo",
+        "age": 28,
+        "now": "Boxeador profesional, campeón nacional",
+        "from": "2010",
+        "text": "Peleaba en la calle hasta que un voluntario le propuso probar el boxeo con reglas. El deporte le dio disciplina y la beca de alojamiento le permitió estudiar y entrenar a la vez."
+      },
+      {
+        "name": "Amara",
+        "age": 25,
+        "now": "Medallista olímpica de natación",
+        "from": "2013",
+        "text": "Aprendió a nadar a los 12 años en una piscina que el programa de talleres abrió en su barrio. Diez años después subió al podio olímpico."
+      },
+      {
+        "name": "Youssef",
+        "age": 22,
+        "now": "Centrocampista en la Ligue 1",
+        "from": "2016",
+        "text": "Jugaba descalzo en un campo de tierra. Un ojeador lo vio en un torneo de la fundación y hoy sostiene económicamente a toda su familia."
+      },
+      {
+        "name": "Lucía",
+        "age": 24,
+        "now": "Medallista olímpica de judo",
+        "from": "2014",
+        "text": "Sorda de nacimiento, encontró en el judo un deporte en el que el tatami lo dice todo. La fundación pagó las cuotas de su club y los intérpretes de signos en las competiciones."
+      }
+    ]
+  },
+  "scholarships": {
+    "title": "Becas Fair Play Kids",
+    "lead": "Para que nada detenga a un niño o una niña con ganas de llegar lejos. Hay tres tipos de beca y puedes pedir la que más te ayude.",
+    "typesTitle": "Tipos de beca",
+    "types": {
+      "LODGING": {
+        "name": "Alojamiento en un centro de alto rendimiento",
+        "text": "Habitación, comidas, apoyo escolar y entrenamiento diario en uno de nuestros seis centros."
+      },
+      "MATERIAL": {
+        "name": "Material deportivo donado",
+        "text": "Zapatillas, equipación, balones y material adaptado, incluidas sillas deportivas y prótesis."
+      },
+      "FINANCIAL": {
+        "name": "Ayuda económica",
+        "text": "Cuotas de club, seguros, viajes a competiciones y fisioterapia."
+      }
+    },
+    "requirementsTitle": "Cómo se concede",
+    "requirements": [
+      "La solicitud la hace siempre una persona adulta que sea el padre, la madre o el tutor legal.",
+      "Debe autorizar de forma expresa que tratemos los datos del menor.",
+      "Cuéntanos por qué debería ser seleccionado: su historia, su esfuerzo y qué sueña conseguir.",
+      "Un comité revisa las solicitudes y te responderemos por correo."
+    ],
+    "formTitle": "Solicitar una beca",
+    "fields": {
+      "childName": "Nombre del niño o la niña",
+      "childBirthDate": "Fecha de nacimiento",
+      "childBirthDateHelp": "Entre 5 y 17 años.",
+      "sport": "Deporte que practica",
+      "center": "Centro de alto rendimiento (opcional)",
+      "centerNone": "Sin preferencia",
+      "kind": "Tipo de beca que solicitas",
+      "motivation": "¿Por qué debería ser seleccionado?",
+      "motivationHelp": "Mínimo 50 caracteres. Cuéntanos su historia y su sueño.",
+      "guardianName": "Nombre y apellidos del padre, madre o tutor legal",
+      "guardianTaxId": "DNI o NIE del tutor legal",
+      "guardianTaxIdHelp": "Lo usamos para comprobar que eres quien autoriza.",
+      "guardianEmail": "Correo electrónico del tutor legal",
+      "guardianPhone": "Teléfono (opcional)",
+      "guardianAuthorization": "Soy el padre, la madre o el tutor legal del menor y autorizo esta solicitud y el tratamiento de sus datos para valorarla."
+    },
+    "submit": "Enviar solicitud",
+    "success": "Hemos recibido la solicitud. Un comité la revisará y te escribiremos al correo indicado."
+  },
   "a11y": {
     "button": "Accesibilidad",
     "title": "Opciones de accesibilidad",
@@ -640,7 +987,7 @@
         "help": "Menos distracciones: quita decoración y deja el contenido en una columna."
       },
       "easy": {
-        "name": "Lectura fácil (síndrome de Down)",
+        "name": "Lectura fácil",
         "help": "Letra grande, frases cortas, botones grandes y un resumen con pasos."
       },
       "contrast": {
@@ -798,7 +1145,8 @@
   "impact": {
     "title": "Transparencia: de dónde viene y a dónde va",
     "lead": "Cifras del ejercicio {year}: cuánto hemos recibido, en qué lo hemos usado y en qué comunidades.",
-    "demo": "Datos ficticios de demostración",
+    "globalTitle": "Nuestro impacto en el mundo",
+    "spainTitle": "Detalle en España, ejercicio {year}",
     "kpiRaised": "recaudados",
     "kpiTeams": "equipos apoyados",
     "kpiRegions": "territorios",

@@ -24,10 +24,20 @@ export function migrate(db: Db): void {
   );
   for (const m of MIGRATIONS) {
     if (applied.has(m.id)) continue;
-    db.transaction(() => {
-      db.exec(m.sql);
-      db.prepare("INSERT INTO schema_migrations (id, applied_at) VALUES (?, ?)").run(m.id, new Date().toISOString());
-    })();
+    // The pragma cannot change inside a transaction, so it is switched around it.
+    if (m.rebuildsTable) db.pragma("foreign_keys = OFF");
+    try {
+      db.transaction(() => {
+        db.exec(m.sql);
+        if (m.rebuildsTable) {
+          const broken = db.pragma("foreign_key_check") as unknown[];
+          if (broken.length > 0) throw new Error(`Migration ${m.id} breaks foreign keys`);
+        }
+        db.prepare("INSERT INTO schema_migrations (id, applied_at) VALUES (?, ?)").run(m.id, new Date().toISOString());
+      })();
+    } finally {
+      if (m.rebuildsTable) db.pragma("foreign_keys = ON");
+    }
   }
 }
 
