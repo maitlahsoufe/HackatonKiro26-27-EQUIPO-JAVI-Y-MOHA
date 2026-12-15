@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" role="img" aria-label="Tres niños y niñas celebrando con un balón en un campo de fútbol">
+  <ellipse cx="320" cy="500" rx="300" ry="52" fill="#0b7a5a"/>
+  <ellipse cx="320" cy="492" rx="300" ry="46" fill="#12a679"/>
+  <path d="M60 492q260-26 520 0" stroke="#fff" stroke-opacity=".55" stroke-width="4" fill="none"/>
+  <circle cx="320" cy="258" r="212" fill="#ffc933"/>
+  <circle cx="320" cy="258" r="212" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-dasharray="2 14" stroke-linecap="round"/>
+  <path d="M120 150h400" stroke="none"/>
+  <circle cx="96" cy="96" r="9" fill="#14b8a6"/><circle cx="548" cy="120" r="12" fill="#6d28d9"/><circle cx="540" cy="330" r="8" fill="#e8456b"/><circle cx="78" cy="330" r="11" fill="#0f766e"/><circle cx="470" cy="52" r="7" fill="#fff"/>
+  <path transform="translate(150 70) scale(1.6)" d="M0-10l3 6.5 7 .8-5.2 4.8 1.5 7-6.3-3.6-6.3 3.6 1.5-7L-10-2.7l7-.8z" fill="#fff"/><path transform="translate(520 210) scale(1.3)" d="M0-10l3 6.5 7 .8-5.2 4.8 1.5 7-6.3-3.6-6.3 3.6 1.5-7L-10-2.7l7-.8z" fill="#14b8a6"/><path transform="translate(70 214) scale(1.1)" d="M0-10l3 6.5 7 .8-5.2 4.8 1.5 7-6.3-3.6-6.3 3.6 1.5-7L-10-2.7l7-.8z" fill="#6d28d9"/><path transform="translate(420 40) scale(1)" d="M0-10l3 6.5 7 .8-5.2 4.8 1.5 7-6.3-3.6-6.3 3.6 1.5-7L-10-2.7l7-.8z" fill="#e8456b"/>
+  <g transform="translate(128 410) scale(0.95 0.95)">
+    <path d="M-8 0L-18 72" stroke="#a86b3c" stroke-width="13" stroke-linecap="round" fill="none"/><path d="M8 0L20 72" stroke="#a86b3c" stroke-width="13" stroke-linecap="round" fill="none"/>
+    <ellipse cx="-15" cy="76" rx="13" ry="7" fill="#2e1065"/>
+    <ellipse cx="23" cy="76" rx="13" ry="7" fill="#2e1065"/>
+    <rect x="-20" y="-14" width="40" height="26" rx="8" fill="#2e1065"/>
+    <path d="M-19 -50L-62 -112" stroke="#a86b3c" stroke-width="11" stroke-linecap="round" fill="none"/><path d="M19 -50L60 -108" stroke="#a86b3c" stroke-width="11" stroke-linecap="round" fill="none"/>
+    <rect x="-21" y="-66" width="42" height="62" rx="14" fill="#6d28d9"/>
+    <text x="0" y="-30" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="22" fill="#fff" transform="scale(1 1)">7</text>
+    <rect x="-7" y="-72" width="14" height="10" rx="4" fill="#a86b3c"/>
+    <circle cx="0" cy="-86" r="23" fill="#a86b3c"/>
+    <g fill="#22160f"><circle cx="-14" cy="-104" r="13"/><circle cx="0" cy="-110" r="14"/><circle cx="14" cy="-104" r="13"/><circle cx="-21" cy="-92" r="9"/><circle cx="21" cy="-92" r="9"/></g>
+    <circle cx="-8" cy="-84" r="2.6" fill="#2e1065"/><circle cx="8" cy="-84" r="2.6" fill="#2e1065"/>
+    <path d="M-8 -75q8 8 16 0" stroke="#2e1065" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+  </g>
+  <g transform="translate(262 396) scale(1.1 1.1)">
+    <path d="M-8 0L-26 82" stroke="#ffdbac" stroke-width="13" stroke-linecap="round" fill="none"/><path d="M8 0L46 40" stroke="#ffdbac" stroke-width="13" stroke-linecap="round" fill="none"/>
+    <ellipse cx="-23" cy="86" rx="13" ry="7" fill="#2e1065"/>
+    <ellipse cx="49" cy="44" rx="13" ry="7" fill="#2e1065"/>
+    <rect x="-20" y="-14" width="40" height="26" rx="8" fill="#2e1065"/>
+    <path d="M-19 -50L-58 -20" stroke="#ffdbac" stroke-width="11" stroke-linecap="round" fill="none"/><path d="M19 -50L52 -84" stroke="#ffdbac" stroke-width="11" stroke-linecap="round" fill="none"/>
+    <rect x="-21" y="-66" width="42" height="62" rx="14" fill="#14b8a6"/>
+    <text x="0" y="-30" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="22" fill="#fff" transform="scale(1 1)">10</text>
+    <rect x="-7" y="-72" width="14" height="10" rx="4" fill="#ffdbac"/>
+    <circle cx="0" cy="-86" r="23" fill="#ffdbac"/>
+    <path d="M-23 -88c0-18 10-26 23-26s23 8 23 26c-8-9-14-12-23-12s-15 3-23 12z" fill="#f2b632"/>
+    <circle cx="-8" cy="-84" r="2.6" fill="#2e1065"/><circle cx="8" cy="-84" r="2.6" fill="#2e1065"/>
+    <path d="M-8 -75q8 8 16 0" stroke="#2e1065" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+  </g>
+  <g transform="translate(396 410) scale(0.95 0.95)">
+    <path d="M-8 0L-18 72" stroke="#e0a56b" stroke-width="13" stroke-linecap="round" fill="none"/><path d="M8 0L22 72" stroke="#e0a56b" stroke-width="13" stroke-linecap="round" fill="none"/>
+    <ellipse cx="-15" cy="76" rx="13" ry="7" fill="#2e1065"/>
+    <ellipse cx="25" cy="76" rx="13" ry="7" fill="#2e1065"/>
+    <rect x="-20" y="-14" width="40" height="26" rx="8" fill="#2e1065"/>
+    <path d="M-19 -50L-60 -108" stroke="#e0a56b" stroke-width="11" stroke-linecap="round" fill="none"/><path d="M19 -50L62 -104" stroke="#e0a56b" stroke-width="11" stroke-linecap="round" fill="none"/>
+    <rect x="-21" y="-66" width="42" height="62" rx="14" fill="#0f766e"/>
+    <text x="0" y="-30" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="22" fill="#fff" transform="scale(1 1)">9</text>
+    <rect x="-7" y="-72" width="14" height="10" rx="4" fill="#e0a56b"/>
+    <path d="M-25 -88c0-22 11-30 25-30s25 8 25 30v30c0 7-8 8-10 2l-2-20h-26l-2 20c-2 6-10 5-10-2z" fill="#6b3f1d"/><circle cx="0" cy="-86" r="23" fill="#e0a56b"/>
+    <path d="M-23 -88c0-18 10-26 23-26s23 8 23 26c-8-9-14-12-23-12s-15 3-23 12z" fill="#6b3f1d"/>
+    <circle cx="-8" cy="-84" r="2.6" fill="#2e1065"/><circle cx="8" cy="-84" r="2.6" fill="#2e1065"/>
+    <path d="M-8 -75q8 8 16 0" stroke="#2e1065" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+  </g>
+  <g transform="translate(520 400) scale(1)">
+    <circle cx="0" cy="44" r="38" fill="#fff" fill-opacity=".35" stroke="#2e1065" stroke-width="6"/>
+    <circle cx="0" cy="44" r="6" fill="#2e1065"/>
+    <path d="M0 44L0 8M0 44L34 44M0 44L-24 70M0 44L-30 18" stroke="#2e1065" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M-34 0H32" stroke="#2e1065" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M-34 -2L-40 -66" stroke="#2e1065" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M32 0L50 54" stroke="#2e1065" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <circle cx="52" cy="76" r="11" fill="#fff" stroke="#2e1065" stroke-width="5"/>
+    <path d="M0 -4H36L42 48" stroke="#6f4426" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <ellipse cx="46" cy="56" rx="13" ry="7" fill="#2e1065"/>
+    <path d="M-14 -50L-40 -108" stroke="#6f4426" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M16 -50L40 -106" stroke="#6f4426" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <rect x="-26" y="-72" width="46" height="70" rx="14" fill="#e8456b"/>
+    <rect x="-8" y="-78" width="14" height="10" rx="4" fill="#6f4426"/>
+    <circle cx="-2" cy="-98" r="23" fill="#6f4426"/>
+    <path d="M-25 -100c0-18 10-26 23-26s23 8 23 26c-8-9-14-12-23-12s-15 3-23 12z" fill="#22160f"/>
+    <circle cx="-10" cy="-96" r="2.6" fill="#2e1065"/><circle cx="6" cy="-96" r="2.6" fill="#2e1065"/>
+    <path d="M-10 -87q8 8 16 0" stroke="#2e1065" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+  </g>
+  <g transform="translate(330 482)"><circle r="24" fill="#fff" stroke="#2e1065" stroke-width="3"/>
+    <path d="M0 -10.8l10.32 7.4399999999999995-3.84 12h-12.96l-3.84-12z" fill="#2e1065"/>
+    <path d="M0 -10.8V-24M10.32 -3.3600000000000003l12-4.800000000000001M6.48 8.64l7.199999999999999 10.8M-6.48 8.64l-7.199999999999999 10.8M-10.32 -3.3600000000000003l-12-4.800000000000001" stroke="#2e1065" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+  <g transform="translate(494 120) rotate(8)"><rect width="116" height="62" rx="18" fill="#fff"/><path d="M26 22c0-8 14-8 14 0 0 8-14 14-14 14s-14-6-14-14c0-8 14-8 14 0z" transform="translate(12 6)" fill="#e8456b"/>
+  <text x="62" y="26" font-family="Arial,sans-serif" font-weight="800" font-size="15" fill="#2e1065">+128</text><text x="62" y="46" font-family="Arial,sans-serif" font-size="12" fill="#3a4470">equipos</text></g>
+</svg>

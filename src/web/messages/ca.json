@@ -1,0 +1,439 @@
+{
+  "meta": {
+    "description": "Fair Play Kids dona subvencions, ajuts i entrenadors voluntaris a equips esportius infantils amb pocs recursos. Dona i desgrava."
+  },
+  "common": {
+    "skip": "Salta al contingut",
+    "language": "Idioma",
+    "required": "Obligatori",
+    "send": "Envia",
+    "back": "Tornar",
+    "print": "Imprimeix",
+    "errorSummary": "Revisa els camps marcats.",
+    "errorRate": "Massa intents. Torna-ho a provar d'aquí a uns minuts.",
+    "errorServer": "No hem pogut completar l'operació. Torna-ho a provar.",
+    "consentLabel": "He llegit i accepto la <link>política de privacitat</link>.",
+    "firstLayer": "Responsable: Fair Play Kids. Finalitat: gestionar la teva sol·licitud. Base jurídica: el teu consentiment. Destinataris: no se cedeixen dades llevat d'obligació legal. Drets: accés, rectificació, supressió, oposició, limitació i portabilitat a la política de privacitat.",
+    "demoNotice": "Prototip de demostració. Entitat i dades fictícies.",
+    "shareLabel": "Accepto que Fair Play Kids comparteixi les meves dades de contacte amb les fundacions col·laboradores (opcional).",
+    "shareHelp": "Només perquè t'informin de les seves activitats. Pots retirar el permís quan vulguis."
+  },
+  "nav": {
+    "home": "Inici",
+    "projects": "Projectes",
+    "donate": "Dona",
+    "volunteer": "Voluntariat",
+    "contact": "Contacte",
+    "menu": "Navegació principal",
+    "workshops": "Tallers",
+    "impact": "Transparència",
+    "foundations": "Fundacions"
+  },
+  "footer": {
+    "legal": "Avís legal",
+    "privacy": "Política de privacitat",
+    "cookies": "Política de cookies",
+    "rights": "Els teus drets sobre les dades",
+    "cookieSettings": "Configura les cookies",
+    "tagline": "Que cap infant es quedi sense jugar per falta de recursos.",
+    "navTitle": "Navegació",
+    "legalTitle": "Informació legal"
+  },
+  "home": {
+    "title": "Que cap infant es quedi sense jugar",
+    "lead": "A Fair Play Kids donem subvencions, ajuts econòmics i entrenadors voluntaris a equips de nens i nenes amb pocs recursos. Amb la teva donació, un equip sencer torna al camp.",
+    "ctaDonate": "Fer una donació",
+    "ctaVolunteer": "Vull ser voluntari",
+    "statsTitle": "El nostre impacte (dades de demostració)",
+    "stats": [
+      {
+        "value": "128",
+        "label": "equips donats suport"
+      },
+      {
+        "value": "342",
+        "label": "entrenadors voluntaris"
+      },
+      {
+        "value": "2.870",
+        "label": "nens i nenes que juguen"
+      },
+      {
+        "value": "415.000 €",
+        "label": "en ajuts concedits"
+      }
+    ],
+    "howTitle": "Com ajudem",
+    "how": [
+      {
+        "title": "Material esportiu",
+        "text": "Equipaments, pilotes i botes perquè cada infant trepitgi el camp amb el necessari.",
+        "alt": "Samarreta amb el número 10, botes i una pilota"
+      },
+      {
+        "title": "Pròtesis i material adaptat",
+        "text": "Pròtesis esportives, fulles de cursa i cadires d'esport perquè la discapacitat no aturi el joc.",
+        "alt": "Pròtesi esportiva de cursa en una pista d'atletisme"
+      },
+      {
+        "title": "Desplaçaments",
+        "text": "Autobusos i dietes per arribar a tornejos i competicions.",
+        "alt": "Autobús amb nens i nenes cap a un torneig"
+      },
+      {
+        "title": "Quotes i assegurances",
+        "text": "Paguem llicències federatives i assegurances perquè ningú es quedi fora.",
+        "alt": "Llicència esportiva amb un visat verd"
+      }
+    ],
+    "taxTitle": "La teva donació desgrava",
+    "eyebrow": "ONG esportiva infantil",
+    "heroAlt": "Tres nens i nenes celebrant amb una pilota en un camp de futbol",
+    "trust": [
+      "Pagament 100 % segur",
+      "Certificat fiscal de la teva donació",
+      "Fins a un 80 % de desgravació"
+    ],
+    "howLead": "La teva donació va directa a allò que un equip necessita per jugar.",
+    "impactTitle": "El que aconsegueix la teva donació",
+    "impactLead": "Tria una quantitat i mira què fa possible.",
+    "impact": [
+      {
+        "amount": "10",
+        "text": "Una pilota per entrenar tota la temporada"
+      },
+      {
+        "amount": "25",
+        "text": "L'assegurança esportiva d'un nen o una nena"
+      },
+      {
+        "amount": "50",
+        "text": "Un equipament complet per a un jugador"
+      },
+      {
+        "amount": "100",
+        "text": "El desplaçament d'un equip a un torneig"
+      }
+    ],
+    "impactCta": "Donar {amount} €",
+    "storiesTitle": "Històries que ens mouen",
+    "stories": [
+      {
+        "quote": "Gràcies a l'ajut vam poder inscriure'ns a la lliga. Els nois no s'ho creien quan van rebre les samarretes.",
+        "name": "Marta R.",
+        "role": "Entrenadora d'un equip de base"
+      },
+      {
+        "quote": "Dedicar dues hores a la setmana em torna molt més. Veure els nens millorar no té preu.",
+        "name": "Iván S.",
+        "role": "Entrenador voluntari"
+      },
+      {
+        "quote": "Vaig donar 50 € en dos minuts i ja tenia el certificat per a la renda. Facilíssim.",
+        "name": "Carmen L.",
+        "role": "Donant"
+      }
+    ],
+    "storiesNote": "Testimonis fictícis de demostració.",
+    "stepsTitle": "Donar és fàcil",
+    "steps": [
+      {
+        "title": "Tria la quantitat",
+        "text": "Des de 10 €, una vegada o cada mes."
+      },
+      {
+        "title": "Paga com prefereixis",
+        "text": "Bizum, Google Pay, Apple Pay o transferència."
+      },
+      {
+        "title": "Rep el teu certificat",
+        "text": "Vàlid per deduir la donació a la declaració de la renda."
+      }
+    ],
+    "taxText": "Som una entitat acollida a la Llei 49/2002. Rebràs un certificat de donació per deduir-la a l'IRPF.",
+    "taxFlow": [
+      {
+        "label": "Dones",
+        "value": "100 €"
+      },
+      {
+        "label": "Recuperes",
+        "value": "80 €"
+      },
+      {
+        "label": "Et costa",
+        "value": "20 €"
+      }
+    ],
+    "taxNote": "Exemple orientatiu per a persones físiques: 80 % dels primers 250 € donats a l'any. Consulta la normativa vigent.",
+    "volunteerTitle": "El teu temps també val",
+    "volunteerText": "Si saps entrenar, un equip t'espera. Dues hores a la setmana canvien la temporada de molts infants.",
+    "volunteerAlt": "Entrenador voluntari i dos nens amb una pissarra tàctica",
+    "faqTitle": "Preguntes freqüents",
+    "faq": [
+      {
+        "q": "La meva donació desgrava?",
+        "a": "Sí. Som una entitat acollida a la Llei 49/2002 i et donem un certificat per a la declaració."
+      },
+      {
+        "q": "Quan rebo el certificat?",
+        "a": "Quan confirmem el cobrament. Amb Bizum, Google Pay o Apple Pay és immediat. Amb transferència, quan rebem els diners."
+      },
+      {
+        "q": "On van els diners?",
+        "a": "A material, desplaçaments, quotes i assegurances d'equips de base. Cada donació queda registrada i té el seu certificat."
+      },
+      {
+        "q": "Les meves dades estan segures?",
+        "a": "Només demanem les dades necessàries per al certificat i no les cedim tret d'obligació legal. Pots exercir els teus drets quan vulguis."
+      }
+    ],
+    "finalTitle": "Un euro avui, un somriure al camp demà",
+    "finalText": "Uneix-te als qui ja fan possible que milers d'infants juguin.",
+    "easyRead": {
+      "title": "Fàcil d'entendre",
+      "steps": [
+        "Ajudem nens i nenes a fer esport.",
+        "Tu pots donar diners.",
+        "Et donem un paper per pagar menys impostos."
+      ]
+    },
+    "inclusionTitle": "Esport per a tothom",
+    "inclusionText": "A Fair Play Kids treballem perquè cap infant es quedi fora. Aquesta web també s'adapta a tu: obre el botó «Accessibilitat» per activar el mode epilèpsia, TDAH o lectura fàcil.",
+    "inclusionList": [
+      "Discapacitat física",
+      "Síndrome de Down",
+      "TDAH",
+      "Epilèpsia",
+      "Autisme",
+      "Pròtesis esportives"
+    ],
+    "inclusionCta": "Veure tallers inclusius",
+    "exploreTitle": "Descobreix més",
+    "explore": [
+      {
+        "title": "Tallers",
+        "text": "Activitats esportives inclusives per a infants.",
+        "cta": "Veure tallers"
+      },
+      {
+        "title": "Transparència",
+        "text": "Gràfiques i un mapa d'on va cada donació.",
+        "cta": "Veure l'impacte"
+      },
+      {
+        "title": "Fundacions",
+        "text": "Les entitats a les quals donem suport.",
+        "cta": "Veure contactes"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projectes i ajuts",
+    "lead": "Aquestes són les línies de suport que finançem amb les donacions.",
+    "items": [
+      {
+        "title": "Material esportiu",
+        "text": "Equipaments, pilotes i material per a equips de base."
+      },
+      {
+        "title": "Pròtesis esportives",
+        "text": "Finançam pròtesis de cursa, cadires d'esport i adaptacions per a infants amb discapacitat."
+      },
+      {
+        "title": "Desplaçaments",
+        "text": "Ajuts per viatjar a competicions i tornejos."
+      },
+      {
+        "title": "Quotes i assegurances",
+        "text": "Paguem llicències federatives i assegurances esportives."
+      },
+      {
+        "title": "Entrenadors voluntaris",
+        "text": "Connectem entrenadors amb equips que els necessiten."
+      }
+    ],
+    "requestTitle": "El teu equip necessita ajuda?",
+    "requestLead": "Explica'ns què necessiteu. Revisem cada sol·licitud.",
+    "fields": {
+      "teamName": "Nom de l'equip",
+      "contactName": "Persona de contacte",
+      "email": "Correu electrònic",
+      "sport": "Esport",
+      "city": "Localitat",
+      "need": "Què necessita l'equip?",
+      "amount": "Import orientatiu en euros (opcional)"
+    },
+    "success": "Hem rebut la sol·licitud. Et respondrem per correu."
+  },
+  "donate": {
+    "title": "Fes una donació",
+    "lead": "La teva donació és irrevocable i desgrava a l'IRPF. Necessitem les teves dades fiscals per emetre el certificat.",
+    "sections": {
+      "you": "Les teves dades",
+      "amount": "Import",
+      "method": "Forma de pagament"
+    },
+    "fields": {
+      "kind": "Tipus de donant",
+      "kindPerson": "Persona física",
+      "kindCompany": "Empresa o entitat",
+      "fullNamePerson": "Nom i cognoms",
+      "fullNameCompany": "Raó social",
+      "taxId": "NIF, NIE o CIF",
+      "taxIdHelp": "Per exemple 12345678Z. Apareixerà al certificat.",
+      "email": "Correu electrònic",
+      "address": "Domicili fiscal",
+      "amount": "Import en euros",
+      "other": "Un altre import",
+      "recurrence": "Freqüència",
+      "once": "Una sola vegada",
+      "monthly": "Cada mes",
+      "yearly": "Cada any"
+    },
+    "methods": {
+      "TRANSFER": "Transferència bancària",
+      "BIZUM": "Bizum",
+      "GOOGLE_PAY": "Google Pay",
+      "APPLE_PAY": "Apple Pay"
+    },
+    "submit": "Continua",
+    "invalid": {
+      "taxId": "Introdueix un NIF, NIE o CIF vàlid.",
+      "email": "Introdueix un correu vàlid.",
+      "required": "Aquest camp és obligatori.",
+      "amount": "Introdueix un import entre 1 i 100.000 euros.",
+      "consent": "Has d'acceptar la política de privacitat."
+    },
+    "pay": {
+      "title": "Pagament de la donació",
+      "demo": "Aquesta és una passarel·la simulada. No es cobra res.",
+      "summary": "Donació {reference} de {amount} amb {method}.",
+      "success": "Simula pagament correcte",
+      "fail": "Simula pagament fallit"
+    },
+    "status": {
+      "title": "Estat de la teva donació",
+      "reference": "Referència",
+      "amount": "Import",
+      "method": "Forma de pagament",
+      "PENDING": "Pendent",
+      "COMPLETED": "Completada",
+      "FAILED": "Fallida",
+      "REFUNDED": "Retornada",
+      "thanksCompleted": "Gràcies. Hem registrat la teva donació.",
+      "thanksFailed": "El pagament no s'ha completat. Pots tornar-ho a provar.",
+      "transferTitle": "Dades per a la transferència",
+      "transferIntro": "Fes la transferència amb aquest concepte. Confirmarem la donació quan rebem els diners i llavors podràs descarregar el certificat.",
+      "iban": "IBAN",
+      "beneficiary": "Beneficiari",
+      "concept": "Concepte",
+      "certificate": "Veure el certificat de donació",
+      "certificateLater": "El certificat estarà disponible quan es confirmi el pagament. Guarda aquesta pàgina.",
+      "retry": "Torna-ho a provar"
+    }
+  },
+  "volunteer": {
+    "title": "Fes-te voluntari",
+    "lead": "Si tens experiència entrenant, pots ajudar un equip que ho necessita.",
+    "fields": {
+      "fullName": "Nom i cognoms",
+      "email": "Correu electrònic",
+      "phone": "Telèfon (opcional)",
+      "sport": "Esport que pots entrenar",
+      "city": "Localitat",
+      "availability": "Disponibilitat (dies i hores)",
+      "experience": "Experiència (opcional)"
+    },
+    "success": "Gràcies. Hem rebut la teva sol·licitud i ens posarem en contacte amb tu."
+  },
+  "contact": {
+    "title": "Contacte",
+    "lead": "Escriu-nos i et respondrem tan aviat com puguem.",
+    "fields": {
+      "fullName": "Nom i cognoms",
+      "email": "Correu electrònic",
+      "subject": "Assumpte",
+      "message": "Missatge"
+    },
+    "success": "Missatge enviat. Gràcies per escriure'ns."
+  },
+  "rights": {
+    "title": "Els teus drets sobre les dades",
+    "lead": "Pots demanar accés, exportació o supressió de les teves dades. Comprovarem la teva identitat abans de respondre. Per obligació fiscal conservarem les dades de donacions certificades durant el termini legal.",
+    "email": "Correu electrònic amb què vas donar",
+    "type": "Què vols demanar?",
+    "ACCESS": "Accedir a les meves dades",
+    "EXPORT": "Exportar les meves dades",
+    "ERASE": "Suprimir les meves dades",
+    "success": "Hem rebut la teva sol·licitud. Si hi ha dades associades a aquest correu, et respondrem en un màxim d'un mes."
+  },
+  "cookies": {
+    "bannerTitle": "La teva privadesa és el primer",
+    "bannerText": "Fem servir cookies tècniques necessàries. Les cookies d'anàlisi només s'activarien amb el teu permís. Ara mateix aquest web no fa servir cookies d'anàlisi ni de publicitat.",
+    "accept": "Accepta-les totes",
+    "reject": "Rebutja les no essencials",
+    "configure": "Configura",
+    "save": "Desa l'elecció",
+    "necessary": "Necessàries (sempre actives): recorden l'idioma i la sessió.",
+    "analytics": "Anàlisi (no s'usen actualment)",
+    "more": "Més informació"
+  },
+  "certificate": {
+    "title": "Certificat de donació",
+    "annualTitle": "Certificat anual de donacions",
+    "number": "Número",
+    "issuedOn": "Emès el",
+    "entity": "Entitat beneficiària",
+    "donor": "Persona donant",
+    "taxId": "NIF",
+    "address": "Domicili",
+    "intro": "{entity}, amb NIF {entityTaxId}, certifica que ha rebut la donació següent:",
+    "date": "Data de la donació",
+    "amount": "Import",
+    "method": "Forma de pagament",
+    "annualIntro": "{entity}, amb NIF {entityTaxId}, certifica que ha rebut de la persona donant les donacions següents durant l'exercici {year}:",
+    "total": "Total de l'exercici",
+    "verifyWith": "Codi de verificació",
+    "verifyAt": "Pots comprovar l'autenticitat a"
+  },
+  "verify": {
+    "title": "Verificar certificat",
+    "lead": "Introdueix el codi que apareix al certificat.",
+    "code": "Codi de verificació",
+    "check": "Comprova",
+    "valid": "Certificat vàlid.",
+    "invalid": "No existeix cap certificat amb aquest codi."
+  },
+  "a11y": {
+    "button": "Accessibilitat",
+    "title": "Opcions d'accessibilitat",
+    "intro": "Es guarden només en aquest navegador.",
+    "modes": {
+      "epilepsy": {
+        "name": "Mode epilèpsia",
+        "help": "Sense animacions, moviments ni flaixos."
+      },
+      "adhd": {
+        "name": "Mode TDAH",
+        "help": "Menys distraccions: treu decoració i deixa el contingut en una columna."
+      },
+      "easy": {
+        "name": "Lectura fàcil (síndrome de Down)",
+        "help": "Lletra gran, frases curtes i botons grans."
+      },
+      "contrast": {
+        "name": "Alt contrast",
+        "help": "Text i vores més marcats."
+      },
+      "large": {
+        "name": "Text gran",
+        "help": "Augmenta la mida de la lletra."
+      }
+    },
+    "readAloud": "Llegeix la pàgina en veu alta",
+    "stopReading": "Para la lectura",
+    "reset": "Restableix",
+    "close": "Tanca"
+  }
+}

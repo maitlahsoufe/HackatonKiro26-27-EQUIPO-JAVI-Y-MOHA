@@ -1,0 +1,778 @@
+{
+  "meta": {
+    "title": "Fair Play Kids",
+    "description": "Fair Play Kids gives grants, funding and volunteer coaches to children's sports teams with few resources. Donate and get a tax deduction."
+  },
+  "common": {
+    "skip": "Skip to content",
+    "language": "Language",
+    "required": "Required",
+    "send": "Send",
+    "back": "Back",
+    "print": "Print",
+    "yes": "Yes",
+    "no": "No",
+    "errorSummary": "Please check the highlighted fields.",
+    "errorRate": "Too many attempts. Please try again in a few minutes.",
+    "errorServer": "We could not complete the operation. Please try again.",
+    "consentLabel": "I have read and accept the <link>privacy policy</link>.",
+    "firstLayer": "Controller: Fair Play Kids. Purpose: to handle your request. Legal basis: your consent. Recipients: data is not shared unless the law requires it. Rights: access, rectification, erasure, objection, restriction and portability, explained in the privacy policy.",
+    "demoNotice": "Demo prototype. Fictitious organisation and data.",
+    "shareLabel": "I agree that Fair Play Kids shares my contact details with the partner foundations (optional).",
+    "shareHelp": "Only so they can tell you about their activities. You can withdraw it at any time. It is not needed to donate or sign up."
+  },
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "donate": "Donate",
+    "volunteer": "Volunteer",
+    "contact": "Contact",
+    "menu": "Main navigation",
+    "workshops": "Workshops",
+    "impact": "Transparency",
+    "foundations": "Foundations"
+  },
+  "footer": {
+    "legal": "Legal notice",
+    "privacy": "Privacy policy",
+    "cookies": "Cookie policy",
+    "rights": "Your data rights",
+    "cookieSettings": "Cookie settings",
+    "tagline": "No child should miss out on playing for lack of resources.",
+    "navTitle": "Navigation",
+    "legalTitle": "Legal information"
+  },
+  "home": {
+    "title": "No child should miss out on playing",
+    "lead": "Fair Play Kids provides grants, funding and volunteer coaches to teams of children with few resources. Your donation puts a whole team back on the pitch.",
+    "ctaDonate": "Make a donation",
+    "ctaVolunteer": "I want to volunteer",
+    "statsTitle": "Our impact (demo data)",
+    "stats": [
+      {
+        "value": "128",
+        "label": "teams supported"
+      },
+      {
+        "value": "342",
+        "label": "volunteer coaches"
+      },
+      {
+        "value": "2,870",
+        "label": "children playing"
+      },
+      {
+        "value": "€415,000",
+        "label": "in grants awarded"
+      }
+    ],
+    "howTitle": "How we help",
+    "how": [
+      {
+        "title": "Sports equipment",
+        "text": "Kits, balls and boots so every child can step onto the pitch properly equipped.",
+        "alt": "Shirt number 10, boots and a ball"
+      },
+      {
+        "title": "Prosthetics and adapted equipment",
+        "text": "Sports prosthetics, running blades and sports wheelchairs so disability does not stop the game.",
+        "alt": "Sports running prosthesis on an athletics track"
+      },
+      {
+        "title": "Travel",
+        "text": "Buses and meals to reach tournaments and competitions.",
+        "alt": "Bus with children on their way to a tournament"
+      },
+      {
+        "title": "Fees and insurance",
+        "text": "We pay federation licences and insurance so nobody is left out.",
+        "alt": "Sports licence with a green tick"
+      }
+    ],
+    "taxTitle": "Your donation is tax deductible",
+    "eyebrow": "Children's sports charity",
+    "heroAlt": "Three children celebrating with a ball on a football pitch",
+    "trust": [
+      "100% secure payment",
+      "Tax certificate for your donation",
+      "Up to 80% tax relief"
+    ],
+    "howLead": "Your donation goes straight to what a team needs to play.",
+    "impactTitle": "What your donation achieves",
+    "impactLead": "Pick an amount and see what it makes possible.",
+    "impact": [
+      {
+        "amount": "10",
+        "text": "A ball to train with all season"
+      },
+      {
+        "amount": "25",
+        "text": "Sports insurance for one child"
+      },
+      {
+        "amount": "50",
+        "text": "A complete kit for one player"
+      },
+      {
+        "amount": "100",
+        "text": "A team's trip to a tournament"
+      }
+    ],
+    "impactCta": "Donate €{amount}",
+    "storiesTitle": "Stories that move us",
+    "stories": [
+      {
+        "quote": "Thanks to the grant we could join the league. The kids couldn't believe it when they got their shirts.",
+        "name": "Marta R.",
+        "role": "Grassroots team coach"
+      },
+      {
+        "quote": "Giving two hours a week gives me back so much more. Watching the kids improve is priceless.",
+        "name": "Iván S.",
+        "role": "Volunteer coach"
+      },
+      {
+        "quote": "I donated €50 in two minutes and had my tax certificate right away. So easy.",
+        "name": "Carmen L.",
+        "role": "Donor"
+      }
+    ],
+    "storiesNote": "Fictional demo testimonials.",
+    "stepsTitle": "Donating is easy",
+    "steps": [
+      {
+        "title": "Choose an amount",
+        "text": "From €10, once or every month."
+      },
+      {
+        "title": "Pay your way",
+        "text": "Bizum, Google Pay, Apple Pay or bank transfer."
+      },
+      {
+        "title": "Get your certificate",
+        "text": "Valid to deduct your donation in your tax return."
+      }
+    ],
+    "taxText": "We are an entity under Spanish Law 49/2002. You will receive a donation certificate to deduct it in your income tax return.",
+    "taxFlow": [
+      {
+        "label": "You give",
+        "value": "€100"
+      },
+      {
+        "label": "You get back",
+        "value": "€80"
+      },
+      {
+        "label": "It costs you",
+        "value": "€20"
+      }
+    ],
+    "taxNote": "Indicative example for individuals: 80% on the first €250 donated per year. Check the current rules.",
+    "volunteerTitle": "Your time matters too",
+    "volunteerText": "If you can coach, a team is waiting for you. Two hours a week change the season for many children.",
+    "volunteerAlt": "Volunteer coach and two children with a tactics board",
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Is my donation tax deductible?",
+        "a": "Yes. We are an entity under Law 49/2002 and give you a certificate for your tax return."
+      },
+      {
+        "q": "When do I get the certificate?",
+        "a": "As soon as we confirm the payment. With Bizum, Google Pay or Apple Pay it is immediate. With a bank transfer, once we receive the money."
+      },
+      {
+        "q": "Where does the money go?",
+        "a": "To equipment, travel, fees and insurance for grassroots teams. Every donation is recorded and has its certificate."
+      },
+      {
+        "q": "Is my data safe?",
+        "a": "We only ask for the data needed for the certificate and do not share it unless legally required. You can exercise your rights at any time."
+      }
+    ],
+    "finalTitle": "One euro today, a smile on the pitch tomorrow",
+    "finalText": "Join those who already make it possible for thousands of children to play.",
+    "easyRead": {
+      "title": "Easy to understand",
+      "steps": [
+        "We help children play sports.",
+        "You can give money.",
+        "We give you a paper to pay less tax."
+      ]
+    },
+    "inclusionTitle": "Sport for everyone",
+    "inclusionText": "At Fair Play Kids we work so that no child is left out. This website adapts to you too: open the “Accessibility” button to switch on epilepsy, ADHD or easy-read mode.",
+    "inclusionList": [
+      "Physical disability",
+      "Down syndrome",
+      "ADHD",
+      "Epilepsy",
+      "Autism",
+      "Sports prosthetics"
+    ],
+    "inclusionCta": "See inclusive workshops",
+    "exploreTitle": "Discover more",
+    "explore": [
+      {
+        "title": "Workshops",
+        "text": "Inclusive sports activities for children.",
+        "cta": "See workshops"
+      },
+      {
+        "title": "Transparency",
+        "text": "Charts and a map of where each donation goes.",
+        "cta": "See the impact"
+      },
+      {
+        "title": "Foundations",
+        "text": "The organisations we support and how to contact them.",
+        "cta": "See contacts"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projects and aid",
+    "lead": "These are the support lines we fund with donations.",
+    "items": [
+      {
+        "title": "Sports equipment",
+        "text": "Kits, balls and equipment for grassroots teams."
+      },
+      {
+        "title": "Sports prosthetics",
+        "text": "We fund running prosthetics, sports wheelchairs and adaptations for children with disabilities."
+      },
+      {
+        "title": "Travel",
+        "text": "Support to travel to competitions and tournaments."
+      },
+      {
+        "title": "Fees and insurance",
+        "text": "We pay federation licences and sports insurance."
+      },
+      {
+        "title": "Volunteer coaches",
+        "text": "We connect coaches with teams that need them."
+      }
+    ],
+    "requestTitle": "Does your team need help?",
+    "requestLead": "Tell us what you need. We review every request.",
+    "fields": {
+      "teamName": "Team name",
+      "contactName": "Contact person",
+      "email": "Email",
+      "sport": "Sport",
+      "city": "Town or city",
+      "need": "What does the team need?",
+      "amount": "Approximate amount in euros (optional)"
+    },
+    "success": "We have received your request. We will reply by email."
+  },
+  "donate": {
+    "title": "Make a donation",
+    "lead": "Your donation is irrevocable and tax deductible. We need your details to issue the certificate and prepare the Spanish tax form 182.",
+    "sections": {
+      "you": "Your details",
+      "amount": "Amount",
+      "method": "Payment method"
+    },
+    "fields": {
+      "kind": "Donor type",
+      "kindPerson": "Individual",
+      "kindCompany": "Company or organisation",
+      "fullNamePerson": "Full name",
+      "fullNameCompany": "Company name",
+      "taxId": "Tax ID (NIF, NIE or CIF)",
+      "taxIdHelp": "For example 12345678Z. It will appear on the certificate.",
+      "email": "Email",
+      "address": "Tax address",
+      "amount": "Amount in euros",
+      "other": "Other amount",
+      "recurrence": "Frequency",
+      "once": "One time",
+      "monthly": "Every month",
+      "yearly": "Every year",
+      "givenName": "First name",
+      "surname1": "First surname",
+      "surname2": "Second surname",
+      "taxIdPerson": "DNI or NIE",
+      "taxIdPersonHelp": "For example 12345678Z. It appears on the certificate and on form 182.",
+      "taxIdCompany": "CIF",
+      "taxIdCompanyHelp": "For example B12345674. It appears on the certificate and on form 182.",
+      "province": "Province",
+      "provincePlaceholder": "Choose a province",
+      "provinceHelp": "Province of your tax address. The tax agency asks for it on form 182.",
+      "purpose": "Where do you want your donation to go?"
+    },
+    "methods": {
+      "TRANSFER": "Bank transfer",
+      "BIZUM": "Bizum",
+      "GOOGLE_PAY": "Google Pay",
+      "APPLE_PAY": "Apple Pay"
+    },
+    "submit": "Continue",
+    "invalid": {
+      "taxId": "Enter a valid NIF, NIE or CIF.",
+      "email": "Enter a valid email.",
+      "required": "This field is required.",
+      "amount": "Enter an amount between 1 and 100,000 euros.",
+      "consent": "You must accept the privacy policy.",
+      "province": "Choose a province."
+    },
+    "pay": {
+      "title": "Donation payment",
+      "demo": "This is a simulated payment gateway. Nothing is charged.",
+      "summary": "Donation {reference} for {amount} with {method}.",
+      "success": "Simulate successful payment",
+      "fail": "Simulate failed payment"
+    },
+    "status": {
+      "title": "Your donation status",
+      "reference": "Reference",
+      "amount": "Amount",
+      "method": "Payment method",
+      "PENDING": "Pending",
+      "COMPLETED": "Completed",
+      "FAILED": "Failed",
+      "REFUNDED": "Refunded",
+      "thanksCompleted": "Thank you. We have recorded your donation.",
+      "thanksFailed": "The payment was not completed. You can try again.",
+      "transferTitle": "Bank transfer details",
+      "transferIntro": "Make the transfer using this reference. We will confirm the donation when the money arrives, and then you can download the certificate.",
+      "iban": "IBAN",
+      "beneficiary": "Beneficiary",
+      "concept": "Reference",
+      "certificate": "View donation certificate",
+      "certificateLater": "The certificate will be available once the payment is confirmed. Keep this page.",
+      "retry": "Try again",
+      "purpose": "Destination"
+    },
+    "purposes": {
+      "GENERAL": "Where it is needed most",
+      "PROSTHETICS": "Sports prosthetics and adapted equipment",
+      "WORKSHOPS": "Inclusive workshops",
+      "EQUIPMENT": "Sports equipment",
+      "TRAVEL": "Travel",
+      "FEES": "Fees and insurance"
+    },
+    "model182": {
+      "title": "Form 182 for your donation",
+      "intro": "With the details you gave us we prepared your record for form 182 (informative return of donations) for {year}.",
+      "year": "Year",
+      "taxId": "Tax ID",
+      "name": "Surnames and name",
+      "province": "Province",
+      "key": "Key",
+      "percentage": "Deduction %",
+      "amount": "Amount in the year",
+      "nature": "Type",
+      "recurrence": "Recurrence",
+      "natures": {
+        "F": "Individual",
+        "J": "Legal entity"
+      },
+      "recurrences": {
+        "1": "Recurrent donor",
+        "2": "Not recurrent"
+      },
+      "download": "Download form 182 (.txt)",
+      "note": "Indicative file in the AEAT format (250-character records). The entity files form 182 in January of the next year and must check it with the AEAT help program. Demo data.",
+      "incomplete": "Some details (surnames or province) are missing from an earlier donation. Write to us to complete them."
+    }
+  },
+  "volunteer": {
+    "title": "Become a volunteer",
+    "lead": "If you have coaching experience and a qualification, you can help a team that needs it.",
+    "fields": {
+      "fullName": "Full name",
+      "email": "Email",
+      "phone": "Phone (optional)",
+      "sport": "Sport you can coach",
+      "city": "Town or city",
+      "availability": "Availability (days and hours)",
+      "experience": "Experience (optional)",
+      "taxId": "DNI or NIE",
+      "taxIdHelp": "We use it to check your identity and qualification.",
+      "birthDate": "Date of birth",
+      "birthDateHelp": "Only adults can volunteer.",
+      "qualification": "Type of qualification",
+      "qualificationDetail": "Name of your qualification",
+      "qualificationDetailHelp": "For example: Basketball sports technician, level 1.",
+      "confirmAdult": "I declare that I am over 18.",
+      "confirmDegree": "I declare that I hold the stated qualification and will provide the document that proves it.",
+      "confirmClearance": "I commit to providing the certificate of no sexual offences."
+    },
+    "success": "Thank you. We have received your application and will contact you.",
+    "requirementsTitle": "Requirements",
+    "requirements": [
+      "Be at least 18 years old.",
+      "Hold a qualification related to sport, education or health.",
+      "Provide the certificate of no sexual offences (Registro Central de Delincuentes Sexuales) before starting, as the law requires to work with minors.",
+      "Commit for at least one season. We give you basic first-aid training."
+    ],
+    "qualifications": {
+      "COACH": "Sports technician (official qualification)",
+      "PHYSICAL_EDUCATION": "Sport science degree or PE teaching degree",
+      "PHYSIO": "Physiotherapy",
+      "PSYCHOLOGY": "Psychology",
+      "EDUCATION": "Social education, teaching or another education degree",
+      "OTHER": "Other related qualification"
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "lead": "Write to us and we will reply as soon as possible.",
+    "fields": {
+      "fullName": "Full name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message"
+    },
+    "success": "Message sent. Thank you for writing to us."
+  },
+  "rights": {
+    "title": "Your data rights",
+    "lead": "You can ask for access, export or erasure of your data. We will verify your identity before replying. For tax reasons we keep certified donation records for the legal period.",
+    "email": "Email you donated with",
+    "type": "What do you want to request?",
+    "ACCESS": "Access my data",
+    "EXPORT": "Export my data",
+    "ERASE": "Erase my data",
+    "success": "We have received your request. If there is data linked to that email, we will reply within one month."
+  },
+  "cookies": {
+    "bannerTitle": "Your privacy comes first",
+    "bannerText": "We use necessary technical cookies. Analytics cookies would only be enabled with your permission. Right now this site uses no analytics or advertising cookies.",
+    "accept": "Accept all",
+    "reject": "Reject non-essential",
+    "configure": "Configure",
+    "save": "Save choice",
+    "necessary": "Necessary (always on): remember language and session.",
+    "analytics": "Analytics (not currently used)",
+    "more": "More information"
+  },
+  "certificate": {
+    "title": "Donation certificate",
+    "annualTitle": "Annual donation certificate",
+    "number": "Number",
+    "issuedOn": "Issued on",
+    "entity": "Beneficiary entity",
+    "donor": "Donor",
+    "taxId": "Tax ID",
+    "address": "Address",
+    "intro": "{entity}, tax ID {entityTaxId}, certifies that it has received the following donation:",
+    "date": "Donation date",
+    "amount": "Amount",
+    "method": "Payment method",
+    "text1": "The certifying entity is among the beneficiary entities of patronage regulated in title III of Spanish Law 49/2002 of 23 December on the tax regime of non-profit organisations and tax incentives for patronage.",
+    "text2": "The donation is irrevocable, in accordance with article 24 of Law 49/2002.",
+    "annualIntro": "{entity}, tax ID {entityTaxId}, certifies that it has received the following donations from the donor during the fiscal year {year}:",
+    "total": "Total for the year",
+    "verifyWith": "Verification code",
+    "verifyAt": "You can check authenticity at",
+    "demo": "Demo document with fictitious data. No tax validity."
+  },
+  "verify": {
+    "title": "Verify certificate",
+    "lead": "Enter the code shown on the certificate.",
+    "code": "Verification code",
+    "check": "Check",
+    "valid": "Valid certificate.",
+    "invalid": "No certificate exists with that code.",
+    "data": "Number {number}, issued on {date}. Donor tax ID: {taxId}. Amount: {amount}."
+  },
+  "legal": {
+    "draftNotice": "Indicative text generated as a draft. A legal professional must review it before production use.",
+    "updated": "Document version",
+    "notice": {
+      "title": "Legal notice",
+      "sections": [
+        {
+          "h": "Site owner",
+          "p": "This website belongs to Fair Play Kids (a fictitious demo organisation), tax ID G12345674, address Calle Demo 1, 28000 Madrid, Spain. Contact: info@fairplaykids.example."
+        },
+        {
+          "h": "Purpose",
+          "p": "To inform about the organisation's activity, receive donations, and manage volunteer applications and aid requests from sports teams."
+        },
+        {
+          "h": "Intellectual property",
+          "p": "The site content belongs to the organisation or is used under licence. Reproduction without authorisation is not allowed, except for personal use."
+        },
+        {
+          "h": "Liability",
+          "p": "The organisation tries to keep information correct and up to date but does not guarantee the absence of errors or uninterrupted service."
+        },
+        {
+          "h": "Applicable law",
+          "p": "This website is governed by Spanish law, in particular Law 34/2002 (LSSI-CE). Courts of the organisation's address are competent unless the law sets another jurisdiction."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "sections": [
+        {
+          "h": "Data controller",
+          "p": "Fair Play Kids, tax ID G12345674, Calle Demo 1, 28000 Madrid. Contact: privacidad@fairplaykids.example."
+        },
+        {
+          "h": "What data we process and why",
+          "p": "Donations: name or company name, tax ID, tax address, email, amount, payment method and date. We use them to record the donation and issue the tax certificate. Volunteering: name, email, phone, sport, town, availability and experience, to manage your application. Contact and team requests: the data you send us, to reply to you."
+        },
+        {
+          "h": "Legal basis",
+          "p": "Your consent (art. 6.1.a GDPR) for volunteering, contact and team requests. Performance of the donation and compliance with legal tax obligations (art. 6.1.b and 6.1.c GDPR, Law 49/2002 and model 182 rules) for donations."
+        },
+        {
+          "h": "Retention",
+          "p": "Donation data is kept for the period required by tax and commercial law. Other data is kept while needed to handle your request and then blocked for the limitation periods."
+        },
+        {
+          "h": "Recipients",
+          "p": "We do not share data with third parties, except with the tax authority when the law requires it. Payment providers act as processors or independent controllers of payment data. We do not process card data on our servers. If you tick the optional checkbox, we will share your name and email with the partner foundations on the foundations page, only so they can tell you about their activities. You can withdraw that consent at any time."
+        },
+        {
+          "h": "Your rights",
+          "p": "You can exercise your rights of access, rectification, erasure, objection, restriction and portability from the data rights page or by writing to the contact above. If you disagree, you can complain to the Spanish Data Protection Agency (aepd.es)."
+        },
+        {
+          "h": "Minors",
+          "p": "The forms are intended for people over 14."
+        },
+        {
+          "h": "Security",
+          "p": "We apply reasonable technical and organisational measures: encrypted connection, restricted access and hashed passwords."
+        },
+        {
+          "h": "Form 182 and tax obligations",
+          "p": "With your donation details (tax ID, surnames and name, province, amount and date) we prepare your record for form 182, which the entity files with the tax agency. Legal basis: legal obligation (Law 49/2002 and form 182 rules). You can download your record from the status page of your donation."
+        },
+        {
+          "h": "Volunteering and workshops",
+          "p": "To volunteer we ask for DNI or NIE, date of birth (adults only) and your qualification, and we will ask for the certificate of no sexual offences. We use them only to assess your application. Workshops are booked by a responsible adult and we only ask for the child's age."
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Cookie policy",
+      "sections": [
+        {
+          "h": "What they are",
+          "p": "Cookies are small files stored on your device when you visit a website."
+        },
+        {
+          "h": "Cookies we use",
+          "p": "NEXT_LOCALE (technical, 1 year): remembers your language. cookie_consent (technical, 6 months): stores your cookie choice. admin_session (technical, authorised staff only, 8 hours): keeps the admin panel session. Your accessibility preferences are also stored in the browser's local storage (key fpk-a11y) and are not sent to the server."
+        },
+        {
+          "h": "Analytics and advertising cookies",
+          "p": "This site does not use analytics or advertising cookies. If added, they would only be enabled after your consent."
+        },
+        {
+          "h": "How to change your choice",
+          "p": "You can change your choice at any time from the \"Cookie settings\" link in the footer, or delete cookies in your browser."
+        }
+      ]
+    }
+  },
+  "a11y": {
+    "button": "Accessibility",
+    "title": "Accessibility options",
+    "intro": "They are saved only in this browser.",
+    "modes": {
+      "epilepsy": {
+        "name": "Epilepsy mode",
+        "help": "No animations, movement or flashes."
+      },
+      "adhd": {
+        "name": "ADHD mode",
+        "help": "Fewer distractions: removes decoration and keeps content in one column."
+      },
+      "easy": {
+        "name": "Easy read (Down syndrome)",
+        "help": "Large text, short sentences, big buttons and a step summary."
+      },
+      "contrast": {
+        "name": "High contrast",
+        "help": "Stronger text and borders."
+      },
+      "large": {
+        "name": "Large text",
+        "help": "Increases the font size."
+      }
+    },
+    "readAloud": "Read the page aloud",
+    "stopReading": "Stop reading",
+    "reset": "Reset",
+    "close": "Close"
+  },
+  "workshops": {
+    "title": "Inclusive workshops",
+    "lead": "Sports activities designed so every child takes part in their own way. All have trained instructors and adapted equipment.",
+    "audience": "For",
+    "when": "When",
+    "where": "Where",
+    "seats": "Places",
+    "signupTitle": "Sign up for a workshop",
+    "signupLead": "A responsible adult makes the registration. We only ask for the child's age.",
+    "fields": {
+      "workshop": "Workshop",
+      "guardianName": "Name of the responsible adult",
+      "email": "Email",
+      "phone": "Phone (optional)",
+      "childAge": "Child's age",
+      "childAgeHelp": "Between 3 and 18 years."
+    },
+    "success": "We received the registration. We will write to confirm the place.",
+    "items": [
+      {
+        "id": "wheelchair-basket",
+        "title": "Wheelchair basketball",
+        "text": "A first taste of adapted basketball. We provide the sports wheelchairs.",
+        "audience": "Ages 8 to 14, with or without a physical disability",
+        "when": "Saturdays, 10:00 to 12:00",
+        "where": "Demo Sports Centre, Madrid",
+        "seats": "12 places"
+      },
+      {
+        "id": "inclusive-football",
+        "title": "Inclusive football",
+        "text": "Mixed teams where everyone plays, with adapted rules and trained coaches.",
+        "audience": "Ages 7 to 12",
+        "when": "Sundays, 11:00 to 13:00",
+        "where": "Demo Municipal Pitch, Valencia",
+        "seats": "20 places"
+      },
+      {
+        "id": "calm-sports",
+        "title": "Calm sport (ADHD)",
+        "text": "Sessions with visual routines, active breaks and few stimuli to support attention and self-regulation.",
+        "audience": "Ages 6 to 12, with or without ADHD",
+        "when": "Tuesdays and Thursdays, 17:30 to 18:30",
+        "where": "Demo Gym, Barcelona",
+        "seats": "10 places"
+      },
+      {
+        "id": "easy-athletics",
+        "title": "Easy-read athletics (Down syndrome)",
+        "text": "Circuits with pictograms and step-by-step explanations, each child at their own pace.",
+        "audience": "Ages 8 to 16, with or without Down syndrome",
+        "when": "Wednesdays, 17:00 to 18:30",
+        "where": "Demo Track, Seville",
+        "seats": "12 places"
+      },
+      {
+        "id": "prosthetics-run",
+        "title": "Running with prosthetics",
+        "text": "Workshop with orthopaedic technicians: try running blades and learn running technique.",
+        "audience": "Ages 10 to 18, with or without a prosthesis",
+        "when": "One Saturday a month, 10:00 to 13:00",
+        "where": "Demo Track, Bilbao",
+        "seats": "8 places"
+      },
+      {
+        "id": "epilepsy-safe",
+        "title": "Safe sport with epilepsy",
+        "text": "Activities without strobe lights and with staff trained in first aid.",
+        "audience": "Ages 7 to 14, with or without epilepsy",
+        "when": "Fridays, 17:00 to 18:30",
+        "where": "Demo Hall, A Coruña",
+        "seats": "10 places"
+      }
+    ]
+  },
+  "foundations": {
+    "title": "Foundations we support",
+    "lead": "We work with organisations that support children with disabilities. You can contact them directly.",
+    "demo": "Fictitious demo organisations and contacts",
+    "shareNote": "We only share your data with these foundations if you accept the optional checkbox in the forms.",
+    "privacyLink": "Privacy policy",
+    "items": [
+      {
+        "name": "Fundación Paso a Paso",
+        "focus": "Sports prosthetics and orthotics",
+        "text": "Adapts running prosthetics and sports wheelchairs for children.",
+        "city": "Madrid",
+        "email": "contacto@pasoapaso.example",
+        "phone": "+34 900 000 101",
+        "web": "www.pasoapaso.example"
+      },
+      {
+        "name": "Asociación Sin Límites 21",
+        "focus": "Down syndrome",
+        "text": "Easy-read sports programmes and support for families.",
+        "city": "Valencia",
+        "email": "hola@sinlimites21.example",
+        "phone": "+34 900 000 102",
+        "web": "www.sinlimites21.example"
+      },
+      {
+        "name": "Fundación Foco TDAH",
+        "focus": "ADHD",
+        "text": "Guidance for families and coach training on attention and self-regulation.",
+        "city": "Barcelona",
+        "email": "info@focotdah.example",
+        "phone": "+34 900 000 103",
+        "web": "www.focotdah.example"
+      },
+      {
+        "name": "Fundación Luz Segura",
+        "focus": "Epilepsy",
+        "text": "First-aid training and safe-sport protocols.",
+        "city": "Sevilla",
+        "email": "contacto@luzsegura.example",
+        "phone": "+34 900 000 104",
+        "web": "www.luzsegura.example"
+      },
+      {
+        "name": "Asociación Ruedas Libres",
+        "focus": "Wheelchair sports",
+        "text": "Adapted basketball and athletics clubs for children.",
+        "city": "Bilbao",
+        "email": "club@ruedaslibres.example",
+        "phone": "+34 900 000 105",
+        "web": "www.ruedaslibres.example"
+      },
+      {
+        "name": "Fundación Mirada Inclusiva",
+        "focus": "Autism and inclusion",
+        "text": "Sports activities with visual supports and quiet spaces.",
+        "city": "A Coruña",
+        "email": "info@miradainclusiva.example",
+        "phone": "+34 900 000 106",
+        "web": "www.miradainclusiva.example"
+      }
+    ]
+  },
+  "impact": {
+    "title": "Transparency: where it comes from and where it goes",
+    "lead": "Figures for {year}: how much we received, what we used it for and in which regions.",
+    "demo": "Fictitious demo data",
+    "kpiRaised": "raised",
+    "kpiTeams": "teams supported",
+    "kpiRegions": "territories",
+    "kpiDirect": "goes straight to projects",
+    "monthlyTitle": "Donations per month, {year}",
+    "purposeTitle": "Where the donations go",
+    "mapTitle": "Destination map by region",
+    "mapLead": "Each square is an autonomous community. The darker, the more funds received.",
+    "legendLow": "Less",
+    "legendHigh": "More",
+    "showTable": "Show the data as a table",
+    "region": "Region",
+    "funds": "Funds received",
+    "teams": "Teams",
+    "teamsCount": "{count, plural, one {# team} other {# teams}}",
+    "cta": "I want to donate"
+  },
+  "admin": {
+    "model182Title": "Form 182",
+    "model182Text": "Download the file for the year with all donors (250-character records, AEAT format). Check it with the AEAT help program before filing.",
+    "model182Hint": "The contact person and phone are included in form 182.",
+    "contactPerson": "Contact person (surnames and name)",
+    "contactPhone": "Contact phone",
+    "exportM182": "Download form 182 (.txt)"
+  }
+}

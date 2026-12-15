@@ -1,0 +1,439 @@
+{
+  "meta": {
+    "description": "Fair Play Kids-ek diru-laguntzak, laguntzak eta entrenatzaile boluntarioak ematen dizkie baliabide gutxiko haurren kirol taldeei. Eman dohaintza eta kendu zergetan."
+  },
+  "common": {
+    "skip": "Joan edukira",
+    "language": "Hizkuntza",
+    "required": "Derrigorrezkoa",
+    "send": "Bidali",
+    "back": "Atzera",
+    "print": "Inprimatu",
+    "errorSummary": "Berrikusi markatutako eremuak.",
+    "errorRate": "Saiakera gehiegi. Saiatu berriro minutu batzuk barru.",
+    "errorServer": "Ezin izan dugu eragiketa burutu. Saiatu berriro.",
+    "consentLabel": "<link>Pribatutasun-politika</link> irakurri dut eta onartzen dut.",
+    "firstLayer": "Arduraduna: Fair Play Kids. Helburua: zure eskaera kudeatzea. Oinarri juridikoa: zure baimena. Hartzaileak: datuak ez dira lagatzen, legez beharrezkoa bada izan ezik. Eskubideak: sarbidea, zuzenketa, ezabatzea, aurkaratzea, mugatzea eta eramangarritasuna, pribatutasun-politikan.",
+    "demoNotice": "Demo prototipoa. Erakunde eta datu fikziozkoak.",
+    "shareLabel": "Onartzen dut Fair Play Kids-ek nire harremanetarako datuak lankide diren fundazioekin partekatzea (aukerakoa).",
+    "shareHelp": "Beren jardueren berri emateko soilik. Baimena nahi duzunean kendu dezakezu."
+  },
+  "nav": {
+    "home": "Hasiera",
+    "projects": "Proiektuak",
+    "donate": "Eman dohaintza",
+    "volunteer": "Boluntariotza",
+    "contact": "Kontaktua",
+    "menu": "Nabigazio nagusia",
+    "workshops": "Tailerrak",
+    "impact": "Gardentasuna",
+    "foundations": "Fundazioak"
+  },
+  "footer": {
+    "legal": "Lege-oharra",
+    "privacy": "Pribatutasun-politika",
+    "cookies": "Cookien politika",
+    "rights": "Zure datuen eskubideak",
+    "cookieSettings": "Cookieak konfiguratu",
+    "tagline": "Baliabide faltagatik haurrik ez dadila jolasik gabe gelditu.",
+    "navTitle": "Nabigazioa",
+    "legalTitle": "Lege-informazioa"
+  },
+  "home": {
+    "title": "Haurrik ez dadila jolasik gabe gelditu",
+    "lead": "Fair Play Kids-en diru-laguntzak, laguntza ekonomikoak eta entrenatzaile boluntarioak ematen dizkiegu baliabide gutxiko haurren taldeei. Zure dohaintzarekin, talde oso bat itzultzen da zelaira.",
+    "ctaDonate": "Dohaintza egin",
+    "ctaVolunteer": "Boluntario izan nahi dut",
+    "statsTitle": "Gure eragina (demo datuak)",
+    "stats": [
+      {
+        "value": "128",
+        "label": "lagundutako talde"
+      },
+      {
+        "value": "342",
+        "label": "entrenatzaile boluntario"
+      },
+      {
+        "value": "2.870",
+        "label": "jolasten ari diren haur"
+      },
+      {
+        "value": "415.000 €",
+        "label": "emandako laguntzetan"
+      }
+    ],
+    "howTitle": "Nola laguntzen dugun",
+    "how": [
+      {
+        "title": "Kirol materiala",
+        "text": "Ekipamenduak, baloiak eta botak, haur bakoitzak behar duenarekin pisatu dezan zelaia.",
+        "alt": "10 zenbakidun elastikoa, botak eta baloi bat"
+      },
+      {
+        "title": "Protesiak eta material egokitua",
+        "text": "Kirol-protesiak, lasterketa-xaflak eta kirol-aulkiak, desgaitasunak jolasa eten ez dezan.",
+        "alt": "Lasterketa-protesia atletismo-pista batean"
+      },
+      {
+        "title": "Joan-etorriak",
+        "text": "Autobusak eta dietak txapelketetara eta lehiaketetara iristeko.",
+        "alt": "Autobusa haurrekin txapelketa baterako bidean"
+      },
+      {
+        "title": "Kuotak eta aseguruak",
+        "text": "Federazio-lizentziak eta aseguruak ordaintzen ditugu, inor kanpoan geratu ez dadin.",
+        "alt": "Kirol-lizentzia ikus-bat berdearekin"
+      }
+    ],
+    "taxTitle": "Zure dohaintza kengarria da",
+    "eyebrow": "Haurren kirol GKEa",
+    "heroAlt": "Hiru haur baloi batekin ospatzen futbol-zelai batean",
+    "trust": [
+      "% 100 ordainketa segurua",
+      "Zure dohaintzaren ziurtagiri fiskala",
+      "% 80ra arteko kenkaria"
+    ],
+    "howLead": "Zure dohaintza talde batek jolasteko behar duenera doa zuzenean.",
+    "impactTitle": "Zure dohaintzak lortzen duena",
+    "impactLead": "Aukeratu zenbateko bat eta ikusi zer ahalbidetzen duen.",
+    "impact": [
+      {
+        "amount": "10",
+        "text": "Denboraldi osoan entrenatzeko baloi bat"
+      },
+      {
+        "amount": "25",
+        "text": "Haur baten kirol-asegurua"
+      },
+      {
+        "amount": "50",
+        "text": "Jokalari baten ekipamendu osoa"
+      },
+      {
+        "amount": "100",
+        "text": "Talde baten joan-etorria txapelketara"
+      }
+    ],
+    "impactCta": "{amount} € eman",
+    "storiesTitle": "Mugitzen gaituzten istorioak",
+    "stories": [
+      {
+        "quote": "Laguntzari esker ligan izena eman genuen. Mutikoek ez zuten sinesten elastikoak jaso zituztenean.",
+        "name": "Marta R.",
+        "role": "Base-talde bateko entrenatzailea"
+      },
+      {
+        "quote": "Astean bi ordu emateak askoz gehiago ematen dit. Haurrak hobetzen ikustea ez da prezio gabekoa.",
+        "name": "Iván S.",
+        "role": "Entrenatzaile boluntarioa"
+      },
+      {
+        "quote": "50 € eman nituen bi minututan eta errentarako ziurtagiria jada banuen. Oso erraza.",
+        "name": "Carmen L.",
+        "role": "Dohaintza-egilea"
+      }
+    ],
+    "storiesNote": "Demostraziorako lekukotasun fikziozkoak.",
+    "stepsTitle": "Dohaintza egitea erraza da",
+    "steps": [
+      {
+        "title": "Aukeratu zenbatekoa",
+        "text": "10 €-tik aurrera, behin edo hilero."
+      },
+      {
+        "title": "Ordaindu nahi duzun bezala",
+        "text": "Bizum, Google Pay, Apple Pay edo transferentzia."
+      },
+      {
+        "title": "Jaso zure ziurtagiria",
+        "text": "Dohaintza errenta-aitorpenean kentzeko balioduna."
+      }
+    ],
+    "taxText": "49/2002 Legearen mende dagoen erakundea gara. Dohaintza-ziurtagiria jasoko duzu PFEZean kentzeko.",
+    "taxFlow": [
+      {
+        "label": "Ematen duzu",
+        "value": "100 €"
+      },
+      {
+        "label": "Berreskuratzen duzu",
+        "value": "80 €"
+      },
+      {
+        "label": "Zuri kostatzen zaizu",
+        "value": "20 €"
+      }
+    ],
+    "taxNote": "Adibide orientagarria pertsona fisikoentzat: urtean emandako lehen 250 €-en % 80. Kontsultatu indarreko araudia.",
+    "volunteerTitle": "Zure denborak ere balio du",
+    "volunteerText": "Entrenatzen badakizu, talde bat zain dago. Astean bi ordu nahikoak dira haur askoren denboraldia aldatzeko.",
+    "volunteerAlt": "Entrenatzaile boluntarioa eta bi haur taktika-arbel batekin",
+    "faqTitle": "Ohiko galderak",
+    "faq": [
+      {
+        "q": "Nire dohaintza kengarria da?",
+        "a": "Bai. 49/2002 Legearen mende dagoen erakundea gara eta aitorpenerako ziurtagiria ematen dizugu."
+      },
+      {
+        "q": "Noiz jasoko dut ziurtagiria?",
+        "a": "Ordainketa baieztatzen dugunean. Bizum, Google Pay edo Apple Payrekin berehala. Transferentziarekin, dirua jasotzen dugunean."
+      },
+      {
+        "q": "Nora doa dirua?",
+        "a": "Base-taldeen materialera, joan-etorrietara, kuotetara eta aseguruetara. Dohaintza bakoitza erregistratzen da eta bere ziurtagiria du."
+      },
+      {
+        "q": "Nire datuak seguru daude?",
+        "a": "Ziurtagirirako beharrezko datuak soilik eskatzen ditugu eta ez ditugu lagatzen, legez beharrezkoa bada izan ezik. Zure eskubideak nahi duzunean erabil ditzakezu."
+      }
+    ],
+    "finalTitle": "Euro bat gaur, irribarre bat zelaian bihar",
+    "finalText": "Batu milaka haurri jolasten uzten dietenei.",
+    "easyRead": {
+      "title": "Ulertzeko erraza",
+      "steps": [
+        "Haurrei kirola egiten laguntzen diegu.",
+        "Zuk dirua eman dezakezu.",
+        "Zerga gutxiago ordaintzeko paper bat ematen dizugu."
+      ]
+    },
+    "inclusionTitle": "Kirola guztientzat",
+    "inclusionText": "Fair Play Kids-en lan egiten dugu haurrik kanpoan geratu ez dadin. Web honek zuri ere egokitzen zaio: ireki «Irisgarritasuna» botoia epilepsia, ADHD edo irakurketa errazeko modua aktibatzeko.",
+    "inclusionList": [
+      "Desgaitasun fisikoa",
+      "Down sindromea",
+      "ADHD",
+      "Epilepsia",
+      "Autismoa",
+      "Kirol-protesiak"
+    ],
+    "inclusionCta": "Ikusi tailer inklusiboak",
+    "exploreTitle": "Ezagutu gehiago",
+    "explore": [
+      {
+        "title": "Tailerrak",
+        "text": "Haurrentzako kirol jarduera inklusiboak.",
+        "cta": "Ikusi tailerrak"
+      },
+      {
+        "title": "Gardentasuna",
+        "text": "Grafikoak eta dohaintza bakoitza nora doan erakusten duen mapa.",
+        "cta": "Ikusi eragina"
+      },
+      {
+        "title": "Fundazioak",
+        "text": "Laguntzen ditugun erakundeak.",
+        "cta": "Ikusi kontaktuak"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Proiektuak eta laguntzak",
+    "lead": "Dohaintzekin finantzatzen ditugun laguntza-ildoak dira.",
+    "items": [
+      {
+        "title": "Kirol materiala",
+        "text": "Ekipamenduak, baloiak eta materiala base-taldeentzat."
+      },
+      {
+        "title": "Kirol-protesiak",
+        "text": "Lasterketa-protesiak, kirol-aulkiak eta egokitzapenak finantzatzen ditugu desgaitasuna duten haurrentzat."
+      },
+      {
+        "title": "Joan-etorriak",
+        "text": "Lehiaketetara eta txapelketetara joateko laguntzak."
+      },
+      {
+        "title": "Kuotak eta aseguruak",
+        "text": "Federazio-lizentziak eta kirol-aseguruak ordaintzen ditugu."
+      },
+      {
+        "title": "Entrenatzaile boluntarioak",
+        "text": "Entrenatzaileak behar dituzten taldeekin lotzen ditugu."
+      }
+    ],
+    "requestTitle": "Zure taldeak laguntza behar du?",
+    "requestLead": "Kontatu zer behar duzuen. Eskaera guztiak aztertzen ditugu.",
+    "fields": {
+      "teamName": "Taldearen izena",
+      "contactName": "Harremanetarako pertsona",
+      "email": "Posta elektronikoa",
+      "sport": "Kirola",
+      "city": "Herria",
+      "need": "Zer behar du taldeak?",
+      "amount": "Gutxi gorabeherako zenbatekoa euroetan (aukerakoa)"
+    },
+    "success": "Eskaera jaso dugu. Posta bidez erantzungo dizugu."
+  },
+  "donate": {
+    "title": "Egin dohaintza",
+    "lead": "Zure dohaintza itzulezina da eta PFEZean kentzen da. Zure datu fiskalak behar ditugu ziurtagiria igortzeko.",
+    "sections": {
+      "you": "Zure datuak",
+      "amount": "Zenbatekoa",
+      "method": "Ordainketa-modua"
+    },
+    "fields": {
+      "kind": "Dohaintza-egile mota",
+      "kindPerson": "Pertsona fisikoa",
+      "kindCompany": "Enpresa edo erakundea",
+      "fullNamePerson": "Izen-abizenak",
+      "fullNameCompany": "Izen soziala",
+      "taxId": "NAN/IFZ, AIZ edo IFK",
+      "taxIdHelp": "Adibidez 12345678Z. Ziurtagirian agertuko da.",
+      "email": "Posta elektronikoa",
+      "address": "Egoitza fiskala",
+      "amount": "Zenbatekoa euroetan",
+      "other": "Beste zenbateko bat",
+      "recurrence": "Maiztasuna",
+      "once": "Behin bakarrik",
+      "monthly": "Hilero",
+      "yearly": "Urtero"
+    },
+    "methods": {
+      "TRANSFER": "Banku-transferentzia",
+      "BIZUM": "Bizum",
+      "GOOGLE_PAY": "Google Pay",
+      "APPLE_PAY": "Apple Pay"
+    },
+    "submit": "Jarraitu",
+    "invalid": {
+      "taxId": "Sartu baliozko NAN, AIZ edo IFK bat.",
+      "email": "Sartu baliozko posta elektroniko bat.",
+      "required": "Eremu hau derrigorrezkoa da.",
+      "amount": "Sartu 1 eta 100.000 euro arteko zenbatekoa.",
+      "consent": "Pribatutasun-politika onartu behar duzu."
+    },
+    "pay": {
+      "title": "Dohaintzaren ordainketa",
+      "demo": "Hau simulatutako ordainketa-ate bat da. Ez da ezer kobratzen.",
+      "summary": "{reference} dohaintza, {amount}, {method} bidez.",
+      "success": "Simulatu ordainketa zuzena",
+      "fail": "Simulatu ordainketa hutsegitea"
+    },
+    "status": {
+      "title": "Zure dohaintzaren egoera",
+      "reference": "Erreferentzia",
+      "amount": "Zenbatekoa",
+      "method": "Ordainketa-modua",
+      "PENDING": "Zain",
+      "COMPLETED": "Osatua",
+      "FAILED": "Huts egin du",
+      "REFUNDED": "Itzulia",
+      "thanksCompleted": "Eskerrik asko. Zure dohaintza erregistratu dugu.",
+      "thanksFailed": "Ordainketa ez da burutu. Berriro saia zaitezke.",
+      "transferTitle": "Transferentziaren datuak",
+      "transferIntro": "Egin transferentzia kontzeptu honekin. Dirua jasotzen dugunean dohaintza baieztatuko dugu eta orduan ziurtagiria deskargatu ahal izango duzu.",
+      "iban": "IBAN",
+      "beneficiary": "Onuraduna",
+      "concept": "Kontzeptua",
+      "certificate": "Ikusi dohaintza-ziurtagiria",
+      "certificateLater": "Ziurtagiria ordainketa baieztatzen denean egongo da eskuragarri. Gorde orri hau.",
+      "retry": "Saiatu berriro"
+    }
+  },
+  "volunteer": {
+    "title": "Egin zaitez boluntario",
+    "lead": "Entrenatzeko esperientzia baduzu, behar duen talde bati lagun diezaiokezu.",
+    "fields": {
+      "fullName": "Izen-abizenak",
+      "email": "Posta elektronikoa",
+      "phone": "Telefonoa (aukerakoa)",
+      "sport": "Entrena dezakezun kirola",
+      "city": "Herria",
+      "availability": "Eskuragarritasuna (egunak eta orduak)",
+      "experience": "Esperientzia (aukerakoa)"
+    },
+    "success": "Eskerrik asko. Zure eskaera jaso dugu eta zurekin harremanetan jarriko gara."
+  },
+  "contact": {
+    "title": "Kontaktua",
+    "lead": "Idatzi iezaguzu eta lehenbailehen erantzungo dizugu.",
+    "fields": {
+      "fullName": "Izen-abizenak",
+      "email": "Posta elektronikoa",
+      "subject": "Gaia",
+      "message": "Mezua"
+    },
+    "success": "Mezua bidali da. Eskerrik asko idazteagatik."
+  },
+  "rights": {
+    "title": "Zure datuen eskubideak",
+    "lead": "Zure datuetarako sarbidea, esportazioa edo ezabatzea eska dezakezu. Erantzun aurretik zure nortasuna egiaztatuko dugu. Betebehar fiskalagatik, ziurtatutako dohaintzen datuak legezko epean gordeko ditugu.",
+    "email": "Dohaintza egiteko erabili zenuen posta elektronikoa",
+    "type": "Zer eskatu nahi duzu?",
+    "ACCESS": "Nire datuetara sartu",
+    "EXPORT": "Nire datuak esportatu",
+    "ERASE": "Nire datuak ezabatu",
+    "success": "Zure eskaera jaso dugu. Posta horri lotutako daturik badago, hilabeteko epean erantzungo dizugu."
+  },
+  "cookies": {
+    "bannerTitle": "Zure pribatutasuna lehenengo",
+    "bannerText": "Beharrezko cookie teknikoak erabiltzen ditugu. Analisi-cookieak zure baimenarekin bakarrik aktibatuko lirateke. Une honetan webgune honek ez du analisi- edo publizitate-cookierik erabiltzen.",
+    "accept": "Guztiak onartu",
+    "reject": "Funtsezkoak ez direnak baztertu",
+    "configure": "Konfiguratu",
+    "save": "Aukera gorde",
+    "necessary": "Beharrezkoak (beti aktibo): hizkuntza eta saioa gogoratzen dituzte.",
+    "analytics": "Analisia (gaur egun ez da erabiltzen)",
+    "more": "Informazio gehiago"
+  },
+  "certificate": {
+    "title": "Dohaintza-ziurtagiria",
+    "annualTitle": "Dohaintzen urteko ziurtagiria",
+    "number": "Zenbakia",
+    "issuedOn": "Igorpen-data",
+    "entity": "Erakunde onuraduna",
+    "donor": "Dohaintza-egilea",
+    "taxId": "IFZ",
+    "address": "Helbidea",
+    "intro": "{entity}, {entityTaxId} IFZ duena, ziurtatzen du honako dohaintza jaso duela:",
+    "date": "Dohaintzaren data",
+    "amount": "Zenbatekoa",
+    "method": "Ordainketa-modua",
+    "annualIntro": "{entity}, {entityTaxId} IFZ duena, ziurtatzen du dohaintza-egilearen honako dohaintzak jaso dituela {year} ekitaldian:",
+    "total": "Ekitaldiaren guztizkoa",
+    "verifyWith": "Egiaztapen-kodea",
+    "verifyAt": "Benetakotasuna hemen egiaztatu dezakezu:"
+  },
+  "verify": {
+    "title": "Ziurtagiria egiaztatu",
+    "lead": "Sartu ziurtagirian agertzen den kodea.",
+    "code": "Egiaztapen-kodea",
+    "check": "Egiaztatu",
+    "valid": "Baliozko ziurtagiria.",
+    "invalid": "Ez dago kode horrekin ziurtagiririk."
+  },
+  "a11y": {
+    "button": "Irisgarritasuna",
+    "title": "Irisgarritasun aukerak",
+    "intro": "Nabigatzaile honetan soilik gordetzen dira.",
+    "modes": {
+      "epilepsy": {
+        "name": "Epilepsia modua",
+        "help": "Animaziorik, mugimendurik edo distirarik gabe."
+      },
+      "adhd": {
+        "name": "ADHD modua",
+        "help": "Distrakzio gutxiago: apaingarriak kendu eta edukia zutabe bakarrean."
+      },
+      "easy": {
+        "name": "Irakurketa erraza (Down sindromea)",
+        "help": "Letra handia, esaldi laburrak eta botoi handiak."
+      },
+      "contrast": {
+        "name": "Kontraste handia",
+        "help": "Testu eta ertz markatuagoak."
+      },
+      "large": {
+        "name": "Testu handia",
+        "help": "Letra-tamaina handitzen du."
+      }
+    },
+    "readAloud": "Orria ozen irakurri",
+    "stopReading": "Irakurketa gelditu",
+    "reset": "Berrezarri",
+    "close": "Itxi"
+  }
+}

@@ -1,0 +1,819 @@
+{
+  "meta": {
+    "title": "Fair Play Kids",
+    "description": "Fair Play Kids da subvenciones, ayudas y entrenadores voluntarios a equipos deportivos infantiles con pocos recursos. Dona y desgrava."
+  },
+  "common": {
+    "skip": "Saltar al contenido",
+    "language": "Idioma",
+    "required": "Obligatorio",
+    "send": "Enviar",
+    "back": "Volver",
+    "print": "Imprimir",
+    "yes": "Sí",
+    "no": "No",
+    "errorSummary": "Revisa los campos marcados.",
+    "errorRate": "Demasiados intentos. Inténtalo de nuevo en unos minutos.",
+    "errorServer": "No hemos podido completar la operación. Inténtalo de nuevo.",
+    "consentLabel": "He leído y acepto la <link>política de privacidad</link>.",
+    "firstLayer": "Responsable: Fair Play Kids. Finalidad: gestionar tu solicitud. Base jurídica: tu consentimiento. Destinatarios: no se ceden datos salvo obligación legal. Derechos: acceso, rectificación, supresión, oposición, limitación y portabilidad en la política de privacidad.",
+    "demoNotice": "Prototipo de demostración. Entidad y datos ficticios.",
+    "shareLabel": "Acepto que Fair Play Kids comparta mis datos de contacto con las fundaciones colaboradoras (opcional).",
+    "shareHelp": "Solo para que te informen de sus actividades. Puedes retirar el permiso cuando quieras. No es necesario para donar ni para apuntarte."
+  },
+  "nav": {
+    "home": "Inicio",
+    "projects": "Proyectos",
+    "donate": "Donar",
+    "volunteer": "Voluntariado",
+    "contact": "Contacto",
+    "menu": "Navegación principal",
+    "workshops": "Talleres",
+    "impact": "Transparencia",
+    "foundations": "Fundaciones"
+  },
+  "footer": {
+    "legal": "Aviso legal",
+    "privacy": "Política de privacidad",
+    "cookies": "Política de cookies",
+    "rights": "Tus derechos sobre tus datos",
+    "cookieSettings": "Configurar cookies",
+    "tagline": "Que ningún niño se quede sin jugar por falta de recursos.",
+    "navTitle": "Navegación",
+    "legalTitle": "Información legal"
+  },
+  "home": {
+    "title": "Que ningún niño se quede sin jugar",
+    "lead": "En Fair Play Kids damos subvenciones, ayudas económicas y entrenadores voluntarios a equipos de niños y niñas con pocos recursos. Con tu donación, un equipo entero vuelve al campo.",
+    "ctaDonate": "Hacer una donación",
+    "ctaVolunteer": "Quiero ser voluntario",
+    "statsTitle": "Nuestro impacto (datos de demostración)",
+    "stats": [
+      {
+        "value": "128",
+        "label": "equipos apoyados"
+      },
+      {
+        "value": "342",
+        "label": "entrenadores voluntarios"
+      },
+      {
+        "value": "2.870",
+        "label": "niños y niñas que juegan"
+      },
+      {
+        "value": "415.000 €",
+        "label": "en ayudas concedidas"
+      }
+    ],
+    "howTitle": "Cómo ayudamos",
+    "how": [
+      {
+        "title": "Material deportivo",
+        "text": "Equipaciones, balones y botas para que cada niño pise el campo con lo necesario.",
+        "alt": "Camiseta con el número 10, botas y un balón"
+      },
+      {
+        "title": "Prótesis y material adaptado",
+        "text": "Prótesis deportivas, cuchillas de carrera y sillas de deporte para que la discapacidad no frene el juego.",
+        "alt": "Prótesis deportiva de carrera sobre una pista de atletismo"
+      },
+      {
+        "title": "Desplazamientos",
+        "text": "Autobuses y dietas para llegar a torneos y competiciones.",
+        "alt": "Autobús con niños y niñas camino de un torneo"
+      },
+      {
+        "title": "Cuotas y seguros",
+        "text": "Pagamos licencias federativas y seguros para que nadie se quede fuera.",
+        "alt": "Licencia deportiva con un visto verde"
+      }
+    ],
+    "taxTitle": "Tu donación desgrava",
+    "eyebrow": "ONG deportiva infantil",
+    "heroAlt": "Tres niños y niñas celebrando con un balón en un campo de fútbol",
+    "trust": [
+      "Pago 100 % seguro",
+      "Certificado fiscal de tu donación",
+      "Hasta 80 % de desgravación"
+    ],
+    "howLead": "Tu donación llega directa a lo que un equipo necesita para jugar.",
+    "impactTitle": "Lo que consigue tu donación",
+    "impactLead": "Elige una cantidad y mira lo que hace posible.",
+    "impact": [
+      {
+        "amount": "10",
+        "text": "Un balón para entrenar toda la temporada"
+      },
+      {
+        "amount": "25",
+        "text": "El seguro deportivo de un niño o una niña"
+      },
+      {
+        "amount": "50",
+        "text": "Una equipación completa para un jugador"
+      },
+      {
+        "amount": "100",
+        "text": "El desplazamiento de un equipo a un torneo"
+      }
+    ],
+    "impactCta": "Donar {amount} €",
+    "storiesTitle": "Historias que mueven",
+    "stories": [
+      {
+        "quote": "Gracias a la ayuda pudimos inscribirnos en la liga. Los chicos no se lo creían cuando recibieron las camisetas.",
+        "name": "Marta R.",
+        "role": "Entrenadora de un equipo de base"
+      },
+      {
+        "quote": "Dar dos horas a la semana me devuelve mucho más. Ver a los niños mejorar no tiene precio.",
+        "name": "Iván S.",
+        "role": "Entrenador voluntario"
+      },
+      {
+        "quote": "Doné 50 € en dos minutos y ya tenía el certificado para la renta. Facilísimo.",
+        "name": "Carmen L.",
+        "role": "Donante"
+      }
+    ],
+    "storiesNote": "Testimonios ficticios de demostración.",
+    "stepsTitle": "Donar es fácil",
+    "steps": [
+      {
+        "title": "Elige la cantidad",
+        "text": "Desde 10 €, una vez o cada mes."
+      },
+      {
+        "title": "Paga como prefieras",
+        "text": "Bizum, Google Pay, Apple Pay o transferencia."
+      },
+      {
+        "title": "Recibe tu certificado",
+        "text": "Válido para deducir la donación en tu declaración de la renta."
+      }
+    ],
+    "taxText": "Somos una entidad acogida a la Ley 49/2002. Recibirás un certificado de donación para deducirla en el IRPF.",
+    "taxFlow": [
+      {
+        "label": "Donas",
+        "value": "100 €"
+      },
+      {
+        "label": "Recuperas",
+        "value": "80 €"
+      },
+      {
+        "label": "Te cuesta",
+        "value": "20 €"
+      }
+    ],
+    "taxNote": "Ejemplo orientativo para personas físicas: 80 % en los primeros 250 € donados al año. Consulta la normativa vigente.",
+    "volunteerTitle": "Tu tiempo también vale",
+    "volunteerText": "Si sabes entrenar, un equipo te espera. Dos horas a la semana cambian la temporada de muchos niños.",
+    "volunteerAlt": "Entrenador voluntario y dos niños con una pizarra táctica",
+    "faqTitle": "Preguntas frecuentes",
+    "faq": [
+      {
+        "q": "¿Mi donación desgrava?",
+        "a": "Sí. Somos una entidad acogida a la Ley 49/2002 y te damos un certificado para tu declaración."
+      },
+      {
+        "q": "¿Cuándo recibo el certificado?",
+        "a": "En cuanto confirmamos el cobro. Con Bizum, Google Pay o Apple Pay es inmediato. Con transferencia, cuando recibimos el dinero."
+      },
+      {
+        "q": "¿A dónde va el dinero?",
+        "a": "A material, desplazamientos, cuotas y seguros de equipos de base. Cada donación queda registrada y tiene su certificado."
+      },
+      {
+        "q": "¿Mis datos están seguros?",
+        "a": "Solo pedimos los datos necesarios para el certificado y no los cedemos salvo obligación legal. Puedes ejercer tus derechos cuando quieras."
+      }
+    ],
+    "finalTitle": "Un euro hoy, una sonrisa en el campo mañana",
+    "finalText": "Únete a quienes ya hacen posible que miles de niños jueguen.",
+    "easyRead": {
+      "title": "Fácil de entender",
+      "steps": [
+        "Ayudamos a niños y niñas a hacer deporte.",
+        "Tú puedes dar dinero.",
+        "Te damos un papel para pagar menos impuestos."
+      ]
+    },
+    "inclusionTitle": "Deporte para todos y todas",
+    "inclusionText": "En Fair Play Kids trabajamos para que ningún niño ni niña se quede fuera. Esta web también se adapta a ti: abre el botón «Accesibilidad» para activar el modo epilepsia, TDAH o lectura fácil.",
+    "inclusionList": [
+      "Discapacidad física",
+      "Síndrome de Down",
+      "TDAH",
+      "Epilepsia",
+      "Autismo",
+      "Prótesis deportivas"
+    ],
+    "inclusionCta": "Ver talleres inclusivos",
+    "exploreTitle": "Descubre más",
+    "explore": [
+      {
+        "title": "Talleres",
+        "text": "Actividades deportivas inclusivas para niños y niñas.",
+        "cta": "Ver talleres"
+      },
+      {
+        "title": "Transparencia",
+        "text": "Gráficas y un mapa de a dónde va cada donación.",
+        "cta": "Ver el impacto"
+      },
+      {
+        "title": "Fundaciones",
+        "text": "Las entidades a las que apoyamos y cómo contactarlas.",
+        "cta": "Ver contactos"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Proyectos y ayudas",
+    "lead": "Estas son las líneas de apoyo que financiamos con las donaciones.",
+    "items": [
+      {
+        "title": "Material deportivo",
+        "text": "Equipaciones, balones y material para equipos de base."
+      },
+      {
+        "title": "Prótesis deportivas",
+        "text": "Financiamos prótesis de carrera, sillas de deporte y adaptaciones para niños y niñas con discapacidad."
+      },
+      {
+        "title": "Desplazamientos",
+        "text": "Ayudas para viajar a competiciones y torneos."
+      },
+      {
+        "title": "Cuotas y seguros",
+        "text": "Pagamos licencias federativas y seguros deportivos."
+      },
+      {
+        "title": "Entrenadores voluntarios",
+        "text": "Conectamos entrenadores con equipos que los necesitan."
+      }
+    ],
+    "requestTitle": "¿Tu equipo necesita ayuda?",
+    "requestLead": "Cuéntanos qué necesitáis. Revisamos cada solicitud.",
+    "fields": {
+      "teamName": "Nombre del equipo",
+      "contactName": "Persona de contacto",
+      "email": "Correo electrónico",
+      "sport": "Deporte",
+      "city": "Localidad",
+      "need": "¿Qué necesita el equipo?",
+      "amount": "Importe orientativo en euros (opcional)"
+    },
+    "success": "Hemos recibido la solicitud. Te responderemos por correo."
+  },
+  "donate": {
+    "title": "Haz una donación",
+    "lead": "Tu donación es irrevocable y desgrava en el IRPF. Necesitamos tus datos para emitir el certificado y preparar el modelo 182 de Hacienda.",
+    "sections": {
+      "you": "Tus datos",
+      "amount": "Importe",
+      "method": "Forma de pago"
+    },
+    "fields": {
+      "kind": "Tipo de donante",
+      "kindPerson": "Persona física",
+      "kindCompany": "Empresa o entidad",
+      "fullNamePerson": "Nombre y apellidos",
+      "fullNameCompany": "Razón social",
+      "taxId": "NIF, NIE o CIF",
+      "taxIdHelp": "Por ejemplo 12345678Z. Aparecerá en el certificado.",
+      "email": "Correo electrónico",
+      "address": "Domicilio fiscal",
+      "amount": "Importe en euros",
+      "other": "Otra cantidad",
+      "recurrence": "Frecuencia",
+      "once": "Una sola vez",
+      "monthly": "Cada mes",
+      "yearly": "Cada año",
+      "givenName": "Nombre",
+      "surname1": "Primer apellido",
+      "surname2": "Segundo apellido",
+      "taxIdPerson": "DNI o NIE",
+      "taxIdPersonHelp": "Por ejemplo 12345678Z. Aparece en el certificado y en el modelo 182.",
+      "taxIdCompany": "CIF",
+      "taxIdCompanyHelp": "Por ejemplo B12345674. Aparece en el certificado y en el modelo 182.",
+      "province": "Provincia",
+      "provincePlaceholder": "Elige una provincia",
+      "provinceHelp": "Provincia de tu domicilio fiscal. Hacienda la pide en el modelo 182.",
+      "purpose": "¿A qué quieres destinar tu donación?"
+    },
+    "methods": {
+      "TRANSFER": "Transferencia bancaria",
+      "BIZUM": "Bizum",
+      "GOOGLE_PAY": "Google Pay",
+      "APPLE_PAY": "Apple Pay"
+    },
+    "submit": "Continuar",
+    "invalid": {
+      "taxId": "Introduce un NIF, NIE o CIF válido.",
+      "email": "Introduce un correo válido.",
+      "required": "Este campo es obligatorio.",
+      "amount": "Introduce un importe entre 1 y 100.000 euros.",
+      "consent": "Debes aceptar la política de privacidad.",
+      "province": "Elige una provincia."
+    },
+    "pay": {
+      "title": "Pago de la donación",
+      "demo": "Esta es una pasarela simulada. No se cobra nada.",
+      "summary": "Donación {reference} por {amount} con {method}.",
+      "success": "Simular pago correcto",
+      "fail": "Simular pago fallido"
+    },
+    "status": {
+      "title": "Estado de tu donación",
+      "reference": "Referencia",
+      "amount": "Importe",
+      "method": "Forma de pago",
+      "PENDING": "Pendiente",
+      "COMPLETED": "Completada",
+      "FAILED": "Fallida",
+      "REFUNDED": "Devuelta",
+      "thanksCompleted": "Gracias. Hemos registrado tu donación.",
+      "thanksFailed": "El pago no se ha completado. Puedes volver a intentarlo.",
+      "transferTitle": "Datos para la transferencia",
+      "transferIntro": "Haz la transferencia con este concepto. Confirmaremos la donación cuando recibamos el dinero y entonces podrás descargar el certificado.",
+      "iban": "IBAN",
+      "beneficiary": "Beneficiario",
+      "concept": "Concepto",
+      "certificate": "Ver certificado de donación",
+      "certificateLater": "El certificado estará disponible cuando se confirme el pago. Guarda esta página.",
+      "retry": "Volver a intentarlo",
+      "purpose": "Destino"
+    },
+    "purposes": {
+      "GENERAL": "Donde más se necesite",
+      "PROSTHETICS": "Prótesis deportivas y material adaptado",
+      "WORKSHOPS": "Talleres inclusivos",
+      "EQUIPMENT": "Material deportivo",
+      "TRAVEL": "Desplazamientos",
+      "FEES": "Cuotas y seguros"
+    },
+    "model182": {
+      "title": "Modelo 182 de tu donación",
+      "intro": "Con los datos que nos has dado hemos preparado tu registro del modelo 182 (declaración informativa de donativos) del ejercicio {year}.",
+      "year": "Ejercicio",
+      "taxId": "NIF",
+      "name": "Apellidos y nombre",
+      "province": "Provincia",
+      "key": "Clave",
+      "percentage": "% deducción",
+      "amount": "Importe del año",
+      "nature": "Naturaleza",
+      "recurrence": "Recurrencia",
+      "natures": {
+        "F": "Persona física",
+        "J": "Persona jurídica"
+      },
+      "recurrences": {
+        "1": "Donante recurrente",
+        "2": "No recurrente"
+      },
+      "download": "Descargar modelo 182 (.txt)",
+      "note": "Fichero orientativo con el formato de la AEAT (registros de 250 caracteres). La entidad presenta el modelo 182 en enero del año siguiente y debe revisarlo con el programa de ayuda de la AEAT. Datos de demostración.",
+      "incomplete": "Faltan algunos datos (apellidos o provincia) de una donación anterior. Escríbenos para completarlos."
+    }
+  },
+  "volunteer": {
+    "title": "Hazte voluntario",
+    "lead": "Si tienes experiencia entrenando y una titulación, puedes ayudar a un equipo que lo necesita.",
+    "fields": {
+      "fullName": "Nombre y apellidos",
+      "email": "Correo electrónico",
+      "phone": "Teléfono (opcional)",
+      "sport": "Deporte que puedes entrenar",
+      "city": "Localidad",
+      "availability": "Disponibilidad (días y horas)",
+      "experience": "Experiencia (opcional)",
+      "taxId": "DNI o NIE",
+      "taxIdHelp": "Lo usamos para comprobar tu identidad y tu titulación.",
+      "birthDate": "Fecha de nacimiento",
+      "birthDateHelp": "Solo pueden ser voluntarias las personas mayores de edad.",
+      "qualification": "Tipo de titulación",
+      "qualificationDetail": "Nombre de tu titulación",
+      "qualificationDetailHelp": "Por ejemplo: Técnico deportivo de baloncesto, nivel 1.",
+      "confirmAdult": "Declaro que soy mayor de 18 años.",
+      "confirmDegree": "Declaro que tengo la titulación indicada y que aportaré el documento que la acredite.",
+      "confirmClearance": "Me comprometo a aportar el certificado negativo del Registro Central de Delincuentes Sexuales."
+    },
+    "success": "Gracias. Hemos recibido tu solicitud y nos pondremos en contacto contigo.",
+    "requirementsTitle": "Requisitos",
+    "requirements": [
+      "Tener 18 años cumplidos.",
+      "Contar con una titulación relacionada con el deporte, la educación o la salud.",
+      "Aportar el certificado negativo del Registro Central de Delincuentes Sexuales antes de empezar, como exige la ley para trabajar con menores.",
+      "Comprometerte al menos una temporada. Te damos formación básica de primeros auxilios."
+    ],
+    "qualifications": {
+      "COACH": "Técnico/a deportivo (título oficial)",
+      "PHYSICAL_EDUCATION": "Ciencias de la Actividad Física y del Deporte o Magisterio en Educación Física",
+      "PHYSIO": "Fisioterapia",
+      "PSYCHOLOGY": "Psicología",
+      "EDUCATION": "Educación social, Magisterio u otro título educativo",
+      "OTHER": "Otra titulación relacionada"
+    }
+  },
+  "contact": {
+    "title": "Contacto",
+    "lead": "Escríbenos y te responderemos lo antes posible.",
+    "fields": {
+      "fullName": "Nombre y apellidos",
+      "email": "Correo electrónico",
+      "subject": "Asunto",
+      "message": "Mensaje"
+    },
+    "success": "Mensaje enviado. Gracias por escribirnos."
+  },
+  "rights": {
+    "title": "Tus derechos sobre tus datos",
+    "lead": "Puedes pedir acceso, exportación o supresión de tus datos. Comprobaremos tu identidad antes de responder. Por obligación fiscal conservaremos los datos de donaciones certificadas durante el plazo legal.",
+    "email": "Correo electrónico con el que donaste",
+    "type": "Qué quieres pedir",
+    "ACCESS": "Acceder a mis datos",
+    "EXPORT": "Exportar mis datos",
+    "ERASE": "Suprimir mis datos",
+    "success": "Hemos recibido tu solicitud. Si hay datos asociados a ese correo, te responderemos en un máximo de un mes."
+  },
+  "cookies": {
+    "bannerTitle": "Tu privacidad es lo primero",
+    "bannerText": "Usamos cookies técnicas necesarias. Las cookies de análisis solo se activarían con tu permiso. Ahora mismo esta web no usa cookies de análisis ni de publicidad.",
+    "accept": "Aceptar todas",
+    "reject": "Rechazar no esenciales",
+    "configure": "Configurar",
+    "save": "Guardar elección",
+    "necessary": "Necesarias (siempre activas): recuerdan idioma y sesión.",
+    "analytics": "Análisis (no se usan actualmente)",
+    "more": "Más información"
+  },
+  "certificate": {
+    "title": "Certificado de donación",
+    "annualTitle": "Certificado anual de donaciones",
+    "number": "Número",
+    "issuedOn": "Emitido el",
+    "entity": "Entidad beneficiaria",
+    "donor": "Persona donante",
+    "taxId": "NIF",
+    "address": "Domicilio",
+    "intro": "{entity}, con NIF {entityTaxId}, certifica que ha recibido la siguiente donación:",
+    "date": "Fecha de la donación",
+    "amount": "Importe",
+    "method": "Forma de pago",
+    "text1": "La entidad certificante está incluida entre las entidades beneficiarias del mecenazgo reguladas en el título III de la Ley 49/2002, de 23 de diciembre, de régimen fiscal de las entidades sin fines lucrativos y de los incentivos fiscales al mecenazgo.",
+    "text2": "La donación es de carácter irrevocable, de acuerdo con el artículo 24 de la Ley 49/2002.",
+    "annualIntro": "{entity}, con NIF {entityTaxId}, certifica que ha recibido de la persona donante las siguientes donaciones durante el ejercicio {year}:",
+    "total": "Total del ejercicio",
+    "verifyWith": "Código de verificación",
+    "verifyAt": "Puedes comprobar la autenticidad en",
+    "demo": "Documento de demostración con datos ficticios. Sin validez fiscal."
+  },
+  "verify": {
+    "title": "Verificar certificado",
+    "lead": "Introduce el código que aparece en el certificado.",
+    "code": "Código de verificación",
+    "check": "Comprobar",
+    "valid": "Certificado válido.",
+    "invalid": "No existe ningún certificado con ese código.",
+    "data": "Número {number}, emitido el {date}. NIF del donante: {taxId}. Importe: {amount}."
+  },
+  "admin": {
+    "title": "Panel de administración",
+    "login": "Acceso al panel",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "enter": "Entrar",
+    "logout": "Cerrar sesión",
+    "badCredentials": "Correo o contraseña incorrectos.",
+    "entity": "Ficha de la entidad",
+    "entityIncomplete": "Completa la ficha de la entidad para poder emitir certificados.",
+    "name": "Denominación",
+    "taxId": "NIF",
+    "address": "Domicilio",
+    "iban": "IBAN",
+    "bizum": "Teléfono Bizum",
+    "contactEmail": "Correo de contacto",
+    "law49": "Entidad acogida al régimen fiscal de la Ley 49/2002",
+    "save": "Guardar",
+    "saved": "Guardado.",
+    "donations": "Donaciones",
+    "donors": "Donantes",
+    "volunteers": "Voluntarios",
+    "messages": "Mensajes de contacto",
+    "teamRequests": "Solicitudes de equipos",
+    "dataRequests": "Solicitudes de derechos",
+    "date": "Fecha",
+    "donor": "Donante",
+    "amount": "Importe",
+    "method": "Forma de pago",
+    "status": "Estado",
+    "actions": "Acciones",
+    "confirm": "Confirmar cobro",
+    "issue": "Emitir certificado",
+    "viewCertificate": "Ver certificado",
+    "annual": "Certificado anual",
+    "year": "Ejercicio",
+    "name2": "Nombre",
+    "email2": "Correo",
+    "sport": "Deporte",
+    "city": "Localidad",
+    "empty": "No hay registros.",
+    "exportM182": "Descargar modelo 182 (.txt)",
+    "dataNote": "Los datos personales se muestran parcialmente ocultos.",
+    "model182Title": "Modelo 182",
+    "model182Text": "Descarga el fichero del ejercicio con todos los donantes (registros de 250 caracteres, formato AEAT). Revísalo con el programa de ayuda de la AEAT antes de presentarlo.",
+    "model182Hint": "La persona de contacto y su teléfono se incluyen en el modelo 182.",
+    "contactPerson": "Persona de contacto (apellidos y nombre)",
+    "contactPhone": "Teléfono de contacto"
+  },
+  "legal": {
+    "draftNotice": "Texto orientativo generado como borrador. Debe revisarlo un profesional jurídico antes de usarse en producción.",
+    "updated": "Versión del documento",
+    "notice": {
+      "title": "Aviso legal",
+      "sections": [
+        {
+          "h": "Titular del sitio",
+          "p": "Este sitio web pertenece a Fair Play Kids (entidad ficticia de demostración), con NIF G12345674 y domicilio en Calle Demo 1, 28000 Madrid. Contacto: info@fairplaykids.example."
+        },
+        {
+          "h": "Objeto",
+          "p": "Informar sobre la actividad de la entidad, recibir donaciones, gestionar solicitudes de voluntariado y de ayuda de equipos deportivos."
+        },
+        {
+          "h": "Propiedad intelectual",
+          "p": "Los contenidos del sitio son de la entidad o se usan con licencia. No se permite su reproducción sin autorización, salvo para uso personal."
+        },
+        {
+          "h": "Responsabilidad",
+          "p": "La entidad procura que la información sea correcta y actual, pero no garantiza la ausencia de errores ni la disponibilidad continua del servicio."
+        },
+        {
+          "h": "Legislación aplicable",
+          "p": "Esta web se rige por la ley española, en especial la Ley 34/2002 (LSSI-CE). Para cualquier conflicto serán competentes los juzgados del domicilio de la entidad, salvo que la ley establezca otro fuero."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Política de privacidad",
+      "sections": [
+        {
+          "h": "Responsable del tratamiento",
+          "p": "Fair Play Kids, NIF G12345674, Calle Demo 1, 28000 Madrid. Contacto: privacidad@fairplaykids.example."
+        },
+        {
+          "h": "Qué datos tratamos y para qué",
+          "p": "Donaciones: nombre o razón social, NIF, domicilio fiscal, correo, importe, forma de pago y fecha. Los usamos para registrar la donación y emitir el certificado fiscal. Voluntariado: nombre, correo, teléfono, deporte, localidad, disponibilidad y experiencia, para gestionar tu candidatura. Contacto y solicitudes de equipos: los datos que nos envías, para responderte."
+        },
+        {
+          "h": "Base jurídica",
+          "p": "Tu consentimiento (art. 6.1.a RGPD) para voluntariado, contacto y solicitudes. La ejecución de la donación y el cumplimiento de obligaciones legales fiscales (art. 6.1.b y 6.1.c RGPD, Ley 49/2002 y normativa del modelo 182) para las donaciones."
+        },
+        {
+          "h": "Conservación",
+          "p": "Los datos de donaciones se conservan durante el plazo exigido por la normativa fiscal y mercantil. El resto, mientras sea necesario para atender tu solicitud y, después, bloqueados durante los plazos de prescripción."
+        },
+        {
+          "h": "Destinatarios",
+          "p": "No cedemos datos a terceros, salvo a la Administración tributaria cuando la ley lo exija. Los proveedores de pago actúan como encargados o responsables independientes de los datos del pago. No tratamos datos de tarjeta en nuestros servidores. Si marcas la casilla opcional, compartiremos tu nombre y correo con las fundaciones colaboradoras de la página de fundaciones, solo para que te informen de sus actividades. Puedes retirar ese consentimiento cuando quieras."
+        },
+        {
+          "h": "Tus derechos",
+          "p": "Puedes ejercer los derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad desde la página de derechos o escribiendo al contacto indicado. Si no estás conforme, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es)."
+        },
+        {
+          "h": "Menores",
+          "p": "Los formularios están dirigidos a personas mayores de 14 años."
+        },
+        {
+          "h": "Seguridad",
+          "p": "Aplicamos medidas técnicas y organizativas razonables: conexión cifrada, acceso restringido y contraseñas almacenadas con hash."
+        },
+        {
+          "h": "Modelo 182 y obligaciones fiscales",
+          "p": "Con los datos de tu donación (NIF, apellidos y nombre, provincia, importe y fecha) preparamos tu registro del modelo 182, que la entidad presenta a la Agencia Tributaria. Base jurídica: obligación legal (Ley 49/2002 y normativa del modelo 182). Puedes descargar tu registro desde la página de estado de tu donación."
+        },
+        {
+          "h": "Voluntariado y talleres",
+          "p": "Para ser voluntario pedimos DNI o NIE, fecha de nacimiento (solo personas mayores de 18 años) y tu titulación, y te pediremos el certificado negativo del Registro Central de Delincuentes Sexuales. Los usamos solo para valorar tu candidatura. Los talleres los inscribe una persona adulta responsable y solo pedimos la edad del niño o la niña."
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Política de cookies",
+      "sections": [
+        {
+          "h": "Qué son",
+          "p": "Las cookies son pequeños archivos que se guardan en tu dispositivo cuando visitas una web."
+        },
+        {
+          "h": "Cookies que usamos",
+          "p": "NEXT_LOCALE (técnica, 1 año): recuerda tu idioma. cookie_consent (técnica, 6 meses): guarda tu elección sobre cookies. admin_session (técnica, solo personal autorizado, 8 horas): mantiene la sesión del panel. Además, tus preferencias de accesibilidad se guardan en el almacenamiento local del navegador (clave fpk-a11y) y no se envían al servidor."
+        },
+        {
+          "h": "Cookies de análisis y publicidad",
+          "p": "Esta web no usa cookies de análisis ni de publicidad. Si las incorporara, solo se activarían tras tu consentimiento."
+        },
+        {
+          "h": "Cómo cambiar tu elección",
+          "p": "Puedes cambiar tu elección en cualquier momento desde el enlace «Configurar cookies» del pie de página, o borrar las cookies en tu navegador."
+        }
+      ]
+    }
+  },
+  "a11y": {
+    "button": "Accesibilidad",
+    "title": "Opciones de accesibilidad",
+    "intro": "Se guardan solo en este navegador.",
+    "modes": {
+      "epilepsy": {
+        "name": "Modo epilepsia",
+        "help": "Sin animaciones, movimientos ni destellos."
+      },
+      "adhd": {
+        "name": "Modo TDAH",
+        "help": "Menos distracciones: quita decoración y deja el contenido en una columna."
+      },
+      "easy": {
+        "name": "Lectura fácil (síndrome de Down)",
+        "help": "Letra grande, frases cortas, botones grandes y un resumen con pasos."
+      },
+      "contrast": {
+        "name": "Alto contraste",
+        "help": "Texto y bordes más marcados."
+      },
+      "large": {
+        "name": "Texto grande",
+        "help": "Aumenta el tamaño de la letra."
+      }
+    },
+    "readAloud": "Leer la página en voz alta",
+    "stopReading": "Parar la lectura",
+    "reset": "Restablecer",
+    "close": "Cerrar"
+  },
+  "workshops": {
+    "title": "Talleres inclusivos",
+    "lead": "Actividades deportivas pensadas para que cada niño y cada niña participe a su manera. Todas tienen monitores formados y material adaptado.",
+    "audience": "Para",
+    "when": "Cuándo",
+    "where": "Dónde",
+    "seats": "Plazas",
+    "signupTitle": "Apúntate a un taller",
+    "signupLead": "La inscripción la hace una persona adulta responsable. Solo pedimos la edad del niño o la niña.",
+    "fields": {
+      "workshop": "Taller",
+      "guardianName": "Nombre de la persona adulta responsable",
+      "email": "Correo electrónico",
+      "phone": "Teléfono (opcional)",
+      "childAge": "Edad del niño o la niña",
+      "childAgeHelp": "Entre 3 y 18 años."
+    },
+    "success": "Hemos recibido la inscripción. Te escribiremos para confirmar la plaza.",
+    "items": [
+      {
+        "id": "wheelchair-basket",
+        "title": "Baloncesto en silla de ruedas",
+        "text": "Primer contacto con el baloncesto adaptado. Ponemos las sillas deportivas.",
+        "audience": "8 a 14 años, con o sin discapacidad física",
+        "when": "Sábados, 10:00 a 12:00",
+        "where": "Polideportivo Demo, Madrid",
+        "seats": "12 plazas"
+      },
+      {
+        "id": "inclusive-football",
+        "title": "Fútbol inclusivo",
+        "text": "Equipos mixtos en los que todos juegan, con reglas adaptadas y entrenadores formados.",
+        "audience": "7 a 12 años",
+        "when": "Domingos, 11:00 a 13:00",
+        "where": "Campo Municipal Demo, Valencia",
+        "seats": "20 plazas"
+      },
+      {
+        "id": "calm-sports",
+        "title": "Deporte con calma (TDAH)",
+        "text": "Sesiones con rutinas visuales, pausas activas y pocos estímulos para ayudar a la atención y a la autorregulación.",
+        "audience": "6 a 12 años, con o sin TDAH",
+        "when": "Martes y jueves, 17:30 a 18:30",
+        "where": "Gimnasio Demo, Barcelona",
+        "seats": "10 plazas"
+      },
+      {
+        "id": "easy-athletics",
+        "title": "Atletismo en lectura fácil (síndrome de Down)",
+        "text": "Circuitos con pictogramas y explicaciones paso a paso, cada niño a su ritmo.",
+        "audience": "8 a 16 años, con o sin síndrome de Down",
+        "when": "Miércoles, 17:00 a 18:30",
+        "where": "Pista Demo, Sevilla",
+        "seats": "12 plazas"
+      },
+      {
+        "id": "prosthetics-run",
+        "title": "Correr con prótesis",
+        "text": "Taller con técnicos ortopédicos: prueba de cuchillas de carrera y técnica de carrera.",
+        "audience": "10 a 18 años, con prótesis o sin ella",
+        "when": "Un sábado al mes, 10:00 a 13:00",
+        "where": "Pista Demo, Bilbao",
+        "seats": "8 plazas"
+      },
+      {
+        "id": "epilepsy-safe",
+        "title": "Deporte seguro con epilepsia",
+        "text": "Actividades sin luces estroboscópicas y con personal formado en primeros auxilios.",
+        "audience": "7 a 14 años, con o sin epilepsia",
+        "when": "Viernes, 17:00 a 18:30",
+        "where": "Pabellón Demo, A Coruña",
+        "seats": "10 plazas"
+      }
+    ]
+  },
+  "foundations": {
+    "title": "Fundaciones a las que apoyamos",
+    "lead": "Trabajamos con entidades que acompañan a niños y niñas con discapacidad. Puedes contactar con ellas directamente.",
+    "demo": "Entidades y contactos ficticios de demostración",
+    "shareNote": "Solo compartimos tus datos con estas fundaciones si lo aceptas con la casilla opcional de los formularios.",
+    "privacyLink": "Política de privacidad",
+    "items": [
+      {
+        "name": "Fundación Paso a Paso",
+        "focus": "Prótesis y ortopedia deportiva",
+        "text": "Adapta prótesis de carrera y sillas de deporte para menores.",
+        "city": "Madrid",
+        "email": "contacto@pasoapaso.example",
+        "phone": "+34 900 000 101",
+        "web": "www.pasoapaso.example"
+      },
+      {
+        "name": "Asociación Sin Límites 21",
+        "focus": "Síndrome de Down",
+        "text": "Programas de deporte con lectura fácil y apoyo a las familias.",
+        "city": "Valencia",
+        "email": "hola@sinlimites21.example",
+        "phone": "+34 900 000 102",
+        "web": "www.sinlimites21.example"
+      },
+      {
+        "name": "Fundación Foco TDAH",
+        "focus": "TDAH",
+        "text": "Orientación a familias y formación a entrenadores sobre atención y autorregulación.",
+        "city": "Barcelona",
+        "email": "info@focotdah.example",
+        "phone": "+34 900 000 103",
+        "web": "www.focotdah.example"
+      },
+      {
+        "name": "Fundación Luz Segura",
+        "focus": "Epilepsia",
+        "text": "Formación en primeros auxilios y protocolos de deporte seguro.",
+        "city": "Sevilla",
+        "email": "contacto@luzsegura.example",
+        "phone": "+34 900 000 104",
+        "web": "www.luzsegura.example"
+      },
+      {
+        "name": "Asociación Ruedas Libres",
+        "focus": "Deporte en silla de ruedas",
+        "text": "Clubes de baloncesto y atletismo adaptados para la infancia.",
+        "city": "Bilbao",
+        "email": "club@ruedaslibres.example",
+        "phone": "+34 900 000 105",
+        "web": "www.ruedaslibres.example"
+      },
+      {
+        "name": "Fundación Mirada Inclusiva",
+        "focus": "Autismo e inclusión",
+        "text": "Actividades deportivas con apoyos visuales y espacios tranquilos.",
+        "city": "A Coruña",
+        "email": "info@miradainclusiva.example",
+        "phone": "+34 900 000 106",
+        "web": "www.miradainclusiva.example"
+      }
+    ]
+  },
+  "impact": {
+    "title": "Transparencia: de dónde viene y a dónde va",
+    "lead": "Cifras del ejercicio {year}: cuánto hemos recibido, en qué lo hemos usado y en qué comunidades.",
+    "demo": "Datos ficticios de demostración",
+    "kpiRaised": "recaudados",
+    "kpiTeams": "equipos apoyados",
+    "kpiRegions": "territorios",
+    "kpiDirect": "va directo a proyectos",
+    "monthlyTitle": "Donaciones por mes, {year}",
+    "purposeTitle": "Destino de las donaciones",
+    "mapTitle": "Mapa de destino por comunidad",
+    "mapLead": "Cada cuadrado es una comunidad autónoma. Cuanto más oscuro, más fondos ha recibido.",
+    "legendLow": "Menos",
+    "legendHigh": "Más",
+    "showTable": "Ver los datos en una tabla",
+    "region": "Comunidad",
+    "funds": "Fondos recibidos",
+    "teams": "Equipos",
+    "teamsCount": "{count, plural, one {# equipo} other {# equipos}}",
+    "cta": "Quiero donar"
+  }
+}

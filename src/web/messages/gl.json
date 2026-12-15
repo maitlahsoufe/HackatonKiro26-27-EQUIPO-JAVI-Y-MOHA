@@ -1,0 +1,439 @@
+{
+  "meta": {
+    "description": "Fair Play Kids dá subvencións, axudas e adestradores voluntarios a equipos deportivos infantís con poucos recursos. Doa e desgrava."
+  },
+  "common": {
+    "skip": "Saltar ao contido",
+    "language": "Idioma",
+    "required": "Obrigatorio",
+    "send": "Enviar",
+    "back": "Volver",
+    "print": "Imprimir",
+    "errorSummary": "Revisa os campos marcados.",
+    "errorRate": "Demasiados intentos. Téntao de novo en uns minutos.",
+    "errorServer": "Non puidemos completar a operación. Téntao de novo.",
+    "consentLabel": "Lin e acepto a <link>política de privacidade</link>.",
+    "firstLayer": "Responsable: Fair Play Kids. Finalidade: xestionar a túa solicitude. Base xurídica: o teu consentimento. Destinatarios: non se ceden datos salvo obrigación legal. Dereitos: acceso, rectificación, supresión, oposición, limitación e portabilidade na política de privacidade.",
+    "demoNotice": "Prototipo de demostración. Entidade e datos ficticios.",
+    "shareLabel": "Acepto que Fair Play Kids comparta os meus datos de contacto coas fundacións colaboradoras (opcional).",
+    "shareHelp": "Só para que che informen das súas actividades. Podes retirar o permiso cando queiras."
+  },
+  "nav": {
+    "home": "Inicio",
+    "projects": "Proxectos",
+    "donate": "Doar",
+    "volunteer": "Voluntariado",
+    "contact": "Contacto",
+    "menu": "Navegación principal",
+    "workshops": "Obradoiros",
+    "impact": "Transparencia",
+    "foundations": "Fundacións"
+  },
+  "footer": {
+    "legal": "Aviso legal",
+    "privacy": "Política de privacidade",
+    "cookies": "Política de cookies",
+    "rights": "Os teus dereitos sobre os datos",
+    "cookieSettings": "Configurar cookies",
+    "tagline": "Que ningún neno quede sen xogar por falta de recursos.",
+    "navTitle": "Navegación",
+    "legalTitle": "Información legal"
+  },
+  "home": {
+    "title": "Que ningún neno quede sen xogar",
+    "lead": "En Fair Play Kids damos subvencións, axudas económicas e adestradores voluntarios a equipos de nenos e nenas con poucos recursos. Coa túa doazón, un equipo enteiro volve ao campo.",
+    "ctaDonate": "Facer unha doazón",
+    "ctaVolunteer": "Quero ser voluntario",
+    "statsTitle": "O noso impacto (datos de demostración)",
+    "stats": [
+      {
+        "value": "128",
+        "label": "equipos apoiados"
+      },
+      {
+        "value": "342",
+        "label": "adestradores voluntarios"
+      },
+      {
+        "value": "2.870",
+        "label": "nenos e nenas que xogan"
+      },
+      {
+        "value": "415.000 €",
+        "label": "en axudas concedidas"
+      }
+    ],
+    "howTitle": "Como axudamos",
+    "how": [
+      {
+        "title": "Material deportivo",
+        "text": "Equipacións, balóns e botas para que cada neno pise o campo co necesario.",
+        "alt": "Camiseta co número 10, botas e un balón"
+      },
+      {
+        "title": "Próteses e material adaptado",
+        "text": "Próteses deportivas, coitelas de carreira e cadeiras de deporte para que a discapacidade non frene o xogo.",
+        "alt": "Prótese deportiva de carreira nunha pista de atletismo"
+      },
+      {
+        "title": "Desprazamentos",
+        "text": "Autobuses e dietas para chegar a torneos e competicións.",
+        "alt": "Autobús con nenos e nenas camiño dun torneo"
+      },
+      {
+        "title": "Cotas e seguros",
+        "text": "Pagamos licenzas federativas e seguros para que ninguén quede fóra.",
+        "alt": "Licenza deportiva cun visto verde"
+      }
+    ],
+    "taxTitle": "A túa doazón desgrava",
+    "eyebrow": "ONG deportiva infantil",
+    "heroAlt": "Tres nenos e nenas celebrando cun balón nun campo de fútbol",
+    "trust": [
+      "Pagamento 100 % seguro",
+      "Certificado fiscal da túa doazón",
+      "Ata un 80 % de desgravación"
+    ],
+    "howLead": "A túa doazón vai directa ao que un equipo precisa para xogar.",
+    "impactTitle": "O que consegue a túa doazón",
+    "impactLead": "Escolle unha cantidade e mira o que fai posible.",
+    "impact": [
+      {
+        "amount": "10",
+        "text": "Un balón para adestrar toda a tempada"
+      },
+      {
+        "amount": "25",
+        "text": "O seguro deportivo dun neno ou dunha nena"
+      },
+      {
+        "amount": "50",
+        "text": "Unha equipación completa para un xogador"
+      },
+      {
+        "amount": "100",
+        "text": "O desprazamento dun equipo a un torneo"
+      }
+    ],
+    "impactCta": "Doar {amount} €",
+    "storiesTitle": "Historias que nos moven",
+    "stories": [
+      {
+        "quote": "Grazas á axuda puidemos inscribirnos na liga. Os rapaces non o crían cando recibiron as camisetas.",
+        "name": "Marta R.",
+        "role": "Adestradora dun equipo de base"
+      },
+      {
+        "quote": "Dar dúas horas á semana devólveme moito máis. Ver os nenos mellorar non ten prezo.",
+        "name": "Iván S.",
+        "role": "Adestrador voluntario"
+      },
+      {
+        "quote": "Doei 50 € en dous minutos e xa tiña o certificado para a renda. Facilísimo.",
+        "name": "Carmen L.",
+        "role": "Doante"
+      }
+    ],
+    "storiesNote": "Testemuños ficticios de demostración.",
+    "stepsTitle": "Doar é doado",
+    "steps": [
+      {
+        "title": "Escolle a cantidade",
+        "text": "Desde 10 €, unha vez ou cada mes."
+      },
+      {
+        "title": "Paga como prefiras",
+        "text": "Bizum, Google Pay, Apple Pay ou transferencia."
+      },
+      {
+        "title": "Recibe o teu certificado",
+        "text": "Válido para deducir a doazón na declaración da renda."
+      }
+    ],
+    "taxText": "Somos unha entidade acollida á Lei 49/2002. Recibirás un certificado de doazón para deducila no IRPF.",
+    "taxFlow": [
+      {
+        "label": "Doas",
+        "value": "100 €"
+      },
+      {
+        "label": "Recuperas",
+        "value": "80 €"
+      },
+      {
+        "label": "Cústache",
+        "value": "20 €"
+      }
+    ],
+    "taxNote": "Exemplo orientativo para persoas físicas: 80 % dos primeiros 250 € doados ao ano. Consulta a normativa vixente.",
+    "volunteerTitle": "O teu tempo tamén vale",
+    "volunteerText": "Se sabes adestrar, un equipo agárdate. Dúas horas á semana cambian a tempada de moitos nenos.",
+    "volunteerAlt": "Adestrador voluntario e dous nenos cunha pizarra táctica",
+    "faqTitle": "Preguntas frecuentes",
+    "faq": [
+      {
+        "q": "A miña doazón desgrava?",
+        "a": "Si. Somos unha entidade acollida á Lei 49/2002 e damosche un certificado para a declaración."
+      },
+      {
+        "q": "Cando recibo o certificado?",
+        "a": "Cando confirmamos o cobro. Con Bizum, Google Pay ou Apple Pay é inmediato. Con transferencia, cando recibimos o diñeiro."
+      },
+      {
+        "q": "A onde vai o diñeiro?",
+        "a": "A material, desprazamentos, cotas e seguros de equipos de base. Cada doazón queda rexistrada e ten o seu certificado."
+      },
+      {
+        "q": "Os meus datos están seguros?",
+        "a": "Só pedimos os datos necesarios para o certificado e non os cedemos salvo obriga legal. Podes exercer os teus dereitos cando queiras."
+      }
+    ],
+    "finalTitle": "Un euro hoxe, un sorriso no campo mañá",
+    "finalText": "Únete a quen xa fai posible que miles de nenos xoguen.",
+    "easyRead": {
+      "title": "Fácil de entender",
+      "steps": [
+        "Axudamos nenos e nenas a facer deporte.",
+        "Ti podes dar diñeiro.",
+        "Dámoste un papel para pagar menos impostos."
+      ]
+    },
+    "inclusionTitle": "Deporte para todos e todas",
+    "inclusionText": "En Fair Play Kids traballamos para que ningún neno quede fóra. Esta web tamén se adapta a ti: abre o botón «Accesibilidade» para activar o modo epilepsia, TDAH ou lectura fácil.",
+    "inclusionList": [
+      "Discapacidade física",
+      "Síndrome de Down",
+      "TDAH",
+      "Epilepsia",
+      "Autismo",
+      "Próteses deportivas"
+    ],
+    "inclusionCta": "Ver obradoiros inclusivos",
+    "exploreTitle": "Descobre máis",
+    "explore": [
+      {
+        "title": "Obradoiros",
+        "text": "Actividades deportivas inclusivas para nenos e nenas.",
+        "cta": "Ver obradoiros"
+      },
+      {
+        "title": "Transparencia",
+        "text": "Gráficas e un mapa de onde vai cada doazón.",
+        "cta": "Ver o impacto"
+      },
+      {
+        "title": "Fundacións",
+        "text": "As entidades ás que apoiamos.",
+        "cta": "Ver contactos"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Proxectos e axudas",
+    "lead": "Estas son as liñas de apoio que financiamos coas doazóns.",
+    "items": [
+      {
+        "title": "Material deportivo",
+        "text": "Equipacións, balóns e material para equipos de base."
+      },
+      {
+        "title": "Próteses deportivas",
+        "text": "Financiamos próteses de carreira, cadeiras de deporte e adaptacións para nenos e nenas con discapacidade."
+      },
+      {
+        "title": "Desprazamentos",
+        "text": "Axudas para viaxar a competicións e torneos."
+      },
+      {
+        "title": "Cotas e seguros",
+        "text": "Pagamos licenzas federativas e seguros deportivos."
+      },
+      {
+        "title": "Adestradores voluntarios",
+        "text": "Conectamos adestradores con equipos que os necesitan."
+      }
+    ],
+    "requestTitle": "O teu equipo precisa axuda?",
+    "requestLead": "Cóntanos que precisades. Revisamos cada solicitude.",
+    "fields": {
+      "teamName": "Nome do equipo",
+      "contactName": "Persoa de contacto",
+      "email": "Correo electrónico",
+      "sport": "Deporte",
+      "city": "Localidade",
+      "need": "Que precisa o equipo?",
+      "amount": "Importe orientativo en euros (opcional)"
+    },
+    "success": "Recibimos a solicitude. Responderémosche por correo."
+  },
+  "donate": {
+    "title": "Fai unha doazón",
+    "lead": "A túa doazón é irrevogable e desgrava no IRPF. Necesitamos os teus datos fiscais para emitir o certificado.",
+    "sections": {
+      "you": "Os teus datos",
+      "amount": "Importe",
+      "method": "Forma de pagamento"
+    },
+    "fields": {
+      "kind": "Tipo de doador",
+      "kindPerson": "Persoa física",
+      "kindCompany": "Empresa ou entidade",
+      "fullNamePerson": "Nome e apelidos",
+      "fullNameCompany": "Razón social",
+      "taxId": "NIF, NIE ou CIF",
+      "taxIdHelp": "Por exemplo 12345678Z. Aparecerá no certificado.",
+      "email": "Correo electrónico",
+      "address": "Domicilio fiscal",
+      "amount": "Importe en euros",
+      "other": "Outro importe",
+      "recurrence": "Frecuencia",
+      "once": "Unha soa vez",
+      "monthly": "Cada mes",
+      "yearly": "Cada ano"
+    },
+    "methods": {
+      "TRANSFER": "Transferencia bancaria",
+      "BIZUM": "Bizum",
+      "GOOGLE_PAY": "Google Pay",
+      "APPLE_PAY": "Apple Pay"
+    },
+    "submit": "Continuar",
+    "invalid": {
+      "taxId": "Introduce un NIF, NIE ou CIF válido.",
+      "email": "Introduce un correo válido.",
+      "required": "Este campo é obrigatorio.",
+      "amount": "Introduce un importe entre 1 e 100.000 euros.",
+      "consent": "Debes aceptar a política de privacidade."
+    },
+    "pay": {
+      "title": "Pagamento da doazón",
+      "demo": "Esta é unha pasarela simulada. Non se cobra nada.",
+      "summary": "Doazón {reference} de {amount} con {method}.",
+      "success": "Simular pagamento correcto",
+      "fail": "Simular pagamento fallido"
+    },
+    "status": {
+      "title": "Estado da túa doazón",
+      "reference": "Referencia",
+      "amount": "Importe",
+      "method": "Forma de pagamento",
+      "PENDING": "Pendente",
+      "COMPLETED": "Completada",
+      "FAILED": "Fallida",
+      "REFUNDED": "Devolta",
+      "thanksCompleted": "Grazas. Rexistramos a túa doazón.",
+      "thanksFailed": "O pagamento non se completou. Podes tentalo de novo.",
+      "transferTitle": "Datos para a transferencia",
+      "transferIntro": "Fai a transferencia con este concepto. Confirmaremos a doazón cando recibamos o diñeiro e entón poderás descargar o certificado.",
+      "iban": "IBAN",
+      "beneficiary": "Beneficiario",
+      "concept": "Concepto",
+      "certificate": "Ver o certificado de doazón",
+      "certificateLater": "O certificado estará dispoñible cando se confirme o pagamento. Garda esta páxina.",
+      "retry": "Tentar de novo"
+    }
+  },
+  "volunteer": {
+    "title": "Faite voluntario",
+    "lead": "Se tes experiencia adestrando, podes axudar un equipo que o precisa.",
+    "fields": {
+      "fullName": "Nome e apelidos",
+      "email": "Correo electrónico",
+      "phone": "Teléfono (opcional)",
+      "sport": "Deporte que podes adestrar",
+      "city": "Localidade",
+      "availability": "Dispoñibilidade (días e horas)",
+      "experience": "Experiencia (opcional)"
+    },
+    "success": "Grazas. Recibimos a túa solicitude e poñerémonos en contacto contigo."
+  },
+  "contact": {
+    "title": "Contacto",
+    "lead": "Escríbenos e responderémosche canto antes.",
+    "fields": {
+      "fullName": "Nome e apelidos",
+      "email": "Correo electrónico",
+      "subject": "Asunto",
+      "message": "Mensaxe"
+    },
+    "success": "Mensaxe enviada. Grazas por escribirnos."
+  },
+  "rights": {
+    "title": "Os teus dereitos sobre os datos",
+    "lead": "Podes pedir acceso, exportación ou supresión dos teus datos. Comprobaremos a túa identidade antes de responder. Por obrigación fiscal conservaremos os datos de doazóns certificadas durante o prazo legal.",
+    "email": "Correo electrónico co que doaches",
+    "type": "Que queres pedir?",
+    "ACCESS": "Acceder aos meus datos",
+    "EXPORT": "Exportar os meus datos",
+    "ERASE": "Suprimir os meus datos",
+    "success": "Recibimos a túa solicitude. Se hai datos asociados a ese correo, responderémosche nun máximo dun mes."
+  },
+  "cookies": {
+    "bannerTitle": "A túa privacidade é o primeiro",
+    "bannerText": "Usamos cookies técnicas necesarias. As cookies de análise só se activarían co teu permiso. Agora mesmo esta web non usa cookies de análise nin de publicidade.",
+    "accept": "Aceptar todas",
+    "reject": "Rexeitar as non esenciais",
+    "configure": "Configurar",
+    "save": "Gardar elección",
+    "necessary": "Necesarias (sempre activas): lembran o idioma e a sesión.",
+    "analytics": "Análise (non se usan actualmente)",
+    "more": "Máis información"
+  },
+  "certificate": {
+    "title": "Certificado de doazón",
+    "annualTitle": "Certificado anual de doazóns",
+    "number": "Número",
+    "issuedOn": "Emitido o",
+    "entity": "Entidade beneficiaria",
+    "donor": "Persoa doante",
+    "taxId": "NIF",
+    "address": "Domicilio",
+    "intro": "{entity}, con NIF {entityTaxId}, certifica que recibiu a seguinte doazón:",
+    "date": "Data da doazón",
+    "amount": "Importe",
+    "method": "Forma de pagamento",
+    "annualIntro": "{entity}, con NIF {entityTaxId}, certifica que recibiu da persoa doante as seguintes doazóns durante o exercicio {year}:",
+    "total": "Total do exercicio",
+    "verifyWith": "Código de verificación",
+    "verifyAt": "Podes comprobar a autenticidade en"
+  },
+  "verify": {
+    "title": "Verificar certificado",
+    "lead": "Introduce o código que aparece no certificado.",
+    "code": "Código de verificación",
+    "check": "Comprobar",
+    "valid": "Certificado válido.",
+    "invalid": "Non existe ningún certificado con ese código."
+  },
+  "a11y": {
+    "button": "Accesibilidade",
+    "title": "Opcións de accesibilidade",
+    "intro": "Gárdanse só neste navegador.",
+    "modes": {
+      "epilepsy": {
+        "name": "Modo epilepsia",
+        "help": "Sen animacións, movementos nin chispazos."
+      },
+      "adhd": {
+        "name": "Modo TDAH",
+        "help": "Menos distraccións: quita decoración e deixa o contido nunha columna."
+      },
+      "easy": {
+        "name": "Lectura fácil (síndrome de Down)",
+        "help": "Letra grande, frases curtas e botóns grandes."
+      },
+      "contrast": {
+        "name": "Alto contraste",
+        "help": "Texto e bordos máis marcados."
+      },
+      "large": {
+        "name": "Texto grande",
+        "help": "Aumenta o tamaño da letra."
+      }
+    },
+    "readAloud": "Ler a páxina en voz alta",
+    "stopReading": "Parar a lectura",
+    "reset": "Restablecer",
+    "close": "Pechar"
+  }
+}

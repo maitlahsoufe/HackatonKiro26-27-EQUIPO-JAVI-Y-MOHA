@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-label="Autobús con niños y niñas camino de un torneo"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bfe6ff"/><stop offset="1" stop-color="#7cc4ff"/></linearGradient></defs><rect width="480" height="320" rx="0" fill="url(#g)"/>
+  <circle cx="400" cy="62" r="34" fill="#ffe39a"/>
+  <g fill="#fff"><ellipse cx="90" cy="70" rx="46" ry="16"/><ellipse cx="124" cy="60" rx="30" ry="14"/><ellipse cx="300" cy="104" rx="40" ry="13"/></g>
+  <rect y="248" width="480" height="72" fill="#4b5675"/><path d="M0 284h480" stroke="#fff" stroke-width="5" stroke-dasharray="26 22"/>
+  <rect x="50" y="112" width="380" height="140" rx="26" fill="#14b8a6"/>
+  <rect x="50" y="196" width="380" height="14" fill="#6d28d9"/>
+  <rect x="78" y="132" width="52" height="52" rx="12" fill="#e9f6ff"/><rect x="144" y="132" width="52" height="52" rx="12" fill="#e9f6ff"/><rect x="210" y="132" width="52" height="52" rx="12" fill="#e9f6ff"/><rect x="276" y="132" width="52" height="52" rx="12" fill="#e9f6ff"/><rect x="342" y="132" width="52" height="52" rx="12" fill="#e9f6ff"/>
+  <circle cx="104" cy="158" r="16" fill="#a86b3c"/><circle cx="170" cy="158" r="16" fill="#ffdbac"/><circle cx="236" cy="158" r="16" fill="#e0a56b"/><circle cx="302" cy="158" r="16" fill="#6f4426"/>
+  <path d="M96 150c4-10 18-10 22 0z" fill="#22160f"/><path d="M162 150c4-10 18-10 22 0z" fill="#f2b632"/><path d="M228 150c4-10 18-10 22 0z" fill="#6b3f1d"/>
+  <path d="M366 132h48c8 0 14 6 14 14v38h-62z" fill="#e9f6ff"/>
+  <circle cx="130" cy="256" r="28" fill="#2e1065"/><circle cx="130" cy="256" r="12" fill="#cfd6f5"/><circle cx="350" cy="256" r="28" fill="#2e1065"/><circle cx="350" cy="256" r="12" fill="#cfd6f5"/>
+  <g transform="translate(240 90)"><circle r="20" fill="#fff" stroke="#2e1065" stroke-width="3"/>
+    <path d="M0 -9l8.6 6.2-3.2 10h-10.8l-3.2-10z" fill="#2e1065"/>
+    <path d="M0 -9V-20M8.6 -2.8000000000000003l10-4M5.4 7.199999999999999l6 9M-5.4 7.199999999999999l-6 9M-8.6 -2.8000000000000003l-10-4" stroke="#2e1065" stroke-width="3" fill="none" stroke-linecap="round"/></g></svg>
